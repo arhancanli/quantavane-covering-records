@@ -4,7 +4,8 @@ A (v,k,t) covering design is a collection of k-point blocks drawn from v points 
 inside at least one block. C(v,k,t) is the fewest blocks possible. For most parameters the exact value is unknown, so
 public tables record the best covering anyone has found.
 
-These coverings each use one block fewer than the best known before them:
+These 40 coverings each use fewer blocks than the best known before them: one block fewer, except C(24,17,7), which uses
+two fewer (56 against 58):
 
 | Entry | Blocks | Previous best |
 |---|---|---|
@@ -49,7 +50,7 @@ These coverings each use one block fewer than the best known before them:
 | C(36,6,2) | 46 | 47 |
 | C(23,17,8) | 59 | 60 |
 
-"Previous best" is the value in the La Jolla Covering Repository's final data (Daniel M. Gordon, CC BY 4.0,
+For the first 30 rows (C(41,9,2) to C(40,23,4)), "previous best" is the value in the La Jolla Covering Repository's final data (Daniel M. Gordon, CC BY 4.0,
 doi:10.5281/zenodo.19735294). Fifteen of the previous values came from general constructions. Thirteen came from
 computer searches: C(41,9,2) by Colin Barker, C(70,21,2), C(94,14,2), C(96,22,2), C(47,21,3) and C(28,17,4) by Jan de
 Heer and Steve Muir, C(41,17,3), C(49,13,3), C(70,25,3), C(72,23,3) and C(40,23,4) by Franco Atzeni in 2024,
@@ -59,11 +60,17 @@ method.
 
 C(52,11,2) = 29 and C(94,14,2) = 54 meet the known lower bounds, so both are optimal.
 
-On 25 October 2026, 25 of these coverings were uploaded to coveringrepository.com, which tracks improvements made
+On 25 October 2026, 25 of these first 30 coverings were uploaded to coveringrepository.com, which tracks improvements made
 after the La Jolla repository froze, as Arhan Canli (Quantavane), where they are the listed records and free to
 download. The other five had been reached independently and uploaded there shortly before: C(47,21,3) by Hossein
 Farahani on 22 October, C(71,16,2) and C(76,14,2) by Hossein Farahani on 23 October, and C(66,12,2) and C(75,17,2) by
 Franco Atzeni on 24 October.
+
+The last 10 rows were added later. For each of them, "previous best" is the value the Covering Repository listed when
+we uploaded it there, and each was accepted by its Validator and is listed there at our value. C(85,13,2) and
+C(99,16,2) were uploaded on 4 November 2026 and came from the engine's native covering search (see the 4 November
+section below). C(77,13,2), C(35,10,3), C(22,15,6), C(24,17,6), C(24,17,7), C(24,17,8), C(36,6,2) and C(23,17,8) were
+uploaded on 5 November 2026.
 
 ## (v,k,t,m) coverings
 
