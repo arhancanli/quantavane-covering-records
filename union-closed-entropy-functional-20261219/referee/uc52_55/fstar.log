@@ -1,0 +1,9 @@
+F*: union-closed True m 12 n 10 levels [(11, 4), (6, 6)] W 0.915510240556758 | LEVEL margins ['-0.124210530283', '-0.050152506904'] | best BLOCK -0.050152506904 | TOPSPLIT slack -0.050152506904 | best DL-point 0.079329
+F* exact: (5/6)ln3 = 0.915510240556758 ; (3/5)ln5 = 0.965662747460460 ; (3/2)ln2 = 1.039720770839918
+F* certificate ints: 3^25 < 5^18: True  3^5 < 2^9: True
+F_7: union-closed True m 16 n 14 levels [(15, 7), (7, 7)] W 1.190076307208185 | LEVEL margins ['-0.030604013534', '-0.369504849052'] | best BLOCK -0.030604013534 | TOPSPLIT slack -0.030604013534 | best DL-point 0.073545
+   closed form W(F_7) = 1.19007630720819
+F_8: union-closed True m 18 n 16 levels [(17, 8), (8, 8)] W 1.290005399799898 | LEVEL margins ['-0.091545655997', '-0.418947049239'] | best BLOCK -0.091545655997 | TOPSPLIT slack -0.091545655997 | best DL-point 0.064899
+   closed form W(F_8) = 1.2900053997999
+F_9: union-closed True m 20 n 18 levels [(19, 9), (9, 9)] W 1.377316646159489 | LEVEL margins ['-0.148616709258', '-0.464751428236'] | best BLOCK -0.148616709258 | TOPSPLIT slack -0.148616709258 | best DL-point 0.058008
+   closed form W(F_9) = 1.37731664615949

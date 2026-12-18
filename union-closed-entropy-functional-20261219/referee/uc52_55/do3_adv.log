@@ -1,0 +1,7 @@
+best 0.533585 m=17 n=12 0s
+best 0.164880 m=9 n=8 0s
+best 0.138182 m=13 n=12 1s
+best 0.115496 m=18 n=18 2s
+best 0.111920 m=19 n=19 7s
+best 0.000000 m=4 n=2 9s
+RESULT do3_adv evals 382933 best 0.000000 m=4 family [0, 1, 2, 3]

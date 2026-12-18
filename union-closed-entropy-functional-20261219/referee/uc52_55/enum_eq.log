@@ -1,0 +1,27 @@
+START enum_eq
+UC with empty n=1: 2 (0s)
+UC with empty n=2: 7 (0s)
+UC with empty n=3: 61 (0s)
+UC with empty n=4: 2480 (0s)
+UC with empty n=5: 1385552 (7s)
+EQ full-support n=1: 2
+EQ full-support n=2: 4
+EQ full-support n=3: 12
+EQ full-support n=4: 58
+EQ full-support n=5: 2202
+pairs to test: 110691944
+EQ full-support n=6: 2800932 (25s)
+re-validated union-closed: 2800932 / 2800932
+UC-EQ (2c >= m) failures: 0
+RESULT S-DOM n=6: failures 0 of 2800932
+S-DOM n=1 failures 0 of 2; UC-EQ failures 0
+S-DOM n=2 failures 0 of 4; UC-EQ failures 0
+S-DOM n=3 failures 0 of 12; UC-EQ failures 0
+S-DOM n=4 failures 0 of 58; UC-EQ failures 0
+S-DOM n=5 failures 0 of 2202; UC-EQ failures 0
+min-c table n=6 equals claim: True | diffs: {}
+m with c = m/2: [2, 4, 8, 16, 32, 64]
+RESULT equality cases n=6: 203 families with c = m/2, not power-set-up-to-twins: 0
+lane eq6.npy: 2800932, identical set to referee's: True
+RESULT EQ-DL on 10000 random separating n=6 EQ families: failures 0, min best margin 0.184556
+RESULT enum_eq done 49s

@@ -1,0 +1,9 @@
+round 0 rows 41641 v*=+0.105927 theta*={'p^4': np.float64(0.285), '1/N': np.float64(0.484), 'LEVpt': np.float64(0.011), 'LEVpt/N': np.float64(0.076), 'N/m': np.float64(0.145)}
+  killer m=18 n=10 value -0.022363 after 237 climbs 11s
+round 1 rows 41642 v*=+0.103666 theta*={'p^4': np.float64(0.101), 'p^8': np.float64(0.112), '1/N': np.float64(0.559), 'LEVpt/N': np.float64(0.069), 'N/m': np.float64(0.159)}
+  killer m=47 n=10 value -0.10845 after 766 climbs 31s
+round 2 rows 41643 v*=+0.0972623 theta*={'p^4': np.float64(0.048), '1/N': np.float64(0.493), 'p/N': np.float64(0.241), 'LEVpt/N': np.float64(0.067), 'N/m': np.float64(0.151)}
+  killer m=40 n=10 value -0.003739 after 1600 climbs 65s
+round 3 rows 41644 v*=+0.092351 theta*={'p^4': np.float64(0.017), '1/N': np.float64(0.789), 'LEVpt/N': np.float64(0.041), 'LEVpt*N^-1/2': np.float64(0.019), 'N/m': np.float64(0.134)}
+  adversary found NO killer in 150s (3772 climbs): theta* SURVIVES this round
+RESULT dbl52 v*=+0.092351 support 5: [('xchain40', 78, 48), ('D3', 389, 109), ('near_prodQ1+', 97, 19), ('fac:LPmix[ALL]', 37, 9), ('dbl2', 40, 10)]

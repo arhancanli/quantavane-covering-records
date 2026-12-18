@@ -1,0 +1,68 @@
+START r56
+FAM Fstar m=12 n=10 L=2 uc=True W=(5/6)ln3 =0.915510240557
+   levels(q): 11/12:4, 1/2:6
+   level-deletion margins: [(0, -0.12421053028315965, -1), (1, -0.05015250690370188, -1)] | best BLOCK (1,) -0.050152506904 sign -1
+   TOPSPLIT slack -0.050152506904 sign -1 (W(F|L1)=0.965662747460 W(F|U-L1)=1.039720770840)
+   DLPOINT best x=b5 margin 0.079329070531 sign 1 ; >=0 at 10 of 10 points
+   Fstar W == (5/6)ln3 : True
+   cert 3^25<5^18 True ; 3^5<2^9 True
+FAM F13 m=13 n=9 L=2 uc=True W=(-84/169)ln7 + (9/13)ln13 =0.808536226641
+   levels(q): 11/13:4, 5/13:5
+   level-deletion margins: [(0, -0.025425265811132247, -1), (1, -0.025425265811132247, -1)] | best BLOCK (0,) -0.025425265811 sign -1
+   TOPSPLIT slack -0.025425265811 sign -1 (W(F|L1)=0.833961492452 W(F|U-L1)=0.833961492452)
+   DLPOINT best x=3 margin 0.127801005153 sign 1 ; >=0 at 9 of 9 points
+   F13 W == (9/13)ln13-(84/169)ln7 : True ; cert 13^273<7^365 True
+FAM F48 m=48 n=11 L=2 uc=True W=(23/6)ln2 + (23/24)ln3 + (-301/384)ln43 =0.761668586433
+   levels(q): 47/48:5, 13/24:6
+   level-deletion margins: [(0, -0.025559344758494085, -1), (1, -0.4328377263855221, -1)] | best BLOCK (0,) -0.025559344758 sign -1
+   TOPSPLIT slack -0.025559344758 sign -1 (W(F|L1)=1.194506312819 W(F|U-L1)=0.787227931192)
+   DLPOINT best x=g5 margin 0.293403533250 sign 1 ; >=0 at 11 of 11 points
+FAM F27 m=27 n=9 L=3 uc=True W=(-608/243)ln2 + (515/243)ln3 =0.594040505694
+   levels(q): 26/27:3, 16/27:4, 4/9:2
+   level-deletion margins: [(0, -0.003212650715401555, -1), (1, 0.10943977791640913, 1), (2, -0.05312855417315143, -1)] | best BLOCK (0, 1) 0.594040505694 sign 1
+   TOPSPLIT slack -0.003212650715 sign -1 (W(F|L1)=0.693147180560 W(F|U-L1)=0.597253156409)
+   DLPOINT best x=g3 margin 0.206049488714 sign 1 ; >=0 at 7 of 9 points
+FAM T431x(T431xQ2) m=29 n=10 L=3 uc=True W=(-1968/841)ln2 + (-528/841)ln3 + (25/29)ln29 =0.591092196173
+   levels(q): 27/29:4, 16/29:4, 12/29:2
+   level-deletion margins: [(0, -0.006160960236391455, -1), (1, 0.05500168339105582, 1), (2, -0.04636538937903367, -1)] | best BLOCK (0, 1) 0.591092196173 sign 1
+   TOPSPLIT slack -0.006160960236 sign -1 (W(F|L1)=0.597253156409 W(F|U-L1)=0.597253156409)
+FAM T431x(T431xQ3) m=53 n=11 L=3 uc=True W=(-9600/2809)ln2 + (-1824/2809)ln3 + (49/53)ln53 =0.588382467636
+   levels(q): 51/53:4, 32/53:4, 24/53:3
+   level-deletion margins: [(0, -0.008870688773625846, -1), (1, 0.19073973299159452, 1), (2, -0.04907511791626784, -1)] | best BLOCK (0, 1) 0.588382467636 sign 1
+   TOPSPLIT slack -0.008870688774 sign -1 (W(F|L1)=0.597253156409 W(F|U-L1)=0.597253156409)
+FAM T431x(T431xQ4) m=101 n=12 L=3 uc=True W=(-45888/10201)ln2 + (-6720/10201)ln3 + (97/101)ln101 =0.590581639262
+   levels(q): 99/101:4, 64/101:4, 48/101:4
+   level-deletion margins: [(0, -0.0066715171475779655, -1), (1, 0.33900957568159407, 1), (2, -0.04687594629022018, -1)] | best BLOCK (0, 1) 0.590581639262 sign 1
+   TOPSPLIT slack -0.006671517148 sign -1 (W(F|L1)=0.597253156409 W(F|U-L1)=0.597253156409)
+FAM T431x(T431xQ5) m=197 n=13 L=3 uc=True W=(-215808/38809)ln2 + (-25728/38809)ln3 + (193/197)ln197 =0.593184190915
+   levels(q): 195/197:4, 128/197:4, 96/197:5
+   level-deletion margins: [(0, -0.004068965494531174, -1), (1, 0.45103962295709144, 1), (2, -0.04427339463717361, -1)] | best BLOCK (0, 1) 0.593184190915 sign 1
+   TOPSPLIT slack -0.004068965495 sign -1 (W(F|L1)=0.597253156409 W(F|U-L1)=0.597253156409)
+FAM T431x(T431xQ6) m=389 n=14 L=3 uc=True W=(-999168/151321)ln2 + (-100608/151321)ln3 + (385/389)ln389 =0.594998666100
+   levels(q): 387/389:4, 256/389:4, 192/389:6
+   level-deletion margins: [(0, -0.0022544903089694035, -1), (1, 0.519768365813178, 1), (2, -0.04245891945161162, -1)] | best BLOCK (0, 1) 0.594998666100 sign 1
+   TOPSPLIT slack -0.002254490309 sign -1 (W(F|L1)=0.597253156409 W(F|U-L1)=0.597253156409)
+KK k=3 uc=True L=2 W==closed:True W=0.553682 W(G)=0.321888 W(B)=0.693147 sign(W-WG)=1 sign(WG-WB)=-1 killer=False
+KK k=4 uc=True L=2 W==closed:True W=0.767012 W(G)=0.597253 W(B)=0.965663 sign(W-WG)=1 sign(WG-WB)=-1 killer=False
+KK k=5 uc=True L=2 W==closed:True W=0.935641 W(G)=0.833961 W(B)=1.194506 sign(W-WG)=1 sign(WG-WB)=-1 killer=False
+KK k=6 uc=True L=2 W==closed:True W=1.073797 W(G)=1.039721 W(B)=1.389936 sign(W-WG)=1 sign(WG-WB)=-1 killer=False
+KK k=7 uc=True L=2 W==closed:True W=1.190076 W(G)=1.220680 W(B)=1.559581 sign(W-WG)=-1 sign(WG-WB)=-1 killer=True
+FAM F_7 m=16 n=14 L=2 uc=True W=(7/2)ln2 + (-9/8)ln3 =1.190076307208
+   levels(q): 15/16:7, 7/16:7
+   level-deletion margins: [(0, -0.030604013534159424, -1), (1, -0.3695048490516918, -1)] | best BLOCK (0,) -0.030604013534 sign -1
+   TOPSPLIT slack -0.030604013534 sign -1 (W(F|L1)=1.559581156260 W(F|U-L1)=1.220680320742)
+   DLPOINT best x=a6 margin 0.073545229561 sign 1 ; >=0 at 14 of 14 points
+KK k=8 uc=True L=2 W==closed:True W=1.290005 W(G)=1.381551 W(B)=1.708952 sign(W-WG)=-1 sign(WG-WB)=-1 killer=True
+FAM F_8 m=18 n=16 L=2 uc=True W=(1/3)ln2 + (16/9)ln3 + (-5/9)ln5 =1.290005399800
+   levels(q): 17/18:8, 4/9:8
+   level-deletion margins: [(0, -0.0915456559965282, -1), (1, -0.4189470492393829, -1)] | best BLOCK (0,) -0.091545655997 sign -1
+   TOPSPLIT slack -0.091545655997 sign -1 (W(F|L1)=1.708952449039 W(F|U-L1)=1.381551055796)
+   DLPOINT best x=a7 margin 0.064898867429 sign 1 ; >=0 at 16 of 16 points
+KK k=9 uc=True L=2 W==closed:True W=1.377317 W(G)=1.525933 W(B)=1.842068 sign(W-WG)=-1 sign(WG-WB)=-1 killer=True
+KK k=10 uc=True L=2 W==closed:True W=1.454635 W(G)=1.656604 W(B)=1.961914 sign(W-WG)=-1 sign(WG-WB)=-1 killer=True
+KK k=11 uc=True L=2 W==closed:True W=1.523868 W(G)=1.775734 W(B)=2.070756 sign(W-WG)=-1 sign(WG-WB)=-1 killer=True
+KK k=12 uc=True L=2 W==closed:True W=1.586443 W(G)=1.885041 W(B)=2.170342 sign(W-WG)=-1 sign(WG-WB)=-1 killer=True
+KK k=13 uc=True L=2 W==closed:True W=1.643449 W(G)=1.985903 W(B)=2.262049 sign(W-WG)=-1 sign(WG-WB)=-1 killer=True
+KK k=14 uc=True L=2 W==closed:True W=1.695737 W(G)=2.079442 W(B)=2.346977 sign(W-WG)=-1 sign(WG-WB)=-1 killer=True
+KK k=7 exact diff == (161/72)ln3-(7/2)ln2: True ; 3^23>2^36 True ; k=8 diff == (52/45)ln10-(8/9)ln18: True ; 10^13>18^10 True
+RESULT r56 done
