@@ -248,6 +248,8 @@ Each of these is below the value the Covering Repository listed for it on 8 Nove
 |---|---|---|
 | C(80,14,2,3) | 22 | 23 |
 
+Other results: [sha389-54581/](sha389-54581/README.md) holds the evidence that Sha(389a1)[p] = 0 for every prime p <= 54,581 and every supersingular prime p < 100,000 (released 18 December 2026, computer-assisted, internal referees, not peer reviewed).
+
 ## Check them yourself
 
 ```sh
