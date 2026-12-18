@@ -272,9 +272,11 @@ exactly 16 of the 2^26 3-ary rules on the pentagon avoid a monochromatic K7, all
 [base-sequence-yang-dichotomy-20261219/](base-sequence-yang-dichotomy-20261219/README.md) (Yang's x3 multiplication needs
 base-sequence input and never gives base-sequence output, so it cannot be iterated; 0 survivors among 9.7 and 42.9 billion
 slot-concatenation rules).
-[kakeya-sl2-quadric-20261219/](kakeya-sl2-quadric-20261219/README.md) (Kakeya sets of lines lying inside SL2(R) in R^4
-have dimension 3, via an L^2 tube bound with log^3 loss; Kakeya sets in SL2(F_q) have at least q(q+1)(2q+1)/6 points, exact
-minima 6 for q = 2 and 19 for q = 3; null Kakeya sets of SL2(R) exist; we found no prior statement and have asked experts).
+[kakeya-sl2-quadric-20261219/](kakeya-sl2-quadric-20261219/README.md) (tubes along lines lying inside SL2(R) in R^4
+satisfy an L^2 bound with only a log^3 loss; Kakeya sets in SL2(F_q) have at least q(q+1)(2q+1)/6 points, exact minima 6 for
+q = 2 and 19 for q = 3; Kakeya sets of SL2(R) of measure zero exist. That such Kakeya sets have dimension 3 follows from
+Wang-Zahl, arXiv:2502.17655, Theorem 1.2, via the projection (x2, x3, x4), and is credited to them; plus the KK-14 follow-up:
+the thick-grain sharpness bound and the F_3^4 foliated minimum 24).
 
 ## Check them yourself
 

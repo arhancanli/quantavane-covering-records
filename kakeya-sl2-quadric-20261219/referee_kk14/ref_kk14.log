@@ -1,0 +1,6 @@
+START Sat Dec 19 03:34:59 +04 2026
+RESULT REF q=3 dirs_with_lines 19 product 100663296 exact_min 24 leafmin {0: 14, 1: 12, 2: 3} red_sum 29 secs 2.3
+RESULT REF q=5 witness_check ok True dirs_covered 125 of 125 size 244
+RESULT REF q=5 offplane 125 dirs_with_lines 125 lines_per_dir {0: [4], 1: [10, 30], 2: [4], 3: [6], 4: [6]} localsearch_best 244
+{"points": 81, "dirs": 40, "offplane": 27, "multi_s": 0, "dirs_with_lines": 19, "lines_per_dir": {"0": [2], "1": [4], "2": [0, 6]}, "dirs_per_leaf": {"0": 12, "1": 6, "2": 9}, "product_total": 100663296, "halves": [11520, 8192], "exact_min": 24, "distinct_pairs_at_min": 1440, "leaf_minima": {"0": 14, "1": 12, "2": 3}, "red_sum_leaf_minima": 29}
+END Sat Dec 19 03:39:02 +04 2026
