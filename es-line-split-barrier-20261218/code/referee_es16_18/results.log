@@ -1,0 +1,32 @@
+RESULT refsig G=99 N=3 count=2 no_line_split=0
+RESULT refsig G=99 N=4 count=8 no_line_split=0
+RESULT refsig G=99 N=5 count=62 no_line_split=0
+RESULT refsig G=99 N=6 count=908 no_line_split=0
+RESULT refsig G=99 N=7 count=24698 no_line_split=0
+RESULT refsig G=99 N=8 count=1232944 no_line_split=0
+RESULT refsig G=5 N=3 count=2 no_line_split=0
+RESULT refsig G=5 N=4 count=8 no_line_split=0
+RESULT refsig G=5 N=5 count=54 no_line_split=0
+RESULT refsig G=5 N=6 count=496 no_line_split=0
+RESULT refsig G=5 N=7 count=4262 no_line_split=0
+RESULT refsig G=5 N=8 count=19870 no_line_split=0
+RESULT refsig G=5 N=9 count=0 no_line_split=0
+RESULT refsig G=6 N=3 count=2 no_line_split=0
+RESULT refsig G=6 N=4 count=8 no_line_split=0
+RESULT refsig G=6 N=5 count=62 no_line_split=0
+RESULT refsig G=6 N=6 count=892 no_line_split=0
+RESULT refsig G=6 N=7 count=22402 no_line_split=0
+RESULT refsig G=6 N=8 count=912128 no_line_split=0
+START lp8 19870
+RESULT lp8 n=5 N=8 sets=19870 float_t*>1:0 max_t*=1.000000000 argmax exact lo=1 hi=1
+RESULT refpts myE5.txt n=5 N=8 collinear_triples=0 maxgon=4 distinct_line_partitions=28 good=2 LINESPLIT=HOLDS
+RESULT refpts myE6.txt n=6 N=16 collinear_triples=0 maxgon=5 distinct_line_partitions=120 good=1 LINESPLIT=HOLDS
+RESULT refpts myE7.txt n=7 N=32 collinear_triples=0 maxgon=6 distinct_line_partitions=496 good=0 LINESPLIT=FAILS
+RESULT refpts myE8.txt n=8 N=64 collinear_triples=0 maxgon=7 distinct_line_partitions=2016 good=0 LINESPLIT=FAILS
+LP n=5 N=6: sets=496 max_t*=3/4 exact (lo=hi) sets_at_max=496
+LP n=5 N=7: sets=4262 max_t*=7/8 exact sets_at_max=4262
+LP n=6 N=6: sets=892 max_t*=15/32 exact sets_at_max=8
+Prop F n=6 N=5: 6 sets with t*>N/sum(m_a); max t*=12/31 vs 5/13
+S16 cert: 19 cols all typed, cover min=max=1, type sums all 1, m_a=1,4,6,4,1 sum 16 => t*=1 exactly; PART* x-order: 0 partitions
+ES-16 cores: cL_kR 1 set 5 values 0 good; cL_kL 3/8/0; cR_kR 3/8/0; cL_cR 14/13/0; all valid signotopes, pentagon-free
+checkA: core pentagons=0, convex quads=37, (cL,kR) rules 32, good 0, mono quad (2,3,4,5)

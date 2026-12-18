@@ -1,0 +1,1 @@
+RESULT es17_splitA pts E8.txt n=8 N=64 maxgon=7 ngon_free=1 splits_tried=8057 good=0 first_good_mask=0 LINESPLIT=FAILS

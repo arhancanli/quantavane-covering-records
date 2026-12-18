@@ -1,0 +1,2 @@
+{"tag": "E_6", "n": 6, "N": 16, "maxgon": 5, "ngon_free": true, "maxabs": 4800300000, "line_splits": 120, "good_line_splits": 1, "first_good": [4, 5, 6, 7, 8, 9, 10, 14], "reps_form_cup": true, "max_blocks_cut_by_a_line": 2, "parity_split_ok": true, "lemmaB_adjacent_blocks_have_(n-1)gon": true}
+RESULT es17_lineB E_6 n=6 N=16 maxgon=5 line_splits=120 good=1 LINESPLIT=HOLDS

@@ -1,0 +1,6 @@
+RESULT es18_sig N=3 n=99 extensions=2 99-gon-free=2 lp=0 FPART*_fail=0 max_t*_hi=0 (lo None) min_slack=1
+RESULT es18_sig N=4 n=99 extensions=8 99-gon-free=8 lp=0 FPART*_fail=0 max_t*_hi=0 (lo None) min_slack=1
+RESULT es18_sig N=5 n=99 extensions=62 99-gon-free=62 lp=0 FPART*_fail=0 max_t*_hi=0 (lo None) min_slack=1
+RESULT es18_sig N=6 n=99 extensions=908 99-gon-free=908 lp=0 FPART*_fail=0 max_t*_hi=0 (lo None) min_slack=1
+RESULT es18_sig N=7 n=99 extensions=24698 99-gon-free=24698 lp=0 FPART*_fail=0 max_t*_hi=0 (lo None) min_slack=1
+nice -n 5 $PY code/es18_fpart.py sig 7 99 --start 99  1.86s user 0.12s system 40% cpu 4.844 total

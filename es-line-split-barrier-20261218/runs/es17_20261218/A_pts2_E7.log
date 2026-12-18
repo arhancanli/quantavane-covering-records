@@ -1,0 +1,4 @@
+START pts2 E7 Fri Dec 18 23:11:25 +04 2026
+RESULT es17_splitA pts E7.txt n=7 N=32 maxgon=6 ngon_free=1 splits_tried=1978 good=0 first_good_mask=0 LINESPLIT=FAILS
+RESULT es17_splitA pts2 E7.txt n=7 N=32 distinct_line_splits=496 pairs=122760 xor_good=68 wedge_good=38
+END Fri Dec 18 23:11:44 +04 2026

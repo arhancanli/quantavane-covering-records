@@ -1,0 +1,7 @@
+RESULT es18_sig N=3 n=5 extensions=2 5-gon-free=2 lp=0 FPART*_fail=0 max_t*_hi=0 (lo None) min_slack=1
+RESULT es18_sig N=4 n=5 extensions=8 5-gon-free=8 lp=0 FPART*_fail=0 max_t*_hi=0 (lo None) min_slack=1
+RESULT es18_sig N=5 n=5 extensions=62 5-gon-free=54 lp=0 FPART*_fail=0 max_t*_hi=0 (lo None) min_slack=1
+RESULT es18_sig N=6 n=5 extensions=760 5-gon-free=496 lp=0 FPART*_fail=0 max_t*_hi=0 (lo None) min_slack=1
+RESULT es18_sig N=7 n=5 extensions=12088 5-gon-free=4262 lp=0 FPART*_fail=0 max_t*_hi=0 (lo None) min_slack=1
+RESULT es18_sig N=8 n=5 extensions=173352 5-gon-free=19870 lp=0 FPART*_fail=0 max_t*_hi=0 (lo None) min_slack=1
+RESULT es18_sig N=9 n=5 extensions=1328066 5-gon-free=0 lp=0 FPART*_fail=0 max_t*_hi=0 (lo None) min_slack=1

@@ -1,0 +1,6 @@
+RESULT es18_uw N=3 n=5 free=2 SUMMAX_fail=0 UW_fail=0 max_gap=0 ex=None
+RESULT es18_uw N=4 n=5 free=8 SUMMAX_fail=0 UW_fail=0 max_gap=0 ex=None
+RESULT es18_uw N=5 n=5 free=54 SUMMAX_fail=0 UW_fail=0 max_gap=0 ex=None
+RESULT es18_uw N=6 n=5 free=496 SUMMAX_fail=0 UW_fail=0 max_gap=0 ex=None
+RESULT es18_uw N=7 n=5 free=4262 SUMMAX_fail=0 UW_fail=0 max_gap=0 ex=None
+RESULT es18_uw N=8 n=5 free=19870 SUMMAX_fail=0 UW_fail=0 max_gap=0 ex=None

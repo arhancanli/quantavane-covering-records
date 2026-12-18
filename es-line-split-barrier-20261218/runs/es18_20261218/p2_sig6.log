@@ -1,0 +1,5 @@
+RESULT es18_p2_sig N=3 n=6 signotopes=2 6-gon-free=2 max_t*=0.300000000 FPART*=HOLDS min_slack=0.700000000
+RESULT es18_p2_sig N=4 n=6 signotopes=8 6-gon-free=8 max_t*=0.363636364 FPART*=HOLDS min_slack=0.636363636
+RESULT es18_p2_sig N=5 n=6 signotopes=62 6-gon-free=62 max_t*=0.454545455 FPART*=HOLDS min_slack=0.545454545
+RESULT es18_p2_sig N=6 n=6 signotopes=908 6-gon-free=892 max_t*=0.468750000 FPART*=HOLDS min_slack=0.531250000
+RESULT es18_p2_sig N=7 n=6 signotopes=24698 6-gon-free=22402 max_t*=0.538461538 FPART*=HOLDS min_slack=0.461538462

@@ -1,0 +1,7 @@
+RESULT es18_sig N=3 n=5 extensions=2 5-gon-free=2 lp=2 FPART*_fail=0 max_t*_hi=3/7 (lo 3/7) min_slack=4/7
+RESULT es18_sig N=4 n=5 extensions=8 5-gon-free=8 lp=8 FPART*_fail=0 max_t*_hi=4/7 (lo 4/7) min_slack=3/7
+RESULT es18_sig N=5 n=5 extensions=62 5-gon-free=54 lp=54 FPART*_fail=0 max_t*_hi=5/8 (lo 5/8) min_slack=3/8
+RESULT es18_sig N=6 n=5 extensions=760 5-gon-free=496 lp=496 FPART*_fail=0 max_t*_hi=3/4 (lo 3/4) min_slack=1/4
+RESULT es18_sig N=7 n=5 extensions=12088 5-gon-free=4262 lp=4262 FPART*_fail=0 max_t*_hi=7/8 (lo 7/8) min_slack=1/8
+RESULT es18_sig N=8 n=5 extensions=173352 5-gon-free=19870 lp=19870 FPART*_fail=0 max_t*_hi=1 (lo 1) min_slack=0
+nice -n 5 $PY code/es18_fpart.py sig 8 5  101.05s user 1.02s system 40% cpu 4:14.92 total

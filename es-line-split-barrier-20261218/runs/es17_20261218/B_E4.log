@@ -1,0 +1,5 @@
+{"tag": "E_4", "n": 4, "N": 4, "maxgon": 3, "ngon_free": true, "maxabs": 9009000, "line_splits": 6, "good_line_splits": 3, "first_good": [0, 1], "max_blocks_cut_by_a_line": 1, "parity_split_ok": true, "lemmaB_adjacent_blocks_have_(n-1)gon": true}
+RESULT es17_lineB E_4 n=4 N=4 maxgon=3 line_splits=6 good=3 LINESPLIT=HOLDS
+real 0.03
+user 0.01
+sys 0.00

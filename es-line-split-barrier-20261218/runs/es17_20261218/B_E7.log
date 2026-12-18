@@ -1,0 +1,2 @@
+{"tag": "E_7", "n": 7, "N": 32, "maxgon": 6, "ngon_free": true, "maxabs": 419777895000, "line_splits": 496, "good_line_splits": 0, "first_good": null, "reps_form_cup": true, "max_blocks_cut_by_a_line": 2, "parity_split_ok": true, "lemmaB_adjacent_blocks_have_(n-1)gon": true}
+RESULT es17_lineB E_7 n=7 N=32 maxgon=6 line_splits=496 good=0 LINESPLIT=FAILS

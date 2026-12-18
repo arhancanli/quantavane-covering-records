@@ -1,0 +1,2 @@
+bed E6.txt N=16 n=6 max_gon=5
+RESULT es18_bed E6.txt n=6 xorder t*=1.000000000 lo=1.000000000 hi=1 cols=95 it=6 FPART*=HOLDS 0s

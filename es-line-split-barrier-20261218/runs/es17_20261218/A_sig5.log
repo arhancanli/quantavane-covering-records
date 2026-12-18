@@ -1,0 +1,5 @@
+RESULT es17_splitA sig n=5 sidegon=4 chunk=0/1 N=5 ngon_free=54 no_split=0
+RESULT es17_splitA sig n=5 sidegon=4 chunk=0/1 N=6 ngon_free=496 no_split=0
+RESULT es17_splitA sig n=5 sidegon=4 chunk=0/1 N=7 ngon_free=4262 no_split=0
+RESULT es17_splitA sig n=5 sidegon=4 chunk=0/1 N=8 ngon_free=19870 no_split=0
+RESULT es17_splitA sig n=5 sidegon=4 chunk=0/1 N=9 ngon_free=0 no_split=0

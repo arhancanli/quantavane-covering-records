@@ -1,0 +1,2 @@
+RESULT es18_summax etv_7_7_7.txt n=7 N=32 m_a=[1, 5, 10, 10, 5, 1] sum=32 SUMMAX=HOLDS
+RESULT es18_summax E7.txt n=7 N=32 m_a=[1, 5, 10, 10, 5, 1] sum=32 SUMMAX=HOLDS

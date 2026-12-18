@@ -1,0 +1,5 @@
+RESULT es18_uw N=3 n=6 free=2 SUMMAX_fail=0 UW_fail=0 max_gap=0 ex=None
+RESULT es18_uw N=4 n=6 free=8 SUMMAX_fail=0 UW_fail=0 max_gap=0 ex=None
+RESULT es18_uw N=5 n=6 free=62 SUMMAX_fail=0 UW_fail=6 max_gap=1/403 ex=('12/31', '5/13', ['3/31', '3/31', '2/31', '2/31', '2/31'])
+RESULT es18_uw N=6 n=6 free=892 SUMMAX_fail=0 UW_fail=8 max_gap=3/416 ex=('15/32', '6/13', ['3/32', '3/32', '3/32', '1/16', '1/16', '1/16'])
+RESULT es18_uw N=7 n=6 free=22402 SUMMAX_fail=0 UW_fail=798 max_gap=2/285 ex=('9/19', '7/15', ['1/19', '1/19', '3/38', '1/19', '3/38', '3/38', '3/38'])

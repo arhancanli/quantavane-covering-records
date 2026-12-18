@@ -1,0 +1,2 @@
+bed etv_7_7_7.txt N=32 n=7 max_gon=6
+RESULT es18_bed etv_7_7_7.txt n=7 xorder t*=1.000000000 lo=1.000000000 hi=1 cols=232 it=11 FPART*=HOLDS 258s
