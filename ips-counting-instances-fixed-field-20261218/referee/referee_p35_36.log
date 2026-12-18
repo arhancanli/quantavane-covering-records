@@ -1,0 +1,5 @@
+RESULT F frobenius ok=240 bad=0 reds_caught=89/142
+RESULT G grid div_ok=4 grid_vanish_ok=4 red_caught=3 red_missed=1 tel_ok=4
+RESULT E elgt_type Dcert_ok=8 Kprime_ok=4 N_struct_eq_ml=8 Sprime_ok=4 flit_multilinear=4 lit_ok=4 lit_red_caught=4 max_terms_h=13808
+RESULT KS K_ok=504 K_red_caught=504 S_ok=504 bool_ok=300 sat_red_ok=789 unsat_but_beta_in_formal_R=207
+DONE seconds=34.5

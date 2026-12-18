@@ -1,0 +1,1514 @@
+START factory D2-IPS36 2026-12-18 21:22:51 seed 36
+CERT subsetsum p=7 n=5 r=5 beta=6 ok=True terms=723
+CERT subsetsum p=11 n=8 r=8 beta=9 ok=True terms=98257
+CERT subsetsum p=11 n=8 r=8 beta=10 ok=True terms=97918
+CERT subsetsum p=5 n=3 r=3 beta=4 ok=True terms=45
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=135
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=141
+SURVIVOR {"p": 5, "n": 3, "nodes": [["A", [["A", [["N", ["V", 0]], ["V", 2]]], ["M", [[["V", 2], 4]], 3]]]], "w": [3], "beta": 3}
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=138
+SURVIVOR {"p": 7, "n": 4, "nodes": [["V", 3], ["A", [["V", 3], ["V", 2]]], ["V", 3], ["V", 1]], "w": [3, 2, 4, 6], "beta": 3}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["V", 3], ["A", [["V", 3], ["V", 2]]], ["V", 3], ["V", 1]], "w": [3, 2, 4, 6], "beta": 4}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["V", 3], ["A", [["V", 3], ["V", 2]]], ["V", 3], ["V", 1]], "w": [3, 2, 4, 6], "beta": 5}
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=29
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=29
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=29
+CERT knap p=3 n=6 r=1 beta=1 ok=True terms=3
+CERT knap p=3 n=3 r=1 beta=2 ok=True terms=3
+SURVIVOR {"p": 5, "n": 4, "nodes": [["O", [["N", ["V", 2]], ["V", 2]]], ["V", 3], ["O", [["A", [["N", ["V", 2]], ["N", ["V", 1]]]], ["A", [["V", 1], ["V", 1]]]]]], "w": [3, 3, 4], "beta": 4}
+CERT knap p=3 n=4 r=1 beta=1 ok=True terms=7
+CERT knap p=5 n=5 r=2 beta=2 ok=True terms=402
+CERT knap p=5 n=5 r=2 beta=3 ok=True terms=405
+SURVIVOR {"p": 5, "n": 5, "nodes": [["V", 4], ["A", [["V", 4], ["M", [[["V", 1], 3], [["V", 0], 1]], 1]]]], "w": [1, 4], "beta": 4}
+CERT knap p=3 n=6 r=1 beta=2 ok=True terms=9
+SURVIVOR {"p": 7, "n": 3, "nodes": [["V", 2], ["A", [["N", ["V", 2]], ["V", 1]]], ["V", 0], ["M", [[["M", [[["V", 2], 1]], 5], 3]], 2], ["M", [[["V", 0], 4]], 6]], "w": [1, 4, 2, 1, 6], "beta": 5}
+CERT knap p=5 n=4 r=1 beta=1 ok=True terms=6
+CERT knap p=5 n=4 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=4 r=1 beta=4 ok=True terms=7
+SURVIVOR {"p": 7, "n": 5, "nodes": [["O", [["V", 3], ["N", ["V", 3]]]], ["O", [["N", ["V", 0]], ["V", 3]]], ["M", [[["V", 1], 5], [["N", ["V", 0]], 5]], 1], ["O", [["M", [[["V", 3], 2]], 6], ["M", [[["N", ["V", 3]], 5]], 5]]], ["O", [["M", [[["N", ["V", 0]], 6]], 4], ["O", [["V", 2], ["V", 0]]]]]], "w": [3, 6, 3, 3, 6], "beta": 0}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["O", [["V", 3], ["N", ["V", 3]]]], ["O", [["N", ["V", 0]], ["V", 3]]], ["M", [[["V", 1], 5], [["N", ["V", 0]], 5]], 1], ["O", [["M", [[["V", 3], 2]], 6], ["M", [[["N", ["V", 3]], 5]], 5]]], ["O", [["M", [[["N", ["V", 0]], 6]], 4], ["O", [["V", 2], ["V", 0]]]]]], "w": [3, 6, 3, 3, 6], "beta": 3}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["O", [["V", 3], ["N", ["V", 3]]]], ["O", [["N", ["V", 0]], ["V", 3]]], ["M", [[["V", 1], 5], [["N", ["V", 0]], 5]], 1], ["O", [["M", [[["V", 3], 2]], 6], ["M", [[["N", ["V", 3]], 5]], 5]]], ["O", [["M", [[["N", ["V", 0]], 6]], 4], ["O", [["V", 2], ["V", 0]]]]]], "w": [3, 6, 3, 3, 6], "beta": 6}
+CERT knap p=5 n=3 r=2 beta=2 ok=True terms=112
+CERT knap p=5 n=3 r=2 beta=1 ok=True terms=114
+CERT knap p=5 n=3 r=2 beta=4 ok=True terms=121
+CERT knap p=3 n=4 r=1 beta=1 ok=True terms=3
+CERT knap p=5 n=5 r=2 beta=3 ok=True terms=27
+CERT knap p=5 n=5 r=2 beta=4 ok=True terms=26
+SURVIVOR {"p": 7, "n": 4, "nodes": [["V", 0], ["A", [["V", 0], ["V", 0]]], ["M", [[["V", 2], 3], [["O", [["V", 1], ["N", ["V", 1]]]], 6]], 0], ["O", [["V", 2], ["V", 0]]]], "w": [5, 2, 1, 2], "beta": 1}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["V", 0], ["A", [["V", 0], ["V", 0]]], ["M", [[["V", 2], 3], [["O", [["V", 1], ["N", ["V", 1]]]], 6]], 0], ["O", [["V", 2], ["V", 0]]]], "w": [5, 2, 1, 2], "beta": 3}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["V", 0], ["A", [["V", 0], ["V", 0]]], ["M", [[["V", 2], 3], [["O", [["V", 1], ["N", ["V", 1]]]], 6]], 0], ["O", [["V", 2], ["V", 0]]]], "w": [5, 2, 1, 2], "beta": 4}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["V", 0], ["A", [["V", 0], ["V", 0]]], ["M", [[["V", 2], 3], [["O", [["V", 1], ["N", ["V", 1]]]], 6]], 0], ["O", [["V", 2], ["V", 0]]]], "w": [5, 2, 1, 2], "beta": 5}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["V", 0], ["A", [["V", 0], ["V", 0]]], ["M", [[["V", 2], 3], [["O", [["V", 1], ["N", ["V", 1]]]], 6]], 0], ["O", [["V", 2], ["V", 0]]]], "w": [5, 2, 1, 2], "beta": 6}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["O", [["M", [[["V", 0], 3], [["N", ["V", 1]], 4]], 2], ["M", [[["V", 1], 3]], 3]]], ["V", 1], ["N", ["V", 4]]], "w": [4, 3, 3], "beta": 1}
+CERT knap p=7 n=6 r=2 beta=1 ok=True terms=689
+CERT knap p=7 n=6 r=2 beta=3 ok=True terms=712
+CERT knap p=7 n=6 r=2 beta=6 ok=True terms=693
+SURVIVOR {"p": 5, "n": 6, "nodes": [["A", [["O", [["V", 0], ["V", 1]]], ["O", [["N", ["V", 5]], ["N", ["V", 0]]]]]], ["M", [[["V", 1], 1]], 3], ["M", [[["V", 5], 2], [["M", [[["N", ["V", 4]], 3]], 2], 1]], 2]], "w": [2, 2, 1], "beta": 4}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["A", [["A", [["N", ["V", 1]], ["N", ["V", 1]]]], ["O", [["V", 2], ["N", ["V", 0]]]]]], ["A", [["V", 2], ["V", 1]]], ["V", 2]], "w": [2, 1, 4], "beta": 3}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["A", [["A", [["N", ["V", 1]], ["N", ["V", 1]]]], ["O", [["V", 2], ["N", ["V", 0]]]]]], ["A", [["V", 2], ["V", 1]]], ["V", 2]], "w": [2, 1, 4], "beta": 4}
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=41
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=39
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=41
+SURVIVOR {"p": 5, "n": 3, "nodes": [["O", [["O", [["V", 2], ["N", ["V", 2]]]], ["M", [[["V", 1], 4], [["V", 1], 3]], 3]]], ["M", [[["N", ["V", 1]], 4]], 2], ["A", [["A", [["N", ["V", 2]], ["N", ["V", 0]]]], ["A", [["N", ["V", 0]], ["N", ["V", 0]]]]]]], "w": [4, 4, 2], "beta": 0}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["O", [["O", [["V", 2], ["N", ["V", 2]]]], ["M", [[["V", 1], 4], [["V", 1], 3]], 3]]], ["M", [[["N", ["V", 1]], 4]], 2], ["A", [["A", [["N", ["V", 2]], ["N", ["V", 0]]]], ["A", [["N", ["V", 0]], ["N", ["V", 0]]]]]]], "w": [4, 4, 2], "beta": 2}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["O", [["O", [["V", 2], ["N", ["V", 2]]]], ["M", [[["V", 1], 4], [["V", 1], 3]], 3]]], ["M", [[["N", ["V", 1]], 4]], 2], ["A", [["A", [["N", ["V", 2]], ["N", ["V", 0]]]], ["A", [["N", ["V", 0]], ["N", ["V", 0]]]]]]], "w": [4, 4, 2], "beta": 3}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["V", 2], 4]], 0], ["O", [["O", [["N", ["V", 3]], ["V", 0]]], ["M", [[["V", 2], 2]], 4]]], ["M", [[["N", ["V", 1]], 4], [["V", 1], 2]], 0]], "w": [3, 4, 3], "beta": 1}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["O", [["N", ["V", 3]], ["V", 3]]], ["M", [[["O", [["N", ["V", 4]], ["V", 3]]], 2]], 2], ["M", [[["N", ["V", 2]], 4], [["V", 0], 4]], 3]], "w": [3, 1, 4], "beta": 0}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["O", [["N", ["V", 3]], ["V", 3]]], ["M", [[["O", [["N", ["V", 4]], ["V", 3]]], 2]], 2], ["M", [[["N", ["V", 2]], 4], [["V", 0], 4]], 3]], "w": [3, 1, 4], "beta": 1}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["N", ["V", 3]], 2]], 4]], "w": [1], "beta": 1}
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=23
+CERT knap p=5 n=5 r=1 beta=3 ok=True terms=23
+CERT knap p=5 n=5 r=1 beta=4 ok=True terms=24
+SURVIVOR {"p": 5, "n": 3, "nodes": [["V", 2], ["A", [["V", 1], ["N", ["V", 2]]]], ["O", [["N", ["V", 0]], ["V", 2]]]], "w": [1, 1, 3], "beta": 2}
+CERT knap p=7 n=3 r=2 beta=2 ok=True terms=87
+CERT knap p=7 n=3 r=2 beta=3 ok=True terms=86
+CERT knap p=7 n=3 r=2 beta=5 ok=True terms=83
+CERT knap p=7 n=3 r=2 beta=6 ok=True terms=82
+SURVIVOR {"p": 5, "n": 3, "nodes": [["A", [["M", [[["N", ["V", 2]], 4]], 4], ["A", [["N", ["V", 2]], ["V", 1]]]]], ["V", 2]], "w": [1, 1], "beta": 2}
+CERT knap p=5 n=3 r=2 beta=3 ok=True terms=121
+CERT knap p=5 n=3 r=2 beta=4 ok=True terms=128
+CERT knap p=3 n=5 r=1 beta=2 ok=True terms=21
+SURVIVOR {"p": 7, "n": 5, "nodes": [["A", [["V", 4], ["M", [[["N", ["V", 1]], 1], [["V", 3], 1]], 4]]], ["O", [["V", 1], ["M", [[["V", 2], 3]], 5]]], ["A", [["V", 1], ["V", 0]]]], "w": [4, 6, 5], "beta": 1}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["A", [["V", 4], ["M", [[["N", ["V", 1]], 1], [["V", 3], 1]], 4]]], ["O", [["V", 1], ["M", [[["V", 2], 3]], 5]]], ["A", [["V", 1], ["V", 0]]]], "w": [4, 6, 5], "beta": 2}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["A", [["V", 4], ["M", [[["N", ["V", 1]], 1], [["V", 3], 1]], 4]]], ["O", [["V", 1], ["M", [[["V", 2], 3]], 5]]], ["A", [["V", 1], ["V", 0]]]], "w": [4, 6, 5], "beta": 3}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["A", [["V", 4], ["M", [[["N", ["V", 1]], 1], [["V", 3], 1]], 4]]], ["O", [["V", 1], ["M", [[["V", 2], 3]], 5]]], ["A", [["V", 1], ["V", 0]]]], "w": [4, 6, 5], "beta": 5}
+CERT knap p=3 n=5 r=1 beta=2 ok=True terms=3
+CERT knap p=3 n=6 r=1 beta=2 ok=True terms=6
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["M", [[["V", 2], 6], [["N", ["V", 2]], 6]], 4], ["O", [["N", ["V", 1]], ["N", ["V", 0]]]]]], ["V", 0], ["A", [["M", [[["N", ["V", 2]], 2], [["N", ["V", 1]], 3]], 5], ["V", 3]]]], "w": [4, 3, 4], "beta": 1}
+CERT knap p=7 n=4 r=3 beta=2 ok=True terms=4386
+CERT knap p=7 n=4 r=3 beta=5 ok=True terms=4369
+CERT knap p=7 n=4 r=3 beta=6 ok=True terms=4772
+CERT knap p=7 n=4 r=2 beta=1 ok=True terms=65
+CERT knap p=7 n=4 r=2 beta=4 ok=True terms=68
+CERT knap p=7 n=4 r=2 beta=5 ok=True terms=65
+SURVIVOR {"p": 5, "n": 3, "nodes": [["M", [[["N", ["V", 0]], 3], [["V", 0], 3]], 2], ["N", ["V", 1]]], "w": [4, 2], "beta": 1}
+CERT knap p=5 n=3 r=2 beta=3 ok=True terms=7
+SURVIVOR {"p": 5, "n": 3, "nodes": [["M", [[["N", ["V", 0]], 3], [["V", 0], 3]], 2], ["N", ["V", 1]]], "w": [4, 2], "beta": 4}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["V", 2], ["N", ["V", 0]]]], ["A", [["V", 0], ["N", ["V", 0]]]], ["V", 1], ["A", [["A", [["V", 0], ["V", 0]]], ["O", [["V", 1], ["V", 2]]]]]], "w": [1, 6, 1, 3], "beta": 5}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["V", 2], ["N", ["V", 0]]]], ["A", [["V", 0], ["N", ["V", 0]]]], ["V", 1], ["A", [["A", [["V", 0], ["V", 0]]], ["O", [["V", 1], ["V", 2]]]]]], "w": [1, 6, 1, 3], "beta": 6}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["O", [["A", [["V", 1], ["V", 1]]], ["V", 2]]], ["O", [["N", ["V", 1]], ["N", ["V", 4]]]]], "w": [3, 1], "beta": 0}
+CERT knap p=7 n=6 r=2 beta=2 ok=True terms=351
+CERT knap p=7 n=6 r=2 beta=5 ok=True terms=353
+CERT knap p=7 n=6 r=2 beta=6 ok=True terms=348
+SURVIVOR {"p": 7, "n": 5, "nodes": [["M", [[["M", [[["V", 2], 4], [["V", 3], 2]], 0], 6], [["A", [["V", 3], ["V", 3]]], 5]], 3], ["M", [[["V", 4], 1]], 1]], "w": [2, 1], "beta": 2}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["M", [[["M", [[["V", 2], 4], [["V", 3], 2]], 0], 6], [["A", [["V", 3], ["V", 3]]], 5]], 3], ["M", [[["V", 4], 1]], 1]], "w": [2, 1], "beta": 3}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["V", 1], ["O", [["V", 0], ["N", ["V", 2]]]], ["V", 0]], "w": [1, 2, 3], "beta": 4}
+CERT knap p=5 n=4 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=4 r=1 beta=3 ok=True terms=7
+CERT knap p=5 n=4 r=1 beta=4 ok=True terms=6
+CERT knap p=3 n=3 r=1 beta=2 ok=True terms=3
+CERT knap p=3 n=4 r=1 beta=1 ok=True terms=3
+SURVIVOR {"p": 7, "n": 5, "nodes": [["M", [[["N", ["V", 2]], 6]], 2], ["A", [["N", ["V", 4]], ["N", ["V", 1]]]], ["N", ["V", 3]], ["V", 3], ["A", [["V", 4], ["V", 2]]]], "w": [6, 3, 5, 6, 2], "beta": 3}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["M", [[["N", ["V", 2]], 6]], 2], ["A", [["N", ["V", 4]], ["N", ["V", 1]]]], ["N", ["V", 3]], ["V", 3], ["A", [["V", 4], ["V", 2]]]], "w": [6, 3, 5, 6, 2], "beta": 4}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["O", [["N", ["V", 0]], ["V", 0]]], ["M", [[["M", [[["V", 0], 2]], 1], 4]], 0], ["A", [["V", 1], ["V", 3]]]], "w": [4, 3, 3], "beta": 1}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["O", [["N", ["V", 0]], ["V", 0]]], ["M", [[["M", [[["V", 0], 2]], 1], 4]], 0], ["A", [["V", 1], ["V", 3]]]], "w": [4, 3, 3], "beta": 3}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["O", [["N", ["V", 0]], ["V", 0]]], ["M", [[["M", [[["V", 0], 2]], 1], 4]], 0], ["A", [["V", 1], ["V", 3]]]], "w": [4, 3, 3], "beta": 4}
+CERT knap p=3 n=6 r=1 beta=2 ok=True terms=3
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=28
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=28
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=22
+CERT knap p=3 n=3 r=1 beta=2 ok=True terms=42
+SURVIVOR {"p": 7, "n": 5, "nodes": [["V", 0], ["O", [["N", ["V", 0]], ["V", 3]]], ["O", [["M", [[["N", ["V", 2]], 2]], 4], ["V", 0]]], ["O", [["N", ["V", 3]], ["N", ["V", 2]]]], ["A", [["M", [[["V", 3], 6], [["V", 4], 3]], 6], ["A", [["V", 4], ["N", ["V", 2]]]]]]], "w": [3, 5, 5, 4, 1], "beta": 0}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["V", 0], ["O", [["N", ["V", 0]], ["V", 3]]], ["O", [["M", [[["N", ["V", 2]], 2]], 4], ["V", 0]]], ["O", [["N", ["V", 3]], ["N", ["V", 2]]]], ["A", [["M", [[["V", 3], 6], [["V", 4], 3]], 6], ["A", [["V", 4], ["N", ["V", 2]]]]]]], "w": [3, 5, 5, 4, 1], "beta": 1}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["V", 0], ["O", [["N", ["V", 0]], ["V", 3]]], ["O", [["M", [[["N", ["V", 2]], 2]], 4], ["V", 0]]], ["O", [["N", ["V", 3]], ["N", ["V", 2]]]], ["A", [["M", [[["V", 3], 6], [["V", 4], 3]], 6], ["A", [["V", 4], ["N", ["V", 2]]]]]]], "w": [3, 5, 5, 4, 1], "beta": 4}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["A", [["V", 2], ["N", ["V", 1]]]], ["M", [[["V", 5], 1]], 2]], "w": [1, 2], "beta": 2}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["A", [["V", 2], ["N", ["V", 1]]]], ["M", [[["V", 5], 1]], 2]], "w": [1, 2], "beta": 3}
+CERT knap p=5 n=6 r=2 beta=4 ok=True terms=135
+CERT knap p=3 n=5 r=1 beta=2 ok=True terms=4
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["V", 2], ["V", 2]]], ["V", 3], ["M", [[["V", 1], 5]], 3], ["N", ["V", 1]]], "w": [1, 1, 3, 6], "beta": 3}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["V", 2], ["V", 2]]], ["V", 3], ["M", [[["V", 1], 5]], 3], ["N", ["V", 1]]], "w": [1, 1, 3, 6], "beta": 4}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["V", 2], ["V", 2]]], ["V", 3], ["M", [[["V", 1], 5]], 3], ["N", ["V", 1]]], "w": [1, 1, 3, 6], "beta": 5}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["M", [[["V", 1], 2]], 3]], "w": [1], "beta": 1}
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=23
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=23
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=24
+SURVIVOR {"p": 7, "n": 3, "nodes": [["M", [[["V", 0], 6], [["V", 1], 6]], 4], ["O", [["N", ["V", 2]], ["V", 1]]], ["M", [[["A", [["V", 2], ["V", 0]]], 6]], 6], ["V", 1], ["M", [[["N", ["V", 0]], 2]], 6]], "w": [2, 2, 3, 2, 5], "beta": 1}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["M", [[["V", 0], 6], [["V", 1], 6]], 4], ["O", [["N", ["V", 2]], ["V", 1]]], ["M", [[["A", [["V", 2], ["V", 0]]], 6]], 6], ["V", 1], ["M", [[["N", ["V", 0]], 2]], 6]], "w": [2, 2, 3, 2, 5], "beta": 5}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["M", [[["V", 0], 6], [["V", 1], 6]], 4], ["O", [["N", ["V", 2]], ["V", 1]]], ["M", [[["A", [["V", 2], ["V", 0]]], 6]], 6], ["V", 1], ["M", [[["N", ["V", 0]], 2]], 6]], "w": [2, 2, 3, 2, 5], "beta": 6}
+CERT knap p=5 n=6 r=1 beta=2 ok=True terms=6
+CERT knap p=5 n=6 r=1 beta=3 ok=True terms=7
+CERT knap p=5 n=6 r=1 beta=4 ok=True terms=7
+CERT knap p=5 n=5 r=3 beta=1 ok=True terms=213
+SURVIVOR {"p": 7, "n": 4, "nodes": [["O", [["N", ["V", 1]], ["N", ["V", 1]]]], ["M", [[["V", 1], 2]], 3], ["A", [["V", 1], ["V", 0]]], ["A", [["N", ["V", 2]], ["V", 1]]]], "w": [4, 1, 2, 2], "beta": 1}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["O", [["N", ["V", 1]], ["N", ["V", 1]]]], ["M", [[["V", 1], 2]], 3], ["A", [["V", 1], ["V", 0]]], ["A", [["N", ["V", 2]], ["V", 1]]]], "w": [4, 1, 2, 2], "beta": 3}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["O", [["N", ["V", 1]], ["N", ["V", 1]]]], ["M", [[["V", 1], 2]], 3], ["A", [["V", 1], ["V", 0]]], ["A", [["N", ["V", 2]], ["V", 1]]]], "w": [4, 1, 2, 2], "beta": 5}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["O", [["N", ["V", 1]], ["N", ["V", 1]]]], ["M", [[["V", 1], 2]], 3], ["A", [["V", 1], ["V", 0]]], ["A", [["N", ["V", 2]], ["V", 1]]]], "w": [4, 1, 2, 2], "beta": 6}
+CERT knap p=5 n=6 r=2 beta=1 ok=True terms=1217
+SURVIVOR {"p": 5, "n": 6, "nodes": [["M", [[["O", [["N", ["V", 3]], ["V", 5]]], 2]], 3], ["M", [[["N", ["V", 4]], 3]], 1]], "w": [3, 2], "beta": 2}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["M", [[["O", [["N", ["V", 3]], ["V", 5]]], 2]], 3], ["M", [[["N", ["V", 4]], 3]], 1]], "w": [3, 2], "beta": 3}
+CERT knap p=5 n=6 r=2 beta=4 ok=True terms=1230
+CERT knap p=3 n=5 r=1 beta=2 ok=True terms=3
+SURVIVOR {"p": 7, "n": 6, "nodes": [["A", [["A", [["V", 0], ["N", ["V", 0]]]], ["A", [["V", 4], ["V", 0]]]]], ["N", ["V", 1]]], "w": [2, 1], "beta": 2}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["A", [["A", [["V", 0], ["N", ["V", 0]]]], ["A", [["V", 4], ["V", 0]]]]], ["N", ["V", 1]]], "w": [2, 1], "beta": 3}
+CERT knap p=7 n=6 r=2 beta=4 ok=True terms=227
+CERT knap p=7 n=6 r=2 beta=5 ok=True terms=231
+CERT knap p=7 n=6 r=2 beta=6 ok=True terms=226
+CERT knap p=5 n=4 r=3 beta=1 ok=True terms=148
+SURVIVOR {"p": 5, "n": 4, "nodes": [["N", ["V", 2]], ["O", [["V", 1], ["V", 3]]], ["A", [["N", ["V", 0]], ["V", 1]]]], "w": [2, 2, 3], "beta": 3}
+CERT knap p=5 n=5 r=2 beta=3 ok=True terms=107
+CERT knap p=5 n=5 r=2 beta=4 ok=True terms=121
+CERT knap p=7 n=3 r=1 beta=2 ok=True terms=10
+CERT knap p=7 n=3 r=1 beta=3 ok=True terms=11
+CERT knap p=7 n=3 r=1 beta=4 ok=True terms=10
+CERT knap p=7 n=3 r=1 beta=5 ok=True terms=11
+CERT knap p=7 n=3 r=1 beta=6 ok=True terms=9
+CERT knap p=3 n=4 r=1 beta=1 ok=True terms=43
+CERT knap p=7 n=4 r=1 beta=1 ok=True terms=133
+CERT knap p=7 n=4 r=1 beta=2 ok=True terms=142
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["A", [["N", ["V", 3]], ["V", 3]]], ["N", ["V", 1]]]]], "w": [3], "beta": 3}
+CERT knap p=7 n=4 r=1 beta=4 ok=True terms=138
+CERT knap p=7 n=4 r=1 beta=5 ok=True terms=138
+CERT knap p=7 n=4 r=1 beta=6 ok=True terms=133
+CERT knap p=5 n=6 r=1 beta=1 ok=True terms=7
+CERT knap p=5 n=6 r=1 beta=3 ok=True terms=6
+CERT knap p=5 n=6 r=1 beta=4 ok=True terms=7
+CERT knap p=5 n=4 r=2 beta=3 ok=True terms=126
+CERT knap p=3 n=4 r=1 beta=1 ok=True terms=14
+CERT knap p=5 n=5 r=1 beta=1 ok=True terms=7
+CERT knap p=5 n=5 r=1 beta=3 ok=True terms=6
+CERT knap p=5 n=5 r=1 beta=4 ok=True terms=7
+CERT knap p=3 n=6 r=1 beta=2 ok=True terms=14
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["M", [[["V", 3], 4], [["V", 1], 1]], 4], ["N", ["V", 0]]]], ["O", [["V", 2], ["V", 3]]], ["M", [[["A", [["V", 3], ["V", 2]]], 6]], 5], ["A", [["A", [["N", ["V", 3]], ["V", 0]]], ["O", [["N", ["V", 1]], ["N", ["V", 2]]]]]]], "w": [1, 2, 1, 1], "beta": 4}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["M", [[["V", 3], 4], [["V", 1], 1]], 4], ["N", ["V", 0]]]], ["O", [["V", 2], ["V", 3]]], ["M", [[["A", [["V", 3], ["V", 2]]], 6]], 5], ["A", [["A", [["N", ["V", 3]], ["V", 0]]], ["O", [["N", ["V", 1]], ["N", ["V", 2]]]]]]], "w": [1, 2, 1, 1], "beta": 5}
+CERT knap p=7 n=4 r=4 beta=6 ok=True terms=98485
+SURVIVOR {"p": 7, "n": 4, "nodes": [["N", ["V", 3]], ["V", 0], ["A", [["N", ["V", 3]], ["V", 1]]], ["A", [["N", ["V", 2]], ["V", 3]]], ["V", 0]], "w": [2, 3, 1, 5, 2], "beta": 4}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["N", ["V", 3]], ["V", 0], ["A", [["N", ["V", 3]], ["V", 1]]], ["A", [["N", ["V", 2]], ["V", 3]]], ["V", 0]], "w": [2, 3, 1, 5, 2], "beta": 6}
+CERT knap p=5 n=4 r=1 beta=1 ok=True terms=22
+CERT knap p=5 n=4 r=1 beta=2 ok=True terms=28
+CERT knap p=5 n=4 r=1 beta=3 ok=True terms=28
+SURVIVOR {"p": 5, "n": 3, "nodes": [["N", ["V", 0]], ["V", 1], ["V", 0]], "w": [4, 1, 2], "beta": 1}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["O", [["O", [["N", ["V", 2]], ["V", 2]]], ["V", 2]]], ["V", 2], ["M", [[["V", 1], 6]], 0], ["O", [["O", [["N", ["V", 2]], ["N", ["V", 2]]]], ["A", [["N", ["V", 0]], ["N", ["V", 0]]]]]]], "w": [6, 5, 6, 4], "beta": 5}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["O", [["O", [["N", ["V", 2]], ["V", 2]]], ["V", 2]]], ["V", 2], ["M", [[["V", 1], 6]], 0], ["O", [["O", [["N", ["V", 2]], ["N", ["V", 2]]]], ["A", [["N", ["V", 0]], ["N", ["V", 0]]]]]]], "w": [6, 5, 6, 4], "beta": 6}
+CERT knap p=3 n=3 r=1 beta=1 ok=True terms=5
+CERT knap p=3 n=6 r=1 beta=2 ok=True terms=3
+SURVIVOR {"p": 7, "n": 6, "nodes": [["M", [[["V", 4], 3], [["V", 1], 2]], 1], ["A", [["N", ["V", 2]], ["V", 5]]], ["A", [["N", ["V", 2]], ["V", 2]]], ["M", [[["N", ["V", 2]], 4], [["N", ["V", 3]], 4]], 6]], "w": [4, 1, 4, 1], "beta": 2}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["M", [[["V", 4], 3], [["V", 1], 2]], 1], ["A", [["N", ["V", 2]], ["V", 5]]], ["A", [["N", ["V", 2]], ["V", 2]]], ["M", [[["N", ["V", 2]], 4], [["N", ["V", 3]], 4]], 6]], "w": [4, 1, 4, 1], "beta": 3}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["M", [[["V", 4], 3], [["V", 1], 2]], 1], ["A", [["N", ["V", 2]], ["V", 5]]], ["A", [["N", ["V", 2]], ["V", 2]]], ["M", [[["N", ["V", 2]], 4], [["N", ["V", 3]], 4]], 6]], "w": [4, 1, 4, 1], "beta": 4}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["M", [[["V", 4], 3], [["V", 1], 2]], 1], ["A", [["N", ["V", 2]], ["V", 5]]], ["A", [["N", ["V", 2]], ["V", 2]]], ["M", [[["N", ["V", 2]], 4], [["N", ["V", 3]], 4]], 6]], "w": [4, 1, 4, 1], "beta": 5}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["M", [[["V", 4], 3], [["V", 1], 2]], 1], ["A", [["N", ["V", 2]], ["V", 5]]], ["A", [["N", ["V", 2]], ["V", 2]]], ["M", [[["N", ["V", 2]], 4], [["N", ["V", 3]], 4]], 6]], "w": [4, 1, 4, 1], "beta": 6}
+CERT knap p=3 n=3 r=1 beta=1 ok=True terms=9
+SURVIVOR {"p": 3, "n": 3, "nodes": [["M", [[["A", [["V", 2], ["V", 2]]], 2]], 1]], "w": [2], "beta": 2}
+CERT knap p=5 n=6 r=2 beta=2 ok=True terms=54
+CERT knap p=5 n=6 r=2 beta=3 ok=True terms=53
+SURVIVOR {"p": 5, "n": 5, "nodes": [["N", ["V", 0]], ["A", [["N", ["V", 2]], ["V", 4]]], ["O", [["N", ["V", 0]], ["V", 0]]]], "w": [2, 3, 4], "beta": 0}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["N", ["V", 0]], ["A", [["N", ["V", 2]], ["V", 4]]], ["O", [["N", ["V", 0]], ["V", 0]]]], "w": [2, 3, 4], "beta": 3}
+CERT knap p=3 n=5 r=1 beta=2 ok=True terms=5
+CERT knap p=3 n=4 r=1 beta=2 ok=True terms=55
+SURVIVOR {"p": 5, "n": 3, "nodes": [["A", [["A", [["V", 0], ["V", 2]]], ["O", [["V", 1], ["N", ["V", 1]]]]]], ["O", [["V", 0], ["N", ["V", 0]]]], ["M", [[["A", [["V", 0], ["N", ["V", 0]]]], 1], [["O", [["N", ["V", 0]], ["N", ["V", 1]]]], 1]], 0]], "w": [1, 2, 4], "beta": 0}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["A", [["A", [["V", 0], ["V", 2]]], ["O", [["V", 1], ["N", ["V", 1]]]]]], ["O", [["V", 0], ["N", ["V", 0]]]], ["M", [[["A", [["V", 0], ["N", ["V", 0]]]], 1], [["O", [["N", ["V", 0]], ["N", ["V", 1]]]], 1]], 0]], "w": [1, 2, 4], "beta": 4}
+CERT knap p=5 n=5 r=2 beta=1 ok=True terms=58
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["N", ["V", 1]], 1]], 2], ["N", ["V", 2]]], "w": [4, 3], "beta": 2}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["N", ["V", 1]], 1]], 2], ["N", ["V", 2]]], "w": [4, 3], "beta": 4}
+CERT knap p=3 n=6 r=1 beta=2 ok=True terms=7
+SURVIVOR {"p": 5, "n": 3, "nodes": [["N", ["V", 2]], ["M", [[["V", 1], 2], [["N", ["V", 1]], 2]], 2]], "w": [3, 4], "beta": 0}
+CERT knap p=5 n=3 r=2 beta=1 ok=True terms=7
+SURVIVOR {"p": 5, "n": 3, "nodes": [["N", ["V", 2]], ["M", [[["V", 1], 2], [["N", ["V", 1]], 2]], 2]], "w": [3, 4], "beta": 3}
+CERT knap p=3 n=5 r=1 beta=1 ok=True terms=3
+CERT knap p=3 n=3 r=1 beta=1 ok=True terms=4
+SURVIVOR {"p": 5, "n": 6, "nodes": [["A", [["M", [[["V", 5], 2], [["N", ["V", 4]], 1]], 4], ["M", [[["V", 1], 4], [["V", 1], 2]], 1]]], ["M", [[["V", 4], 2]], 1], ["A", [["V", 3], ["N", ["V", 1]]]]], "w": [4, 3, 2], "beta": 1}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["A", [["M", [[["V", 5], 2], [["N", ["V", 4]], 1]], 4], ["M", [[["V", 1], 4], [["V", 1], 2]], 1]]], ["M", [[["V", 4], 2]], 1], ["A", [["V", 3], ["N", ["V", 1]]]]], "w": [4, 3, 2], "beta": 3}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["A", [["M", [[["V", 5], 2], [["N", ["V", 4]], 1]], 4], ["M", [[["V", 1], 4], [["V", 1], 2]], 1]]], ["M", [[["V", 4], 2]], 1], ["A", [["V", 3], ["N", ["V", 1]]]]], "w": [4, 3, 2], "beta": 4}
+CERT knap p=3 n=6 r=1 beta=2 ok=True terms=7
+CERT knap p=7 n=6 r=1 beta=1 ok=True terms=53
+CERT knap p=7 n=6 r=1 beta=2 ok=True terms=53
+CERT knap p=7 n=6 r=1 beta=3 ok=True terms=45
+CERT knap p=7 n=6 r=1 beta=5 ok=True terms=61
+CERT knap p=7 n=6 r=1 beta=6 ok=True terms=61
+SURVIVOR {"p": 5, "n": 3, "nodes": [["V", 2], ["O", [["V", 2], ["V", 2]]]], "w": [1, 4], "beta": 1}
+CERT knap p=5 n=3 r=2 beta=2 ok=True terms=12
+CERT knap p=5 n=3 r=2 beta=3 ok=True terms=14
+SURVIVOR {"p": 5, "n": 3, "nodes": [["V", 2], ["O", [["V", 2], ["V", 2]]]], "w": [1, 4], "beta": 4}
+CERT knap p=3 n=5 r=1 beta=1 ok=True terms=6
+SURVIVOR {"p": 3, "n": 5, "nodes": [["M", [[["N", ["V", 4]], 2]], 1]], "w": [2], "beta": 2}
+CERT knap p=3 n=6 r=1 beta=2 ok=True terms=3
+SURVIVOR {"p": 7, "n": 4, "nodes": [["M", [[["V", 1], 2], [["N", ["V", 3]], 6]], 5], ["M", [[["V", 1], 2], [["N", ["V", 2]], 2]], 1], ["A", [["N", ["V", 2]], ["V", 2]]], ["A", [["V", 0], ["N", ["V", 3]]]]], "w": [4, 6, 2, 5], "beta": 1}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["M", [[["V", 1], 2], [["N", ["V", 3]], 6]], 5], ["M", [[["V", 1], 2], [["N", ["V", 2]], 2]], 1], ["A", [["N", ["V", 2]], ["V", 2]]], ["A", [["V", 0], ["N", ["V", 3]]]]], "w": [4, 6, 2, 5], "beta": 2}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["M", [[["V", 1], 2], [["N", ["V", 3]], 6]], 5], ["M", [[["V", 1], 2], [["N", ["V", 2]], 2]], 1], ["A", [["N", ["V", 2]], ["V", 2]]], ["A", [["V", 0], ["N", ["V", 3]]]]], "w": [4, 6, 2, 5], "beta": 3}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["M", [[["V", 1], 2], [["N", ["V", 3]], 6]], 5], ["M", [[["V", 1], 2], [["N", ["V", 2]], 2]], 1], ["A", [["N", ["V", 2]], ["V", 2]]], ["A", [["V", 0], ["N", ["V", 3]]]]], "w": [4, 6, 2, 5], "beta": 4}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["M", [[["V", 1], 2], [["N", ["V", 3]], 6]], 5], ["M", [[["V", 1], 2], [["N", ["V", 2]], 2]], 1], ["A", [["N", ["V", 2]], ["V", 2]]], ["A", [["V", 0], ["N", ["V", 3]]]]], "w": [4, 6, 2, 5], "beta": 6}
+CERT knap p=3 n=6 r=1 beta=2 ok=True terms=3
+CERT knap p=3 n=3 r=1 beta=2 ok=True terms=5
+CERT knap p=7 n=3 r=1 beta=1 ok=True terms=12
+CERT knap p=7 n=3 r=1 beta=2 ok=True terms=16
+CERT knap p=7 n=3 r=1 beta=3 ok=True terms=14
+CERT knap p=7 n=3 r=1 beta=4 ok=True terms=16
+CERT knap p=7 n=3 r=1 beta=5 ok=True terms=14
+CERT knap p=5 n=6 r=2 beta=1 ok=True terms=426
+CERT knap p=5 n=6 r=2 beta=3 ok=True terms=422
+CERT knap p=5 n=4 r=1 beta=2 ok=True terms=6
+CERT knap p=5 n=4 r=1 beta=3 ok=True terms=7
+CERT knap p=5 n=4 r=1 beta=4 ok=True terms=7
+CERT knap p=3 n=5 r=1 beta=1 ok=True terms=49
+CERT knap p=5 n=5 r=1 beta=1 ok=True terms=26
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=27
+CERT knap p=5 n=5 r=1 beta=4 ok=True terms=27
+SURVIVOR {"p": 7, "n": 4, "nodes": [["O", [["V", 0], ["V", 3]]], ["A", [["V", 0], ["N", ["V", 1]]]], ["O", [["V", 1], ["N", ["V", 3]]]], ["A", [["M", [[["V", 2], 6]], 0], ["V", 1]]]], "w": [5, 2, 3, 6], "beta": 4}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["O", [["V", 0], ["V", 3]]], ["A", [["V", 0], ["N", ["V", 1]]]], ["O", [["V", 1], ["N", ["V", 3]]]], ["A", [["M", [[["V", 2], 6]], 0], ["V", 1]]]], "w": [5, 2, 3, 6], "beta": 6}
+CERT knap p=3 n=6 r=1 beta=1 ok=True terms=14
+SURVIVOR {"p": 3, "n": 6, "nodes": [["A", [["A", [["N", ["V", 5]], ["V", 5]]], ["N", ["V", 2]]]]], "w": [2], "beta": 2}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["O", [["A", [["V", 3], ["V", 3]]], ["O", [["V", 2], ["N", ["V", 2]]]]]], ["A", [["V", 2], ["V", 2]]], ["O", [["V", 0], ["V", 2]]]], "w": [1, 4, 1], "beta": 0}
+CERT knap p=5 n=4 r=3 beta=3 ok=True terms=138
+SURVIVOR {"p": 5, "n": 4, "nodes": [["O", [["A", [["V", 3], ["V", 3]]], ["O", [["V", 2], ["N", ["V", 2]]]]]], ["A", [["V", 2], ["V", 2]]], ["O", [["V", 0], ["V", 2]]]], "w": [1, 4, 1], "beta": 4}
+CERT knap p=3 n=4 r=1 beta=2 ok=True terms=4
+CERT knap p=5 n=3 r=3 beta=1 ok=True terms=423
+SURVIVOR {"p": 5, "n": 3, "nodes": [["M", [[["N", ["V", 1]], 2]], 0], ["M", [[["N", ["V", 1]], 4]], 3], ["M", [[["M", [[["V", 0], 2]], 1], 4]], 3]], "w": [4, 4, 4], "beta": 2}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["M", [[["N", ["V", 1]], 2]], 0], ["M", [[["N", ["V", 1]], 4]], 3], ["M", [[["M", [[["V", 0], 2]], 1], 4]], 3]], "w": [4, 4, 4], "beta": 3}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["M", [[["V", 0], 4], [["V", 2], 5]], 1], ["M", [[["V", 2], 4]], 6], ["M", [[["V", 2], 3], [["M", [[["V", 0], 1]], 6], 4]], 0]], "w": [1, 1, 3], "beta": 1}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["M", [[["V", 0], 4], [["V", 2], 5]], 1], ["M", [[["V", 2], 4]], 6], ["M", [[["V", 2], 3], [["M", [[["V", 0], 1]], 6], 4]], 0]], "w": [1, 1, 3], "beta": 2}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["M", [[["V", 0], 4], [["V", 2], 5]], 1], ["M", [[["V", 2], 4]], 6], ["M", [[["V", 2], 3], [["M", [[["V", 0], 1]], 6], 4]], 0]], "w": [1, 1, 3], "beta": 4}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["M", [[["V", 0], 4], [["V", 2], 5]], 1], ["M", [[["V", 2], 4]], 6], ["M", [[["V", 2], 3], [["M", [[["V", 0], 1]], 6], 4]], 0]], "w": [1, 1, 3], "beta": 5}
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=121
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=127
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=126
+CERT knap p=5 n=4 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=4 r=1 beta=3 ok=True terms=7
+CERT knap p=5 n=4 r=1 beta=4 ok=True terms=6
+SURVIVOR {"p": 7, "n": 3, "nodes": [["M", [[["A", [["V", 2], ["N", ["V", 1]]]], 1], [["V", 0], 4]], 6], ["V", 2], ["A", [["V", 2], ["V", 1]]], ["A", [["V", 2], ["M", [[["N", ["V", 1]], 6], [["N", ["V", 0]], 4]], 3]]], ["A", [["M", [[["V", 2], 1]], 3], ["A", [["V", 2], ["V", 2]]]]]], "w": [6, 4, 3, 2, 4], "beta": 1}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["M", [[["A", [["V", 2], ["N", ["V", 1]]]], 1], [["V", 0], 4]], 6], ["V", 2], ["A", [["V", 2], ["V", 1]]], ["A", [["V", 2], ["M", [[["N", ["V", 1]], 6], [["N", ["V", 0]], 4]], 3]]], ["A", [["M", [[["V", 2], 1]], 3], ["A", [["V", 2], ["V", 2]]]]]], "w": [6, 4, 3, 2, 4], "beta": 2}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["M", [[["A", [["V", 2], ["N", ["V", 1]]]], 1], [["V", 0], 4]], 6], ["V", 2], ["A", [["V", 2], ["V", 1]]], ["A", [["V", 2], ["M", [[["N", ["V", 1]], 6], [["N", ["V", 0]], 4]], 3]]], ["A", [["M", [[["V", 2], 1]], 3], ["A", [["V", 2], ["V", 2]]]]]], "w": [6, 4, 3, 2, 4], "beta": 3}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["M", [[["A", [["V", 2], ["N", ["V", 1]]]], 1], [["V", 0], 4]], 6], ["V", 2], ["A", [["V", 2], ["V", 1]]], ["A", [["V", 2], ["M", [[["N", ["V", 1]], 6], [["N", ["V", 0]], 4]], 3]]], ["A", [["M", [[["V", 2], 1]], 3], ["A", [["V", 2], ["V", 2]]]]]], "w": [6, 4, 3, 2, 4], "beta": 5}
+CERT knap p=7 n=3 r=1 beta=2 ok=True terms=14
+CERT knap p=7 n=3 r=1 beta=3 ok=True terms=16
+CERT knap p=7 n=3 r=1 beta=4 ok=True terms=14
+CERT knap p=7 n=3 r=1 beta=5 ok=True terms=16
+CERT knap p=7 n=3 r=1 beta=6 ok=True terms=12
+CERT knap p=3 n=3 r=1 beta=1 ok=True terms=6
+SURVIVOR {"p": 3, "n": 3, "nodes": [["A", [["V", 0], ["N", ["V", 0]]]]], "w": [2], "beta": 2}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["O", [["V", 1], ["V", 3]]], ["M", [[["O", [["N", ["V", 2]], ["N", ["V", 0]]]], 4], [["A", [["V", 3], ["N", ["V", 1]]]], 5]], 5], ["M", [[["N", ["V", 1]], 5]], 5], ["A", [["N", ["V", 4]], ["N", ["V", 3]]]], ["N", ["V", 1]]], "w": [2, 4, 2, 2, 3], "beta": 1}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["O", [["V", 1], ["V", 3]]], ["M", [[["O", [["N", ["V", 2]], ["N", ["V", 0]]]], 4], [["A", [["V", 3], ["N", ["V", 1]]]], 5]], 5], ["M", [[["N", ["V", 1]], 5]], 5], ["A", [["N", ["V", 4]], ["N", ["V", 3]]]], ["N", ["V", 1]]], "w": [2, 4, 2, 2, 3], "beta": 3}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["O", [["V", 1], ["V", 3]]], ["M", [[["O", [["N", ["V", 2]], ["N", ["V", 0]]]], 4], [["A", [["V", 3], ["N", ["V", 1]]]], 5]], 5], ["M", [[["N", ["V", 1]], 5]], 5], ["A", [["N", ["V", 4]], ["N", ["V", 3]]]], ["N", ["V", 1]]], "w": [2, 4, 2, 2, 3], "beta": 6}
+CERT knap p=7 n=5 r=2 beta=2 ok=True terms=29397
+CERT knap p=7 n=5 r=2 beta=4 ok=True terms=31248
+CERT knap p=7 n=5 r=2 beta=6 ok=True terms=30029
+CERT knap p=5 n=4 r=1 beta=1 ok=True terms=25
+CERT knap p=5 n=4 r=1 beta=2 ok=True terms=20
+CERT knap p=5 n=4 r=1 beta=4 ok=True terms=25
+CERT knap p=5 n=3 r=3 beta=3 ok=True terms=90
+SURVIVOR {"p": 5, "n": 3, "nodes": [["N", ["V", 0]], ["O", [["N", ["V", 2]], ["V", 2]]], ["A", [["V", 1], ["V", 1]]]], "w": [4, 1, 1], "beta": 4}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["A", [["V", 1], ["O", [["V", 0], ["V", 0]]]]], ["V", 1], ["M", [[["A", [["V", 2], ["V", 0]]], 1], [["N", ["V", 0]], 3]], 3]], "w": [3, 4, 4], "beta": 1}
+CERT knap p=3 n=4 r=1 beta=2 ok=True terms=4
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=169
+CERT knap p=5 n=5 r=1 beta=3 ok=True terms=183
+CERT knap p=5 n=5 r=1 beta=4 ok=True terms=186
+CERT knap p=3 n=4 r=1 beta=1 ok=True terms=19
+SURVIVOR {"p": 3, "n": 4, "nodes": [["M", [[["A", [["V", 3], ["N", ["V", 1]]]], 2]], 1]], "w": [2], "beta": 2}
+CERT knap p=5 n=4 r=1 beta=1 ok=True terms=7
+CERT knap p=5 n=4 r=1 beta=2 ok=True terms=6
+CERT knap p=5 n=4 r=1 beta=4 ok=True terms=7
+SURVIVOR {"p": 5, "n": 3, "nodes": [["O", [["V", 0], ["A", [["V", 1], ["N", ["V", 1]]]]]], ["M", [[["A", [["V", 2], ["V", 1]]], 2], [["A", [["N", ["V", 1]], ["V", 0]]], 2]], 1]], "w": [3, 1], "beta": 1}
+CERT knap p=5 n=3 r=2 beta=2 ok=True terms=2191
+SURVIVOR {"p": 5, "n": 3, "nodes": [["O", [["V", 0], ["A", [["V", 1], ["N", ["V", 1]]]]]], ["M", [[["A", [["V", 2], ["V", 1]]], 2], [["A", [["N", ["V", 1]], ["V", 0]]], 2]], 1]], "w": [3, 1], "beta": 4}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["A", [["V", 2], ["V", 2]]], ["M", [[["O", [["V", 4], ["N", ["V", 4]]]], 1]], 0], ["O", [["A", [["V", 2], ["V", 1]]], ["M", [[["N", ["V", 1]], 2], [["V", 2], 2]], 4]]]], "w": [4, 3, 1], "beta": 1}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["A", [["V", 2], ["V", 2]]], ["M", [[["O", [["V", 4], ["N", ["V", 4]]]], 1]], 0], ["O", [["A", [["V", 2], ["V", 1]]], ["M", [[["N", ["V", 1]], 2], [["V", 2], 2]], 4]]]], "w": [4, 3, 1], "beta": 2}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["A", [["V", 2], ["V", 2]]], ["M", [[["O", [["V", 4], ["N", ["V", 4]]]], 1]], 0], ["O", [["A", [["V", 2], ["V", 1]]], ["M", [[["N", ["V", 1]], 2], [["V", 2], 2]], 4]]]], "w": [4, 3, 1], "beta": 3}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["A", [["V", 2], ["V", 2]]], ["M", [[["O", [["V", 4], ["N", ["V", 4]]]], 1]], 0], ["O", [["A", [["V", 2], ["V", 1]]], ["M", [[["N", ["V", 1]], 2], [["V", 2], 2]], 4]]]], "w": [4, 3, 1], "beta": 4}
+CERT knap p=5 n=6 r=1 beta=1 ok=True terms=167
+CERT knap p=5 n=6 r=1 beta=2 ok=True terms=168
+CERT knap p=5 n=6 r=1 beta=4 ok=True terms=163
+CERT knap p=5 n=6 r=2 beta=1 ok=True terms=1125
+CERT knap p=5 n=6 r=2 beta=2 ok=True terms=1122
+SURVIVOR {"p": 5, "n": 6, "nodes": [["M", [[["N", ["V", 2]], 3], [["A", [["N", ["V", 2]], ["N", ["V", 1]]]], 3]], 1], ["A", [["V", 0], ["N", ["V", 0]]]]], "w": [4, 4], "beta": 3}
+CERT knap p=7 n=3 r=2 beta=2 ok=True terms=1105
+CERT knap p=7 n=3 r=2 beta=3 ok=True terms=1135
+SURVIVOR {"p": 7, "n": 3, "nodes": [["O", [["V", 2], ["N", ["V", 0]]]], ["M", [[["V", 0], 6], [["N", ["V", 2]], 6]], 3]], "w": [1, 4], "beta": 4}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["O", [["V", 2], ["N", ["V", 0]]]], ["M", [[["V", 0], 6], [["N", ["V", 2]], 6]], 3]], "w": [1, 4], "beta": 5}
+CERT knap p=7 n=3 r=2 beta=6 ok=True terms=1141
+CERT knap p=3 n=5 r=1 beta=2 ok=True terms=16
+SURVIVOR {"p": 3, "n": 3, "nodes": [["M", [[["V", 1], 1], [["N", ["V", 1]], 1]], 0]], "w": [1], "beta": 1}
+CERT knap p=3 n=3 r=1 beta=2 ok=True terms=1
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=5 r=1 beta=3 ok=True terms=7
+CERT knap p=5 n=5 r=1 beta=4 ok=True terms=6
+CERT knap p=3 n=6 r=1 beta=1 ok=True terms=8
+SURVIVOR {"p": 3, "n": 6, "nodes": [["A", [["A", [["V", 5], ["V", 2]]], ["N", ["V", 2]]]]], "w": [2], "beta": 2}
+CERT knap p=3 n=3 r=1 beta=2 ok=True terms=9
+CERT knap p=3 n=3 r=1 beta=1 ok=True terms=12
+CERT knap p=3 n=3 r=1 beta=2 ok=True terms=5
+SURVIVOR {"p": 5, "n": 6, "nodes": [["M", [[["M", [[["N", ["V", 5]], 3]], 1], 2]], 1], ["M", [[["N", ["V", 4]], 1]], 4], ["N", ["V", 0]]], "w": [3, 1, 3], "beta": 1}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["M", [[["M", [[["N", ["V", 5]], 3]], 1], 2]], 1], ["M", [[["N", ["V", 4]], 1]], 4], ["N", ["V", 0]]], "w": [3, 1, 3], "beta": 2}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["M", [[["M", [[["N", ["V", 5]], 3]], 1], 2]], 1], ["M", [[["N", ["V", 4]], 1]], 4], ["N", ["V", 0]]], "w": [3, 1, 3], "beta": 4}
+SURVIVOR {"p": 3, "n": 3, "nodes": [["M", [[["V", 0], 2]], 1]], "w": [1], "beta": 1}
+CERT knap p=3 n=3 r=1 beta=2 ok=True terms=6
+CERT knap p=3 n=3 r=1 beta=1 ok=True terms=6
+SURVIVOR {"p": 7, "n": 4, "nodes": [["V", 1], ["O", [["A", [["N", ["V", 3]], ["V", 3]]], ["O", [["N", ["V", 0]], ["N", ["V", 1]]]]]], ["V", 3], ["V", 3]], "w": [4, 6, 3, 1], "beta": 2}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["V", 1], ["O", [["A", [["N", ["V", 3]], ["V", 3]]], ["O", [["N", ["V", 0]], ["N", ["V", 1]]]]]], ["V", 3], ["V", 3]], "w": [4, 6, 3, 1], "beta": 5}
+CERT knap p=7 n=3 r=2 beta=1 ok=True terms=3478
+CERT knap p=7 n=3 r=2 beta=4 ok=True terms=3461
+SURVIVOR {"p": 7, "n": 3, "nodes": [["A", [["N", ["V", 0]], ["N", ["V", 1]]]], ["M", [[["N", ["V", 2]], 3], [["N", ["V", 0]], 2]], 3]], "w": [2, 3], "beta": 5}
+CERT knap p=7 n=3 r=2 beta=6 ok=True terms=3398
+CERT knap p=3 n=4 r=1 beta=2 ok=True terms=3
+SURVIVOR {"p": 5, "n": 4, "nodes": [["A", [["V", 2], ["V", 2]]], ["O", [["V", 1], ["N", ["V", 0]]]], ["O", [["O", [["V", 1], ["V", 3]]], ["A", [["V", 2], ["V", 0]]]]]], "w": [4, 1, 2], "beta": 4}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["A", [["O", [["N", ["V", 4]], ["N", ["V", 2]]]], ["V", 5]]], ["M", [[["V", 0], 4], [["V", 1], 2]], 3], ["O", [["M", [[["N", ["V", 5]], 5]], 2], ["N", ["V", 5]]]], ["O", [["V", 2], ["V", 5]]]], "w": [5, 4, 6, 3], "beta": 0}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["A", [["O", [["N", ["V", 4]], ["N", ["V", 2]]]], ["V", 5]]], ["M", [[["V", 0], 4], [["V", 1], 2]], 3], ["O", [["M", [[["N", ["V", 5]], 5]], 2], ["N", ["V", 5]]]], ["O", [["V", 2], ["V", 5]]]], "w": [5, 4, 6, 3], "beta": 4}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["A", [["O", [["N", ["V", 4]], ["N", ["V", 2]]]], ["V", 5]]], ["M", [[["V", 0], 4], [["V", 1], 2]], 3], ["O", [["M", [[["N", ["V", 5]], 5]], 2], ["N", ["V", 5]]]], ["O", [["V", 2], ["V", 5]]]], "w": [5, 4, 6, 3], "beta": 5}
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=12
+CERT knap p=5 n=5 r=1 beta=3 ok=True terms=16
+CERT knap p=5 n=5 r=1 beta=4 ok=True terms=16
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=6
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=7
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=7
+CERT knap p=3 n=5 r=1 beta=1 ok=True terms=40
+CERT knap p=5 n=4 r=3 beta=1 ok=True terms=478
+SURVIVOR {"p": 5, "n": 4, "nodes": [["A", [["A", [["V", 1], ["N", ["V", 1]]]], ["M", [[["V", 1], 4], [["N", ["V", 0]], 4]], 4]]], ["O", [["V", 0], ["N", ["V", 1]]]], ["M", [[["V", 0], 4], [["N", ["V", 0]], 1]], 0]], "w": [2, 3, 2], "beta": 2}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["A", [["A", [["V", 1], ["N", ["V", 1]]]], ["M", [[["V", 1], 4], [["N", ["V", 0]], 4]], 4]]], ["O", [["V", 0], ["N", ["V", 1]]]], ["M", [[["V", 0], 4], [["N", ["V", 0]], 1]], 0]], "w": [2, 3, 2], "beta": 4}
+CERT knap p=7 n=3 r=2 beta=1 ok=True terms=10
+SURVIVOR {"p": 7, "n": 3, "nodes": [["N", ["V", 2]], ["N", ["V", 2]]], "w": [3, 6], "beta": 3}
+CERT knap p=7 n=3 r=2 beta=4 ok=True terms=9
+CERT knap p=7 n=3 r=2 beta=5 ok=True terms=10
+SURVIVOR {"p": 7, "n": 3, "nodes": [["N", ["V", 2]], ["N", ["V", 2]]], "w": [3, 6], "beta": 6}
+CERT knap p=3 n=6 r=1 beta=1 ok=True terms=14
+CERT knap p=7 n=5 r=1 beta=1 ok=True terms=73
+CERT knap p=7 n=5 r=1 beta=3 ok=True terms=86
+CERT knap p=7 n=5 r=1 beta=4 ok=True terms=73
+CERT knap p=7 n=5 r=1 beta=5 ok=True terms=60
+CERT knap p=7 n=5 r=1 beta=6 ok=True terms=86
+CERT knap p=5 n=6 r=1 beta=1 ok=True terms=39
+CERT knap p=5 n=6 r=1 beta=3 ok=True terms=41
+CERT knap p=5 n=6 r=1 beta=4 ok=True terms=41
+SURVIVOR {"p": 5, "n": 6, "nodes": [["O", [["N", ["V", 1]], ["V", 4]]], ["M", [[["N", ["V", 3]], 2], [["N", ["V", 1]], 1]], 0], ["M", [[["O", [["V", 4], ["V", 1]]], 1]], 1]], "w": [2, 4, 1], "beta": 4}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["O", [["V", 2], ["V", 3]]], ["V", 2], ["O", [["V", 1], ["V", 2]]]], "w": [4, 3, 3], "beta": 1}
+CERT knap p=5 n=4 r=2 beta=2 ok=True terms=35
+SURVIVOR {"p": 5, "n": 4, "nodes": [["V", 0], ["A", [["V", 3], ["N", ["V", 3]]]]], "w": [1, 3], "beta": 3}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["V", 0], ["A", [["V", 3], ["N", ["V", 3]]]]], "w": [1, 3], "beta": 4}
+CERT knap p=5 n=4 r=2 beta=1 ok=True terms=69
+CERT knap p=5 n=4 r=2 beta=2 ok=True terms=69
+SURVIVOR {"p": 5, "n": 4, "nodes": [["M", [[["V", 2], 2]], 4], ["V", 1]], "w": [4, 4], "beta": 3}
+CERT knap p=3 n=4 r=1 beta=2 ok=True terms=15
+SURVIVOR {"p": 5, "n": 3, "nodes": [["O", [["N", ["V", 2]], ["V", 0]]], ["A", [["M", [[["V", 1], 3], [["V", 0], 2]], 3], ["M", [[["N", ["V", 2]], 3], [["V", 0], 4]], 3]]], ["O", [["N", ["V", 2]], ["N", ["V", 1]]]]], "w": [1, 1, 3], "beta": 2}
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=28
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=28
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=22
+SURVIVOR {"p": 7, "n": 5, "nodes": [["M", [[["N", ["V", 4]], 1]], 4], ["A", [["N", ["V", 1]], ["N", ["V", 4]]]], ["A", [["V", 0], ["N", ["V", 3]]]], ["A", [["V", 3], ["V", 0]]]], "w": [5, 4, 1, 3], "beta": 2}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["M", [[["N", ["V", 4]], 1]], 4], ["A", [["N", ["V", 1]], ["N", ["V", 4]]]], ["A", [["V", 0], ["N", ["V", 3]]]], ["A", [["V", 3], ["V", 0]]]], "w": [5, 4, 1, 3], "beta": 6}
+CERT knap p=5 n=3 r=2 beta=3 ok=True terms=22
+CERT knap p=5 n=3 r=2 beta=4 ok=True terms=20
+CERT knap p=3 n=3 r=1 beta=1 ok=True terms=3
+CERT knap p=3 n=4 r=1 beta=1 ok=True terms=12
+CERT knap p=3 n=5 r=1 beta=2 ok=True terms=5
+SURVIVOR {"p": 5, "n": 3, "nodes": [["O", [["N", ["V", 0]], ["O", [["N", ["V", 0]], ["V", 1]]]]], ["O", [["N", ["V", 2]], ["V", 1]]], ["O", [["V", 2], ["V", 1]]]], "w": [2, 4, 2], "beta": 0}
+CERT knap p=5 n=6 r=1 beta=2 ok=True terms=153
+CERT knap p=5 n=6 r=1 beta=3 ok=True terms=175
+CERT knap p=5 n=6 r=1 beta=4 ok=True terms=171
+CERT knap p=5 n=6 r=1 beta=2 ok=True terms=903
+CERT knap p=5 n=6 r=1 beta=3 ok=True terms=1024
+CERT knap p=5 n=6 r=1 beta=4 ok=True terms=1016
+SURVIVOR {"p": 5, "n": 6, "nodes": [["A", [["N", ["V", 3]], ["V", 3]]], ["V", 5], ["N", ["V", 4]]], "w": [1, 4, 1], "beta": 2}
+CERT knap p=5 n=6 r=3 beta=3 ok=True terms=76
+CERT knap p=5 n=6 r=1 beta=1 ok=True terms=10
+CERT knap p=5 n=6 r=1 beta=3 ok=True terms=8
+CERT knap p=5 n=6 r=1 beta=4 ok=True terms=10
+CERT knap p=7 n=6 r=1 beta=1 ok=True terms=9
+CERT knap p=7 n=6 r=1 beta=2 ok=True terms=11
+CERT knap p=7 n=6 r=1 beta=3 ok=True terms=10
+CERT knap p=7 n=6 r=1 beta=4 ok=True terms=11
+CERT knap p=7 n=6 r=1 beta=5 ok=True terms=10
+CERT knap p=3 n=5 r=1 beta=2 ok=True terms=28
+SURVIVOR {"p": 7, "n": 3, "nodes": [["A", [["V", 2], ["V", 2]]], ["N", ["V", 0]], ["N", ["V", 0]], ["O", [["A", [["V", 1], ["V", 2]]], ["M", [[["N", ["V", 2]], 2], [["V", 1], 3]], 4]]], ["M", [[["A", [["N", ["V", 2]], ["V", 2]]], 1]], 0]], "w": [3, 5, 6, 5, 5], "beta": 0}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["A", [["V", 2], ["V", 2]]], ["N", ["V", 0]], ["N", ["V", 0]], ["O", [["A", [["V", 1], ["V", 2]]], ["M", [[["N", ["V", 2]], 2], [["V", 1], 3]], 4]]], ["M", [[["A", [["N", ["V", 2]], ["V", 2]]], 1]], 0]], "w": [3, 5, 6, 5, 5], "beta": 4}
+CERT knap p=7 n=4 r=1 beta=1 ok=True terms=45
+CERT knap p=7 n=4 r=1 beta=2 ok=True terms=61
+CERT knap p=7 n=4 r=1 beta=3 ok=True terms=53
+CERT knap p=7 n=4 r=1 beta=4 ok=True terms=61
+CERT knap p=7 n=4 r=1 beta=5 ok=True terms=53
+CERT knap p=7 n=6 r=3 beta=3 ok=True terms=1281
+SURVIVOR {"p": 7, "n": 6, "nodes": [["N", ["V", 3]], ["V", 0], ["A", [["V", 5], ["M", [[["V", 1], 1]], 2]]]], "w": [2, 6, 5], "beta": 4}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["N", ["V", 3]], ["V", 0], ["A", [["V", 5], ["M", [[["V", 1], 1]], 2]]]], "w": [2, 6, 5], "beta": 5}
+CERT knap p=5 n=5 r=2 beta=1 ok=True terms=908
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["V", 4], 4], [["N", ["V", 4]], 1]], 0], ["M", [[["V", 1], 1], [["N", ["V", 2]], 1]], 0]], "w": [4, 3], "beta": 2}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["V", 4], 4], [["N", ["V", 4]], 1]], 0], ["M", [[["V", 1], 1], [["N", ["V", 2]], 1]], 0]], "w": [4, 3], "beta": 4}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["M", [[["V", 1], 3], [["O", [["N", ["V", 2]], ["N", ["V", 0]]]], 1]], 0], ["V", 1], ["O", [["V", 0], ["V", 0]]]], "w": [2, 1, 3], "beta": 2}
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=20
+CERT knap p=5 n=5 r=1 beta=3 ok=True terms=25
+CERT knap p=5 n=5 r=1 beta=4 ok=True terms=25
+SURVIVOR {"p": 5, "n": 6, "nodes": [["A", [["M", [[["V", 3], 1]], 4], ["V", 0]]], ["O", [["V", 1], ["M", [[["N", ["V", 4]], 1]], 4]]]], "w": [2, 4], "beta": 1}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["A", [["M", [[["V", 3], 1]], 4], ["V", 0]]], ["O", [["V", 1], ["M", [[["N", ["V", 4]], 1]], 4]]]], "w": [2, 4], "beta": 2}
+CERT knap p=5 n=6 r=2 beta=3 ok=True terms=1012
+SURVIVOR {"p": 7, "n": 6, "nodes": [["M", [[["N", ["V", 4]], 1]], 5], ["V", 3], ["M", [[["V", 3], 1], [["N", ["V", 0]], 1]], 5], ["O", [["A", [["N", ["V", 2]], ["N", ["V", 0]]]], ["N", ["V", 2]]]]], "w": [1, 1, 5, 2], "beta": 4}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["M", [[["N", ["V", 4]], 1]], 5], ["V", 3], ["M", [[["V", 3], 1], [["N", ["V", 0]], 1]], 5], ["O", [["A", [["N", ["V", 2]], ["N", ["V", 0]]]], ["N", ["V", 2]]]]], "w": [1, 1, 5, 2], "beta": 5}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["M", [[["N", ["V", 4]], 1]], 5], ["V", 3], ["M", [[["V", 3], 1], [["N", ["V", 0]], 1]], 5], ["O", [["A", [["N", ["V", 2]], ["N", ["V", 0]]]], ["N", ["V", 2]]]]], "w": [1, 1, 5, 2], "beta": 6}
+CERT knap p=3 n=3 r=1 beta=2 ok=True terms=3
+CERT knap p=3 n=6 r=1 beta=1 ok=True terms=16
+CERT knap p=5 n=4 r=2 beta=2 ok=True terms=640
+CERT knap p=5 n=4 r=1 beta=1 ok=True terms=12
+CERT knap p=5 n=4 r=1 beta=2 ok=True terms=16
+CERT knap p=5 n=4 r=1 beta=4 ok=True terms=16
+SURVIVOR {"p": 5, "n": 6, "nodes": [["O", [["M", [[["V", 4], 4]], 4], ["N", ["V", 4]]]], ["O", [["V", 1], ["N", ["V", 3]]]], ["A", [["V", 3], ["V", 4]]]], "w": [3, 3, 2], "beta": 2}
+CERT knap p=5 n=6 r=3 beta=4 ok=True terms=212
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=7
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=6
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=7
+CERT knap p=3 n=6 r=1 beta=1 ok=True terms=14
+CERT knap p=7 n=3 r=3 beta=1 ok=True terms=750
+SURVIVOR {"p": 7, "n": 3, "nodes": [["A", [["V", 1], ["V", 0]]], ["O", [["N", ["V", 2]], ["N", ["V", 2]]]], ["M", [[["N", ["V", 1]], 6], [["V", 1], 2]], 0]], "w": [6, 4, 3], "beta": 2}
+CERT knap p=7 n=3 r=3 beta=5 ok=True terms=757
+CERT knap p=3 n=5 r=1 beta=1 ok=True terms=9
+CERT knap p=7 n=3 r=2 beta=2 ok=True terms=65
+CERT knap p=7 n=3 r=2 beta=3 ok=True terms=61
+CERT knap p=7 n=3 r=2 beta=5 ok=True terms=59
+CERT knap p=7 n=3 r=2 beta=6 ok=True terms=64
+SURVIVOR {"p": 7, "n": 6, "nodes": [["V", 2], ["V", 2], ["N", ["V", 3]], ["V", 1]], "w": [4, 1, 5, 6], "beta": 1}
+CERT knap p=3 n=3 r=1 beta=1 ok=True terms=25
+CERT knap p=3 n=5 r=1 beta=1 ok=True terms=3
+SURVIVOR {"p": 7, "n": 5, "nodes": [["N", ["V", 3]], ["A", [["M", [[["N", ["V", 1]], 1]], 2], ["V", 0]]], ["N", ["V", 2]], ["A", [["V", 3], ["M", [[["N", ["V", 3]], 5]], 6]]], ["O", [["A", [["V", 4], ["N", ["V", 3]]]], ["M", [[["V", 4], 2], [["V", 3], 1]], 3]]]], "w": [1, 1, 2, 5, 2], "beta": 6}
+CERT knap p=5 n=4 r=2 beta=1 ok=True terms=66
+CERT knap p=5 n=4 r=2 beta=3 ok=True terms=64
+SURVIVOR {"p": 5, "n": 4, "nodes": [["M", [[["N", ["V", 2]], 4]], 4], ["A", [["N", ["V", 1]], ["V", 2]]]], "w": [2, 2], "beta": 4}
+CERT knap p=5 n=5 r=2 beta=1 ok=True terms=221
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["O", [["N", ["V", 3]], ["V", 2]]], 1]], 3], ["M", [[["V", 1], 2], [["V", 1], 3]], 4]], "w": [2, 2], "beta": 2}
+CERT knap p=5 n=5 r=2 beta=3 ok=True terms=204
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["O", [["N", ["V", 3]], ["V", 2]]], 1]], 3], ["M", [[["V", 1], 2], [["V", 1], 3]], 4]], "w": [2, 2], "beta": 4}
+CERT knap p=3 n=5 r=1 beta=1 ok=True terms=12
+CERT knap p=3 n=3 r=1 beta=1 ok=True terms=12
+SURVIVOR {"p": 7, "n": 5, "nodes": [["O", [["V", 4], ["V", 1]]], ["M", [[["N", ["V", 3]], 1], [["V", 3], 5]], 6], ["A", [["A", [["V", 3], ["N", ["V", 4]]]], ["M", [[["N", ["V", 2]], 2]], 2]]], ["A", [["V", 2], ["V", 2]]]], "w": [1, 6, 3, 1], "beta": 5}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["O", [["V", 4], ["V", 1]]], ["M", [[["N", ["V", 3]], 1], [["V", 3], 5]], 6], ["A", [["A", [["V", 3], ["N", ["V", 4]]]], ["M", [[["N", ["V", 2]], 2]], 2]]], ["A", [["V", 2], ["V", 2]]]], "w": [1, 6, 3, 1], "beta": 6}
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=23
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=26
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=26
+CERT knap p=3 n=6 r=1 beta=1 ok=True terms=13
+CERT knap p=7 n=3 r=1 beta=1 ok=True terms=10
+CERT knap p=7 n=3 r=1 beta=3 ok=True terms=11
+CERT knap p=7 n=3 r=1 beta=4 ok=True terms=9
+CERT knap p=7 n=3 r=1 beta=5 ok=True terms=10
+CERT knap p=7 n=3 r=1 beta=6 ok=True terms=11
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["A", [["V", 2], ["N", ["V", 2]]]], ["V", 2]]], ["M", [[["N", ["V", 0]], 6], [["V", 3], 1]], 0], ["M", [[["A", [["N", ["V", 2]], ["N", ["V", 0]]]], 5]], 1]], "w": [1, 3, 2], "beta": 1}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["A", [["V", 2], ["N", ["V", 2]]]], ["V", 2]]], ["M", [[["N", ["V", 0]], 6], [["V", 3], 1]], 0], ["M", [[["A", [["N", ["V", 2]], ["N", ["V", 0]]]], 5]], 1]], "w": [1, 3, 2], "beta": 2}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["A", [["V", 2], ["N", ["V", 2]]]], ["V", 2]]], ["M", [[["N", ["V", 0]], 6], [["V", 3], 1]], 0], ["M", [[["A", [["N", ["V", 2]], ["N", ["V", 0]]]], 5]], 1]], "w": [1, 3, 2], "beta": 4}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["A", [["V", 2], ["N", ["V", 2]]]], ["V", 2]]], ["M", [[["N", ["V", 0]], 6], [["V", 3], 1]], 0], ["M", [[["A", [["N", ["V", 2]], ["N", ["V", 0]]]], 5]], 1]], "w": [1, 3, 2], "beta": 5}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["A", [["V", 2], ["N", ["V", 2]]]], ["V", 2]]], ["M", [[["N", ["V", 0]], 6], [["V", 3], 1]], 0], ["M", [[["A", [["N", ["V", 2]], ["N", ["V", 0]]]], 5]], 1]], "w": [1, 3, 2], "beta": 6}
+CERT knap p=3 n=6 r=1 beta=1 ok=True terms=3
+SURVIVOR {"p": 5, "n": 3, "nodes": [["A", [["A", [["V", 0], ["V", 1]]], ["O", [["N", ["V", 2]], ["V", 1]]]]], ["M", [[["A", [["V", 2], ["N", ["V", 1]]]], 4]], 2], ["A", [["N", ["V", 0]], ["V", 2]]]], "w": [1, 3, 1], "beta": 2}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["A", [["A", [["V", 0], ["V", 1]]], ["O", [["N", ["V", 2]], ["V", 1]]]]], ["M", [[["A", [["V", 2], ["N", ["V", 1]]]], 4]], 2], ["A", [["N", ["V", 0]], ["V", 2]]]], "w": [1, 3, 1], "beta": 3}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["A", [["A", [["V", 0], ["V", 1]]], ["O", [["N", ["V", 2]], ["V", 1]]]]], ["M", [[["A", [["V", 2], ["N", ["V", 1]]]], 4]], 2], ["A", [["N", ["V", 0]], ["V", 2]]]], "w": [1, 3, 1], "beta": 4}
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=25
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=20
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=25
+CERT knap p=3 n=6 r=1 beta=2 ok=True terms=3
+CERT knap p=5 n=4 r=2 beta=1 ok=True terms=451
+SURVIVOR {"p": 5, "n": 4, "nodes": [["M", [[["N", ["V", 2]], 4], [["N", ["V", 0]], 2]], 3], ["O", [["M", [[["V", 2], 1]], 0], ["V", 1]]]], "w": [3, 4], "beta": 2}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["M", [[["N", ["V", 2]], 4], [["N", ["V", 0]], 2]], 3], ["O", [["M", [[["V", 2], 1]], 0], ["V", 1]]]], "w": [3, 4], "beta": 3}
+CERT knap p=5 n=3 r=2 beta=1 ok=True terms=804
+SURVIVOR {"p": 5, "n": 3, "nodes": [["A", [["A", [["V", 2], ["N", ["V", 0]]]], ["M", [[["N", ["V", 0]], 4], [["N", ["V", 1]], 3]], 1]]], ["N", ["V", 0]]], "w": [3, 4], "beta": 2}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["A", [["A", [["V", 2], ["N", ["V", 0]]]], ["M", [[["N", ["V", 0]], 4], [["N", ["V", 1]], 3]], 1]]], ["N", ["V", 0]]], "w": [3, 4], "beta": 3}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["O", [["O", [["N", ["V", 4]], ["N", ["V", 2]]]], ["O", [["N", ["V", 3]], ["V", 3]]]]], ["M", [[["N", ["V", 2]], 3]], 0]], "w": [4, 1], "beta": 1}
+CERT knap p=5 n=6 r=2 beta=2 ok=True terms=198
+CERT knap p=5 n=6 r=2 beta=3 ok=True terms=191
+SURVIVOR {"p": 5, "n": 4, "nodes": [["M", [[["V", 1], 2]], 4], ["O", [["V", 0], ["N", ["V", 1]]]], ["O", [["N", ["V", 0]], ["V", 3]]]], "w": [4, 2, 1], "beta": 0}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["M", [[["V", 1], 2]], 4], ["O", [["V", 0], ["N", ["V", 1]]]], ["O", [["N", ["V", 0]], ["V", 3]]]], "w": [4, 2, 1], "beta": 4}
+CERT knap p=7 n=5 r=1 beta=1 ok=True terms=10
+CERT knap p=7 n=5 r=1 beta=3 ok=True terms=11
+CERT knap p=7 n=5 r=1 beta=4 ok=True terms=9
+CERT knap p=7 n=5 r=1 beta=5 ok=True terms=10
+CERT knap p=7 n=5 r=1 beta=6 ok=True terms=11
+CERT knap p=5 n=5 r=1 beta=1 ok=True terms=6
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=5 r=1 beta=3 ok=True terms=7
+SURVIVOR {"p": 5, "n": 5, "nodes": [["O", [["V", 0], ["O", [["N", ["V", 2]], ["V", 0]]]]], ["O", [["A", [["N", ["V", 2]], ["V", 0]]], ["M", [[["V", 4], 3], [["V", 4], 2]], 4]]]], "w": [2, 1], "beta": 1}
+CERT knap p=5 n=5 r=2 beta=4 ok=True terms=59
+CERT knap p=5 n=6 r=2 beta=3 ok=True terms=19
+SURVIVOR {"p": 5, "n": 4, "nodes": [["A", [["N", ["V", 1]], ["N", ["V", 0]]]], ["N", ["V", 1]], ["V", 1]], "w": [1, 4, 4], "beta": 1}
+CERT knap p=5 n=4 r=3 beta=2 ok=True terms=40
+SURVIVOR {"p": 5, "n": 4, "nodes": [["A", [["N", ["V", 1]], ["N", ["V", 0]]]], ["N", ["V", 1]], ["V", 1]], "w": [1, 4, 4], "beta": 3}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["A", [["O", [["N", ["V", 3]], ["V", 2]]], ["V", 0]]], ["M", [[["N", ["V", 2]], 2], [["V", 1], 4]], 2], ["M", [[["N", ["V", 3]], 3]], 4]], "w": [1, 4, 1], "beta": 2}
+CERT knap p=5 n=5 r=3 beta=3 ok=True terms=1610
+SURVIVOR {"p": 5, "n": 3, "nodes": [["A", [["M", [[["N", ["V", 1]], 4], [["N", ["V", 2]], 2]], 0], ["N", ["V", 2]]]], ["V", 1]], "w": [1, 1], "beta": 2}
+CERT knap p=5 n=3 r=2 beta=3 ok=True terms=334
+CERT knap p=5 n=3 r=2 beta=4 ok=True terms=332
+CERT knap p=5 n=4 r=1 beta=1 ok=True terms=464
+SURVIVOR {"p": 5, "n": 4, "nodes": [["M", [[["V", 3], 3], [["A", [["V", 0], ["N", ["V", 3]]]], 2]], 1]], "w": [2], "beta": 2}
+CERT knap p=5 n=4 r=1 beta=3 ok=True terms=430
+CERT knap p=5 n=4 r=1 beta=4 ok=True terms=430
+CERT knap p=5 n=5 r=1 beta=1 ok=True terms=22
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=26
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["N", ["V", 3]], 3]], 2]], "w": [3], "beta": 3}
+CERT knap p=5 n=5 r=1 beta=4 ok=True terms=25
+SURVIVOR {"p": 5, "n": 6, "nodes": [["O", [["N", ["V", 1]], ["M", [[["N", ["V", 0]], 3]], 1]]], ["M", [[["M", [[["V", 2], 4], [["N", ["V", 2]], 4]], 0], 1], [["A", [["N", ["V", 3]], ["N", ["V", 2]]]], 2]], 4], ["M", [[["V", 3], 4]], 3]], "w": [4, 1, 2], "beta": 1}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["O", [["N", ["V", 1]], ["M", [[["N", ["V", 0]], 3]], 1]]], ["M", [[["M", [[["V", 2], 4], [["N", ["V", 2]], 4]], 0], 1], [["A", [["N", ["V", 3]], ["N", ["V", 2]]]], 2]], 4], ["M", [[["V", 3], 4]], 3]], "w": [4, 1, 2], "beta": 2}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["O", [["N", ["V", 1]], ["M", [[["N", ["V", 0]], 3]], 1]]], ["M", [[["M", [[["V", 2], 4], [["N", ["V", 2]], 4]], 0], 1], [["A", [["N", ["V", 3]], ["N", ["V", 2]]]], 2]], 4], ["M", [[["V", 3], 4]], 3]], "w": [4, 1, 2], "beta": 3}
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=10
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=8
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=10
+SURVIVOR {"p": 7, "n": 5, "nodes": [["V", 3], ["A", [["N", ["V", 1]], ["N", ["V", 4]]]], ["M", [[["N", ["V", 3]], 1], [["V", 4], 6]], 2], ["A", [["N", ["V", 4]], ["N", ["V", 1]]]]], "w": [1, 5, 2, 6], "beta": 2}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["V", 3], ["A", [["N", ["V", 1]], ["N", ["V", 4]]]], ["M", [[["N", ["V", 3]], 1], [["V", 4], 6]], 2], ["A", [["N", ["V", 4]], ["N", ["V", 1]]]]], "w": [1, 5, 2, 6], "beta": 3}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["V", 3], ["A", [["N", ["V", 1]], ["N", ["V", 4]]]], ["M", [[["N", ["V", 3]], 1], [["V", 4], 6]], 2], ["A", [["N", ["V", 4]], ["N", ["V", 1]]]]], "w": [1, 5, 2, 6], "beta": 6}
+CERT knap p=5 n=6 r=2 beta=3 ok=True terms=138
+CERT knap p=5 n=5 r=1 beta=1 ok=True terms=6
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=5 r=1 beta=4 ok=True terms=7
+SURVIVOR {"p": 3, "n": 4, "nodes": [["O", [["N", ["V", 0]], ["V", 0]]]], "w": [1], "beta": 0}
+CERT knap p=3 n=4 r=1 beta=2 ok=True terms=6
+SURVIVOR {"p": 7, "n": 3, "nodes": [["O", [["V", 2], ["M", [[["V", 2], 1], [["N", ["V", 2]], 3]], 0]]], ["A", [["V", 0], ["V", 2]]], ["A", [["N", ["V", 2]], ["N", ["V", 0]]]], ["V", 1], ["A", [["M", [[["V", 1], 1], [["V", 0], 2]], 4], ["M", [[["V", 1], 5]], 3]]]], "w": [4, 4, 3, 3, 2], "beta": 2}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["O", [["V", 2], ["M", [[["V", 2], 1], [["N", ["V", 2]], 3]], 0]]], ["A", [["V", 0], ["V", 2]]], ["A", [["N", ["V", 2]], ["N", ["V", 0]]]], ["V", 1], ["A", [["M", [[["V", 1], 1], [["V", 0], 2]], 4], ["M", [[["V", 1], 5]], 3]]]], "w": [4, 4, 3, 3, 2], "beta": 5}
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=137
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=163
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=162
+CERT knap p=5 n=6 r=2 beta=1 ok=True terms=69
+SURVIVOR {"p": 5, "n": 6, "nodes": [["V", 0], ["M", [[["V", 1], 4]], 1]], "w": [3, 2], "beta": 2}
+CERT knap p=5 n=6 r=2 beta=4 ok=True terms=68
+CERT knap p=5 n=6 r=2 beta=1 ok=True terms=159
+CERT knap p=5 n=6 r=2 beta=3 ok=True terms=152
+CERT knap p=5 n=6 r=2 beta=3 ok=True terms=1874
+CERT knap p=5 n=6 r=2 beta=4 ok=True terms=1888
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=7
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=6
+CERT knap p=3 n=3 r=1 beta=1 ok=True terms=3
+CERT knap p=3 n=4 r=1 beta=2 ok=True terms=3
+CERT knap p=5 n=5 r=2 beta=1 ok=True terms=67
+CERT knap p=5 n=6 r=1 beta=1 ok=True terms=10
+CERT knap p=5 n=6 r=1 beta=2 ok=True terms=8
+CERT knap p=5 n=6 r=1 beta=4 ok=True terms=10
+CERT knap p=7 n=4 r=2 beta=1 ok=True terms=118
+SURVIVOR {"p": 7, "n": 4, "nodes": [["O", [["A", [["V", 3], ["V", 3]]], ["V", 1]]], ["V", 1]], "w": [2, 3], "beta": 3}
+CERT knap p=7 n=4 r=2 beta=4 ok=True terms=120
+CERT knap p=7 n=4 r=2 beta=6 ok=True terms=112
+SURVIVOR {"p": 7, "n": 5, "nodes": [["O", [["O", [["V", 4], ["N", ["V", 3]]]], ["A", [["N", ["V", 1]], ["V", 2]]]]], ["V", 4], ["N", ["V", 3]], ["A", [["N", ["V", 2]], ["A", [["V", 2], ["N", ["V", 4]]]]]], ["M", [[["V", 1], 4], [["N", ["V", 3]], 1]], 0]], "w": [4, 2, 3, 2, 6], "beta": 1}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["O", [["O", [["V", 4], ["N", ["V", 3]]]], ["A", [["N", ["V", 1]], ["V", 2]]]]], ["V", 4], ["N", ["V", 3]], ["A", [["N", ["V", 2]], ["A", [["V", 2], ["N", ["V", 4]]]]]], ["M", [[["V", 1], 4], [["N", ["V", 3]], 1]], 0]], "w": [4, 2, 3, 2, 6], "beta": 4}
+CERT knap p=5 n=6 r=1 beta=1 ok=True terms=39
+CERT knap p=5 n=6 r=1 beta=3 ok=True terms=41
+CERT knap p=5 n=6 r=1 beta=4 ok=True terms=41
+SURVIVOR {"p": 5, "n": 6, "nodes": [["M", [[["A", [["V", 0], ["V", 2]]], 2], [["A", [["N", ["V", 0]], ["N", ["V", 0]]]], 3]], 2], ["V", 0], ["A", [["V", 3], ["M", [[["V", 1], 3], [["N", ["V", 2]], 4]], 3]]]], "w": [2, 4, 4], "beta": 2}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["M", [[["A", [["V", 0], ["V", 2]]], 2], [["A", [["N", ["V", 0]], ["N", ["V", 0]]]], 3]], 2], ["V", 0], ["A", [["V", 3], ["M", [[["V", 1], 3], [["N", ["V", 2]], 4]], 3]]]], "w": [2, 4, 4], "beta": 3}
+CERT knap p=5 n=4 r=1 beta=2 ok=True terms=6
+CERT knap p=5 n=4 r=1 beta=3 ok=True terms=7
+CERT knap p=5 n=4 r=1 beta=4 ok=True terms=7
+SURVIVOR {"p": 5, "n": 3, "nodes": [["A", [["N", ["V", 0]], ["V", 1]]], ["O", [["V", 1], ["O", [["N", ["V", 0]], ["V", 1]]]]], ["V", 2]], "w": [1, 2, 2], "beta": 1}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["M", [[["V", 5], 3], [["N", ["V", 2]], 6]], 5], ["A", [["M", [[["V", 4], 4]], 6], ["A", [["V", 3], ["N", ["V", 4]]]]]], ["N", ["V", 4]], ["A", [["V", 2], ["V", 1]]], ["V", 2]], "w": [5, 6, 6, 1, 5], "beta": 1}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["M", [[["V", 5], 3], [["N", ["V", 2]], 6]], 5], ["A", [["M", [[["V", 4], 4]], 6], ["A", [["V", 3], ["N", ["V", 4]]]]]], ["N", ["V", 4]], ["A", [["V", 2], ["V", 1]]], ["V", 2]], "w": [5, 6, 6, 1, 5], "beta": 2}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["M", [[["V", 5], 3], [["N", ["V", 2]], 6]], 5], ["A", [["M", [[["V", 4], 4]], 6], ["A", [["V", 3], ["N", ["V", 4]]]]]], ["N", ["V", 4]], ["A", [["V", 2], ["V", 1]]], ["V", 2]], "w": [5, 6, 6, 1, 5], "beta": 3}
+CERT knap p=5 n=6 r=1 beta=1 ok=True terms=184
+CERT knap p=5 n=6 r=1 beta=2 ok=True terms=186
+CERT knap p=5 n=6 r=1 beta=3 ok=True terms=170
+SURVIVOR {"p": 5, "n": 6, "nodes": [["M", [[["V", 1], 1], [["N", ["V", 3]], 1]], 3]], "w": [4], "beta": 4}
+CERT knap p=3 n=4 r=1 beta=2 ok=True terms=9
+SURVIVOR {"p": 5, "n": 6, "nodes": [["M", [[["M", [[["V", 3], 4], [["V", 0], 1]], 4], 1]], 2], ["A", [["O", [["N", ["V", 0]], ["V", 2]]], ["M", [[["N", ["V", 4]], 1]], 0]]], ["A", [["N", ["V", 3]], ["N", ["V", 4]]]]], "w": [3, 4, 3], "beta": 1}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["M", [[["M", [[["V", 3], 4], [["V", 0], 1]], 4], 1]], 2], ["A", [["O", [["N", ["V", 0]], ["V", 2]]], ["M", [[["N", ["V", 4]], 1]], 0]]], ["A", [["N", ["V", 3]], ["N", ["V", 4]]]]], "w": [3, 4, 3], "beta": 2}
+CERT knap p=5 n=4 r=2 beta=2 ok=True terms=22
+CERT knap p=5 n=4 r=2 beta=4 ok=True terms=21
+CERT knap p=3 n=6 r=1 beta=1 ok=True terms=9
+CERT knap p=5 n=5 r=1 beta=1 ok=True terms=24
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=23
+CERT knap p=5 n=5 r=1 beta=3 ok=True terms=23
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["V", 1], 4]], 1]], "w": [4], "beta": 4}
+CERT knap p=5 n=3 r=3 beta=3 ok=True terms=534
+SURVIVOR {"p": 5, "n": 3, "nodes": [["O", [["V", 2], ["V", 0]]], ["M", [[["V", 1], 4], [["V", 0], 2]], 3], ["V", 1]], "w": [1, 4, 1], "beta": 4}
+CERT knap p=5 n=6 r=1 beta=1 ok=True terms=16
+CERT knap p=5 n=6 r=1 beta=3 ok=True terms=16
+CERT knap p=5 n=6 r=1 beta=4 ok=True terms=12
+CERT knap p=7 n=6 r=2 beta=2 ok=True terms=273
+CERT knap p=7 n=6 r=2 beta=3 ok=True terms=284
+CERT knap p=7 n=6 r=2 beta=4 ok=True terms=276
+SURVIVOR {"p": 7, "n": 6, "nodes": [["M", [[["N", ["V", 3]], 4]], 2], ["O", [["V", 3], ["V", 5]]]], "w": [5, 1], "beta": 5}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["M", [[["N", ["V", 3]], 4]], 2], ["O", [["V", 3], ["V", 5]]]], "w": [5, 1], "beta": 6}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["A", [["N", ["V", 2]], ["V", 2]]], ["M", [[["N", ["V", 2]], 2], [["O", [["V", 0], ["V", 1]]], 2]], 3]], "w": [1, 3], "beta": 1}
+CERT knap p=5 n=4 r=2 beta=2 ok=True terms=2387
+SURVIVOR {"p": 5, "n": 4, "nodes": [["A", [["N", ["V", 2]], ["V", 2]]], ["M", [[["N", ["V", 2]], 2], [["O", [["V", 0], ["V", 1]]], 2]], 3]], "w": [1, 3], "beta": 3}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["A", [["N", ["V", 2]], ["V", 2]]], ["M", [[["N", ["V", 2]], 2], [["O", [["V", 0], ["V", 1]]], 2]], 3]], "w": [1, 3], "beta": 4}
+CERT knap p=5 n=5 r=1 beta=1 ok=True terms=6
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=5 r=1 beta=3 ok=True terms=7
+SURVIVOR {"p": 7, "n": 5, "nodes": [["M", [[["N", ["V", 4]], 6]], 0], ["A", [["M", [[["V", 2], 6], [["V", 4], 5]], 0], ["O", [["V", 0], ["N", ["V", 3]]]]]], ["A", [["V", 1], ["V", 1]]]], "w": [6, 2, 4], "beta": 1}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["M", [[["N", ["V", 4]], 6]], 0], ["A", [["M", [[["V", 2], 6], [["V", 4], 5]], 0], ["O", [["V", 0], ["N", ["V", 3]]]]]], ["A", [["V", 1], ["V", 1]]]], "w": [6, 2, 4], "beta": 5}
+CERT knap p=5 n=4 r=2 beta=2 ok=True terms=977
+CERT knap p=5 n=4 r=2 beta=3 ok=True terms=986
+SURVIVOR {"p": 7, "n": 4, "nodes": [["N", ["V", 3]], ["V", 2], ["M", [[["N", ["V", 3]], 2]], 2], ["A", [["A", [["V", 0], ["N", ["V", 3]]]], ["O", [["V", 3], ["N", ["V", 3]]]]]], ["A", [["V", 0], ["V", 3]]]], "w": [6, 1, 2, 6, 2], "beta": 4}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["N", ["V", 3]], ["V", 2], ["M", [[["N", ["V", 3]], 2]], 2], ["A", [["A", [["V", 0], ["N", ["V", 3]]]], ["O", [["V", 3], ["N", ["V", 3]]]]]], ["A", [["V", 0], ["V", 3]]]], "w": [6, 1, 2, 6, 2], "beta": 5}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["N", ["V", 3]], ["V", 2], ["M", [[["N", ["V", 3]], 2]], 2], ["A", [["A", [["V", 0], ["N", ["V", 3]]]], ["O", [["V", 3], ["N", ["V", 3]]]]]], ["A", [["V", 0], ["V", 3]]]], "w": [6, 1, 2, 6, 2], "beta": 6}
+CERT knap p=7 n=3 r=3 beta=4 ok=True terms=2864
+CERT knap p=7 n=3 r=3 beta=5 ok=True terms=2891
+CERT knap p=3 n=5 r=1 beta=2 ok=True terms=9
+SURVIVOR {"p": 7, "n": 3, "nodes": [["O", [["V", 1], ["N", ["V", 1]]]], ["M", [[["V", 1], 5]], 0]], "w": [4, 5], "beta": 0}
+CERT knap p=7 n=3 r=2 beta=1 ok=True terms=56
+CERT knap p=7 n=3 r=2 beta=3 ok=True terms=56
+SURVIVOR {"p": 7, "n": 3, "nodes": [["O", [["V", 1], ["N", ["V", 1]]]], ["M", [[["V", 1], 5]], 0]], "w": [4, 5], "beta": 5}
+CERT knap p=7 n=3 r=2 beta=6 ok=True terms=58
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=7
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=6
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=103
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=151
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=151
+CERT knap p=7 n=5 r=2 beta=2 ok=True terms=444
+CERT knap p=7 n=5 r=2 beta=3 ok=True terms=443
+CERT knap p=7 n=5 r=2 beta=5 ok=True terms=435
+CERT knap p=7 n=5 r=2 beta=6 ok=True terms=434
+SURVIVOR {"p": 5, "n": 4, "nodes": [["A", [["N", ["V", 2]], ["V", 1]]], ["O", [["V", 1], ["V", 3]]], ["V", 3]], "w": [2, 2, 1], "beta": 1}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["V", 2], ["M", [[["A", [["V", 2], ["N", ["V", 2]]]], 4]], 4]], "w": [3, 1], "beta": 1}
+CERT knap p=5 n=3 r=2 beta=2 ok=True terms=46
+SURVIVOR {"p": 5, "n": 3, "nodes": [["V", 2], ["M", [[["A", [["V", 2], ["N", ["V", 2]]]], 4]], 4]], "w": [3, 1], "beta": 4}
+CERT knap p=5 n=4 r=1 beta=1 ok=True terms=117
+CERT knap p=5 n=4 r=1 beta=2 ok=True terms=114
+SURVIVOR {"p": 5, "n": 4, "nodes": [["A", [["M", [[["N", ["V", 2]], 4]], 3], ["N", ["V", 0]]]]], "w": [3], "beta": 3}
+CERT knap p=5 n=4 r=1 beta=4 ok=True terms=115
+CERT knap p=5 n=5 r=2 beta=2 ok=True terms=853
+SURVIVOR {"p": 5, "n": 3, "nodes": [["A", [["V", 1], ["V", 0]]], ["O", [["A", [["N", ["V", 0]], ["N", ["V", 1]]]], ["O", [["V", 2], ["N", ["V", 1]]]]]], ["M", [[["V", 1], 4]], 1]], "w": [3, 1, 2], "beta": 2}
+CERT knap p=7 n=4 r=1 beta=2 ok=True terms=10
+CERT knap p=7 n=4 r=1 beta=3 ok=True terms=11
+CERT knap p=7 n=4 r=1 beta=4 ok=True terms=10
+CERT knap p=7 n=4 r=1 beta=5 ok=True terms=11
+CERT knap p=7 n=4 r=1 beta=6 ok=True terms=9
+CERT knap p=5 n=3 r=3 beta=1 ok=True terms=447
+SURVIVOR {"p": 5, "n": 3, "nodes": [["N", ["V", 0]], ["O", [["A", [["V", 0], ["N", ["V", 1]]]], ["V", 1]]], ["O", [["O", [["N", ["V", 2]], ["V", 1]]], ["M", [[["V", 2], 3]], 1]]]], "w": [2, 2, 3], "beta": 3}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["N", ["V", 0]], ["O", [["A", [["V", 0], ["N", ["V", 1]]]], ["V", 1]]], ["O", [["O", [["N", ["V", 2]], ["V", 1]]], ["M", [[["V", 2], 3]], 1]]]], "w": [2, 2, 3], "beta": 4}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["V", 1], ["M", [[["N", ["V", 0]], 1]], 3], ["O", [["N", ["V", 1]], ["A", [["N", ["V", 0]], ["N", ["V", 2]]]]]]], "w": [3, 4, 1], "beta": 0}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["V", 1], ["M", [[["N", ["V", 0]], 1]], 3], ["O", [["N", ["V", 1]], ["A", [["N", ["V", 0]], ["N", ["V", 2]]]]]]], "w": [3, 4, 1], "beta": 2}
+CERT knap p=5 n=5 r=3 beta=4 ok=True terms=3549
+SURVIVOR {"p": 5, "n": 4, "nodes": [["A", [["V", 0], ["A", [["N", ["V", 0]], ["V", 1]]]]], ["V", 0]], "w": [1, 1], "beta": 2}
+CERT knap p=5 n=4 r=2 beta=3 ok=True terms=44
+CERT knap p=5 n=4 r=2 beta=4 ok=True terms=45
+SURVIVOR {"p": 5, "n": 3, "nodes": [["V", 2], ["V", 2]], "w": [3, 1], "beta": 1}
+CERT knap p=5 n=3 r=2 beta=2 ok=True terms=7
+SURVIVOR {"p": 5, "n": 3, "nodes": [["V", 2], ["V", 2]], "w": [3, 1], "beta": 3}
+CERT knap p=3 n=6 r=1 beta=1 ok=True terms=3
+CERT knap p=5 n=3 r=3 beta=4 ok=True terms=47
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=41
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=41
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=39
+CERT knap p=3 n=4 r=1 beta=2 ok=True terms=3
+CERT knap p=5 n=5 r=1 beta=1 ok=True terms=6
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=5 r=1 beta=3 ok=True terms=7
+CERT knap p=3 n=5 r=1 beta=1 ok=True terms=16
+CERT knap p=7 n=3 r=2 beta=1 ok=True terms=648
+SURVIVOR {"p": 7, "n": 3, "nodes": [["O", [["V", 2], ["V", 2]]], ["M", [[["O", [["N", ["V", 0]], ["V", 0]]], 1]], 1]], "w": [2, 5], "beta": 2}
+CERT knap p=7 n=3 r=2 beta=3 ok=True terms=690
+CERT knap p=7 n=3 r=2 beta=4 ok=True terms=660
+CERT knap p=7 n=3 r=2 beta=6 ok=True terms=669
+CERT knap p=7 n=3 r=2 beta=1 ok=True terms=275
+CERT knap p=7 n=3 r=2 beta=2 ok=True terms=266
+CERT knap p=7 n=3 r=2 beta=3 ok=True terms=271
+SURVIVOR {"p": 5, "n": 5, "nodes": [["N", ["V", 4]], ["A", [["V", 3], ["N", ["V", 2]]]], ["V", 4]], "w": [4, 1, 2], "beta": 1}
+CERT knap p=5 n=6 r=3 beta=1 ok=True terms=3571
+SURVIVOR {"p": 5, "n": 6, "nodes": [["A", [["V", 4], ["V", 3]]], ["V", 2], ["M", [[["O", [["V", 2], ["V", 1]]], 3], [["V", 3], 1]], 3]], "w": [2, 3, 2], "beta": 4}
+CERT knap p=5 n=6 r=3 beta=2 ok=True terms=3199
+SURVIVOR {"p": 5, "n": 6, "nodes": [["A", [["N", ["V", 5]], ["V", 2]]], ["M", [[["N", ["V", 3]], 2]], 4], ["A", [["A", [["N", ["V", 0]], ["N", ["V", 0]]]], ["M", [[["V", 5], 2], [["V", 0], 1]], 1]]]], "w": [1, 4, 4], "beta": 3}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["A", [["N", ["V", 5]], ["V", 2]]], ["M", [[["N", ["V", 3]], 2]], 4], ["A", [["A", [["N", ["V", 0]], ["N", ["V", 0]]]], ["M", [[["V", 5], 2], [["V", 0], 1]], 1]]]], "w": [1, 4, 4], "beta": 4}
+CERT knap p=7 n=3 r=1 beta=1 ok=True terms=11
+CERT knap p=7 n=3 r=1 beta=2 ok=True terms=11
+CERT knap p=7 n=3 r=1 beta=4 ok=True terms=9
+CERT knap p=7 n=3 r=1 beta=5 ok=True terms=10
+CERT knap p=7 n=3 r=1 beta=6 ok=True terms=10
+CERT knap p=5 n=6 r=1 beta=2 ok=True terms=6
+CERT knap p=5 n=6 r=1 beta=3 ok=True terms=7
+CERT knap p=5 n=6 r=1 beta=4 ok=True terms=7
+SURVIVOR {"p": 5, "n": 5, "nodes": [["O", [["V", 0], ["O", [["N", ["V", 2]], ["V", 3]]]]], ["A", [["N", ["V", 1]], ["N", ["V", 2]]]], ["O", [["V", 2], ["V", 1]]]], "w": [2, 4, 3], "beta": 2}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["O", [["V", 0], ["O", [["N", ["V", 2]], ["V", 3]]]]], ["A", [["N", ["V", 1]], ["N", ["V", 2]]]], ["O", [["V", 2], ["V", 1]]]], "w": [2, 4, 3], "beta": 4}
+CERT knap p=5 n=5 r=1 beta=1 ok=True terms=41
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=39
+CERT knap p=5 n=5 r=1 beta=3 ok=True terms=41
+CERT knap p=5 n=3 r=3 beta=1 ok=True terms=198
+SURVIVOR {"p": 5, "n": 3, "nodes": [["N", ["V", 2]], ["M", [[["N", ["V", 0]], 4]], 1], ["A", [["O", [["N", ["V", 0]], ["V", 0]]], ["N", ["V", 1]]]]], "w": [2, 3, 2], "beta": 3}
+CERT knap p=5 n=4 r=1 beta=1 ok=True terms=10
+CERT knap p=5 n=4 r=1 beta=2 ok=True terms=8
+CERT knap p=5 n=4 r=1 beta=4 ok=True terms=10
+SURVIVOR {"p": 5, "n": 5, "nodes": [["O", [["A", [["N", ["V", 3]], ["N", ["V", 3]]]], ["V", 0]]], ["M", [[["A", [["N", ["V", 0]], ["N", ["V", 0]]]], 4], [["O", [["V", 2], ["N", ["V", 1]]]], 2]], 2], ["O", [["V", 1], ["V", 3]]]], "w": [2, 1, 1], "beta": 0}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["M", [[["M", [[["V", 4], 2]], 0], 5], [["O", [["V", 3], ["N", ["V", 0]]]], 2]], 3]], "w": [3], "beta": 3}
+CERT knap p=7 n=5 r=2 beta=1 ok=True terms=92211
+CERT knap p=7 n=5 r=2 beta=2 ok=True terms=92634
+CERT knap p=7 n=5 r=2 beta=3 ok=True terms=91591
+SURVIVOR {"p": 7, "n": 5, "nodes": [["M", [[["N", ["V", 2]], 4]], 5], ["A", [["M", [[["N", ["V", 4]], 2], [["V", 0], 4]], 4], ["A", [["N", ["V", 1]], ["N", ["V", 1]]]]]]], "w": [6, 5], "beta": 4}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["M", [[["N", ["V", 2]], 4]], 5], ["A", [["M", [[["N", ["V", 4]], 2], [["V", 0], 4]], 4], ["A", [["N", ["V", 1]], ["N", ["V", 1]]]]]]], "w": [6, 5], "beta": 6}
+CERT knap p=5 n=6 r=1 beta=1 ok=True terms=275
+CERT knap p=5 n=6 r=1 beta=2 ok=True terms=359
+CERT knap p=5 n=6 r=1 beta=3 ok=True terms=359
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=6
+CERT knap p=5 n=5 r=1 beta=3 ok=True terms=7
+CERT knap p=5 n=5 r=1 beta=4 ok=True terms=7
+CERT knap p=3 n=5 r=1 beta=1 ok=True terms=3
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=7
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=6
+CERT knap p=7 n=3 r=3 beta=2 ok=True terms=239
+CERT knap p=7 n=3 r=3 beta=6 ok=True terms=241
+SURVIVOR {"p": 5, "n": 6, "nodes": [["N", ["V", 4]], ["V", 4]], "w": [1, 1], "beta": 0}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["N", ["V", 4]], ["V", 4]], "w": [1, 1], "beta": 2}
+CERT knap p=5 n=6 r=2 beta=3 ok=True terms=1
+CERT knap p=5 n=6 r=2 beta=4 ok=True terms=1
+CERT knap p=3 n=4 r=1 beta=2 ok=True terms=3
+CERT knap p=3 n=3 r=1 beta=1 ok=True terms=3
+CERT knap p=5 n=6 r=2 beta=1 ok=True terms=194
+CERT knap p=5 n=6 r=1 beta=1 ok=True terms=13
+CERT knap p=5 n=6 r=1 beta=3 ok=True terms=13
+CERT knap p=5 n=6 r=1 beta=4 ok=True terms=12
+CERT knap p=3 n=3 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=5 r=2 beta=1 ok=True terms=58
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["V", 3], 4]], 2], ["V", 1]], "w": [3, 4], "beta": 2}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["V", 3], 4]], 2], ["V", 1]], "w": [3, 4], "beta": 3}
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=10
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=8
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=10
+SURVIVOR {"p": 7, "n": 6, "nodes": [["O", [["O", [["V", 0], ["N", ["V", 1]]]], ["A", [["N", ["V", 1]], ["V", 4]]]]], ["M", [[["N", ["V", 0]], 5], [["N", ["V", 4]], 6]], 0], ["M", [[["M", [[["V", 3], 5], [["N", ["V", 5]], 4]], 1], 1]], 6]], "w": [1, 4, 1], "beta": 2}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["O", [["N", ["V", 2]], ["V", 3]]], ["V", 0], ["O", [["V", 1], ["V", 0]]], ["V", 3]], "w": [5, 6, 2, 2], "beta": 3}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["O", [["N", ["V", 2]], ["V", 3]]], ["V", 0], ["O", [["V", 1], ["V", 0]]], ["V", 3]], "w": [5, 6, 2, 2], "beta": 4}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["N", ["V", 1]], ["M", [[["A", [["N", ["V", 1]], ["N", ["V", 2]]]], 4], [["N", ["V", 1]], 3]], 0], ["M", [[["V", 0], 1], [["N", ["V", 1]], 4]], 2]], "w": [3, 4, 4], "beta": 0}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["N", ["V", 1]], ["M", [[["A", [["N", ["V", 1]], ["N", ["V", 2]]]], 4], [["N", ["V", 1]], 3]], 0], ["M", [[["V", 0], 1], [["N", ["V", 1]], 4]], 2]], "w": [3, 4, 4], "beta": 1}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["N", ["V", 1]], ["M", [[["A", [["N", ["V", 1]], ["N", ["V", 2]]]], 4], [["N", ["V", 1]], 3]], 0], ["M", [[["V", 0], 1], [["N", ["V", 1]], 4]], 2]], "w": [3, 4, 4], "beta": 2}
+CERT knap p=5 n=4 r=2 beta=2 ok=True terms=361
+CERT knap p=5 n=4 r=2 beta=3 ok=True terms=364
+SURVIVOR {"p": 5, "n": 4, "nodes": [["O", [["V", 1], ["A", [["V", 3], ["V", 0]]]]], ["O", [["V", 1], ["M", [[["N", ["V", 0]], 3], [["V", 0], 2]], 2]]]], "w": [4, 1], "beta": 4}
+CERT knap p=3 n=3 r=1 beta=1 ok=True terms=5
+SURVIVOR {"p": 7, "n": 5, "nodes": [["N", ["V", 1]], ["N", ["V", 2]], ["O", [["N", ["V", 4]], ["V", 4]]], ["M", [[["V", 4], 5]], 0]], "w": [1, 3, 1, 3], "beta": 3}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["N", ["V", 1]], ["N", ["V", 2]], ["O", [["N", ["V", 4]], ["V", 4]]], ["M", [[["V", 4], 5]], 0]], "w": [1, 3, 1, 3], "beta": 6}
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=7
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=6
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=7
+CERT knap p=5 n=5 r=1 beta=1 ok=True terms=162
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=163
+CERT knap p=5 n=5 r=1 beta=3 ok=True terms=137
+CERT knap p=5 n=5 r=2 beta=1 ok=True terms=26881
+SURVIVOR {"p": 5, "n": 5, "nodes": [["A", [["M", [[["V", 2], 4], [["V", 3], 1]], 2], ["M", [[["N", ["V", 1]], 2], [["N", ["V", 4]], 3]], 3]]], ["A", [["N", ["V", 0]], ["V", 2]]]], "w": [4, 3], "beta": 2}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["A", [["M", [[["V", 2], 4], [["V", 3], 1]], 2], ["M", [[["N", ["V", 1]], 2], [["N", ["V", 4]], 3]], 3]]], ["A", [["N", ["V", 0]], ["V", 2]]]], "w": [4, 3], "beta": 4}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["N", ["V", 4]], 3]], 4], ["O", [["V", 3], ["V", 0]]], ["O", [["N", ["V", 2]], ["N", ["V", 4]]]]], "w": [2, 3, 1], "beta": 2}
+CERT knap p=3 n=4 r=1 beta=2 ok=True terms=13
+CERT knap p=7 n=6 r=3 beta=1 ok=True terms=1522
+SURVIVOR {"p": 7, "n": 6, "nodes": [["M", [[["V", 3], 3]], 2], ["A", [["N", ["V", 5]], ["V", 1]]], ["N", ["V", 2]]], "w": [6, 5, 5], "beta": 2}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["M", [[["V", 3], 3]], 2], ["A", [["N", ["V", 5]], ["V", 1]]], ["N", ["V", 2]]], "w": [6, 5, 5], "beta": 4}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["M", [[["V", 3], 3]], 2], ["A", [["N", ["V", 5]], ["V", 1]]], ["N", ["V", 2]]], "w": [6, 5, 5], "beta": 6}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["O", [["V", 0], ["N", ["V", 5]]]], ["V", 2], ["O", [["A", [["V", 2], ["V", 2]]], ["M", [[["V", 1], 1]], 4]]]], "w": [1, 4, 3], "beta": 4}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["V", 2], ["M", [[["V", 4], 2], [["V", 3], 3]], 4]], "w": [4, 1], "beta": 1}
+CERT knap p=5 n=5 r=2 beta=2 ok=True terms=396
+CERT knap p=5 n=5 r=2 beta=3 ok=True terms=414
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["M", [[["N", ["V", 0]], 3], [["V", 2], 1]], 1], 2]], 3], ["M", [[["V", 3], 1], [["M", [[["V", 0], 2]], 0], 4]], 1]], "w": [1, 3], "beta": 1}
+CERT knap p=5 n=5 r=2 beta=2 ok=True terms=18718
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["M", [[["N", ["V", 0]], 3], [["V", 2], 1]], 1], 2]], 3], ["M", [[["V", 3], 1], [["M", [[["V", 0], 2]], 0], 4]], 1]], "w": [1, 3], "beta": 4}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["M", [[["A", [["V", 0], ["V", 4]]], 3], [["V", 3], 3]], 2], ["O", [["N", ["V", 3]], ["V", 3]]]], "w": [2, 4], "beta": 0}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["M", [[["A", [["V", 0], ["V", 4]]], 3], [["V", 3], 3]], 2], ["O", [["N", ["V", 3]], ["V", 3]]]], "w": [2, 4], "beta": 1}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["M", [[["A", [["V", 0], ["V", 4]]], 3], [["V", 3], 3]], 2], ["O", [["N", ["V", 3]], ["V", 3]]]], "w": [2, 4], "beta": 2}
+CERT knap p=5 n=6 r=2 beta=3 ok=True terms=318
+SURVIVOR {"p": 7, "n": 5, "nodes": [["A", [["V", 2], ["V", 3]]], ["A", [["N", ["V", 3]], ["N", ["V", 4]]]]], "w": [5, 3], "beta": 1}
+CERT knap p=7 n=5 r=2 beta=2 ok=True terms=299
+CERT knap p=7 n=5 r=2 beta=4 ok=True terms=294
+CERT knap p=7 n=5 r=2 beta=6 ok=True terms=301
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["N", ["V", 2]], ["N", ["V", 1]]]], ["O", [["O", [["V", 1], ["V", 1]]], ["M", [[["N", ["V", 1]], 5], [["N", ["V", 1]], 4]], 2]]], ["A", [["A", [["N", ["V", 0]], ["N", ["V", 0]]]], ["O", [["N", ["V", 0]], ["N", ["V", 1]]]]]]], "w": [4, 4, 2], "beta": 0}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["N", ["V", 2]], ["N", ["V", 1]]]], ["O", [["O", [["V", 1], ["V", 1]]], ["M", [[["N", ["V", 1]], 5], [["N", ["V", 1]], 4]], 2]]], ["A", [["A", [["N", ["V", 0]], ["N", ["V", 0]]]], ["O", [["N", ["V", 0]], ["N", ["V", 1]]]]]]], "w": [4, 4, 2], "beta": 2}
+CERT knap p=7 n=4 r=3 beta=5 ok=True terms=2492
+SURVIVOR {"p": 7, "n": 6, "nodes": [["A", [["V", 5], ["A", [["N", ["V", 5]], ["V", 0]]]]], ["A", [["A", [["V", 1], ["N", ["V", 3]]]], ["A", [["N", ["V", 5]], ["V", 5]]]]], ["V", 2]], "w": [3, 1, 1], "beta": 2}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["A", [["V", 5], ["A", [["N", ["V", 5]], ["V", 0]]]]], ["A", [["A", [["V", 1], ["N", ["V", 3]]]], ["A", [["N", ["V", 5]], ["V", 5]]]]], ["V", 2]], "w": [3, 1, 1], "beta": 3}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["A", [["V", 5], ["A", [["N", ["V", 5]], ["V", 0]]]]], ["A", [["A", [["V", 1], ["N", ["V", 3]]]], ["A", [["N", ["V", 5]], ["V", 5]]]]], ["V", 2]], "w": [3, 1, 1], "beta": 4}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["A", [["V", 5], ["A", [["N", ["V", 5]], ["V", 0]]]]], ["A", [["A", [["V", 1], ["N", ["V", 3]]]], ["A", [["N", ["V", 5]], ["V", 5]]]]], ["V", 2]], "w": [3, 1, 1], "beta": 5}
+CERT knap p=7 n=6 r=3 beta=6 ok=True terms=2104
+CERT knap p=3 n=3 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=151
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=151
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=103
+CERT knap p=3 n=4 r=1 beta=1 ok=True terms=6
+SURVIVOR {"p": 3, "n": 4, "nodes": [["A", [["N", ["V", 0]], ["V", 0]]]], "w": [2], "beta": 2}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["M", [[["V", 1], 3], [["N", ["V", 2]], 4]], 1]], "w": [1], "beta": 1}
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=168
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=184
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=182
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=31
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=34
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=31
+CERT knap p=5 n=4 r=1 beta=1 ok=True terms=115
+CERT knap p=5 n=4 r=1 beta=3 ok=True terms=113
+CERT knap p=5 n=4 r=1 beta=4 ok=True terms=110
+CERT knap p=5 n=4 r=1 beta=1 ok=True terms=22
+CERT knap p=5 n=4 r=1 beta=2 ok=True terms=28
+CERT knap p=5 n=4 r=1 beta=3 ok=True terms=28
+SURVIVOR {"p": 5, "n": 3, "nodes": [["A", [["N", ["V", 1]], ["V", 1]]], ["O", [["N", ["V", 1]], ["M", [[["V", 1], 1], [["N", ["V", 1]], 4]], 2]]], ["N", ["V", 2]]], "w": [2, 2, 2], "beta": 1}
+CERT knap p=5 n=3 r=3 beta=3 ok=True terms=64
+CERT knap p=5 n=5 r=1 beta=1 ok=True terms=6
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=5 r=1 beta=4 ok=True terms=7
+CERT knap p=5 n=4 r=1 beta=1 ok=True terms=10
+CERT knap p=5 n=4 r=1 beta=3 ok=True terms=10
+CERT knap p=5 n=4 r=1 beta=4 ok=True terms=8
+SURVIVOR {"p": 7, "n": 5, "nodes": [["O", [["M", [[["V", 1], 5], [["N", ["V", 4]], 5]], 4], ["O", [["N", ["V", 2]], ["V", 0]]]]], ["A", [["N", ["V", 4]], ["V", 1]]], ["M", [[["O", [["N", ["V", 1]], ["V", 4]]], 3], [["A", [["N", ["V", 0]], ["V", 4]]], 2]], 6], ["A", [["N", ["V", 4]], ["V", 1]]]], "w": [1, 6, 5, 5], "beta": 2}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["O", [["M", [[["V", 1], 5], [["N", ["V", 4]], 5]], 4], ["O", [["N", ["V", 2]], ["V", 0]]]]], ["A", [["N", ["V", 4]], ["V", 1]]], ["M", [[["O", [["N", ["V", 1]], ["V", 4]]], 3], [["A", [["N", ["V", 0]], ["V", 4]]], 2]], 6], ["A", [["N", ["V", 4]], ["V", 1]]]], "w": [1, 6, 5, 5], "beta": 3}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["O", [["M", [[["V", 1], 5], [["N", ["V", 4]], 5]], 4], ["O", [["N", ["V", 2]], ["V", 0]]]]], ["A", [["N", ["V", 4]], ["V", 1]]], ["M", [[["O", [["N", ["V", 1]], ["V", 4]]], 3], [["A", [["N", ["V", 0]], ["V", 4]]], 2]], 6], ["A", [["N", ["V", 4]], ["V", 1]]]], "w": [1, 6, 5, 5], "beta": 6}
+CERT knap p=5 n=5 r=2 beta=1 ok=True terms=59
+CERT knap p=5 n=5 r=2 beta=2 ok=True terms=66
+SURVIVOR {"p": 5, "n": 4, "nodes": [["A", [["N", ["V", 0]], ["V", 0]]], ["A", [["O", [["N", ["V", 0]], ["N", ["V", 3]]]], ["V", 0]]], ["M", [[["A", [["N", ["V", 2]], ["N", ["V", 2]]]], 4], [["A", [["V", 2], ["N", ["V", 2]]]], 4]], 2]], "w": [1, 2, 3], "beta": 1}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["A", [["N", ["V", 0]], ["V", 0]]], ["A", [["O", [["N", ["V", 0]], ["N", ["V", 3]]]], ["V", 0]]], ["M", [[["A", [["N", ["V", 2]], ["N", ["V", 2]]]], 4], [["A", [["V", 2], ["N", ["V", 2]]]], 4]], 2]], "w": [1, 2, 3], "beta": 3}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["A", [["N", ["V", 0]], ["V", 0]]], ["A", [["O", [["N", ["V", 0]], ["N", ["V", 3]]]], ["V", 0]]], ["M", [[["A", [["N", ["V", 2]], ["N", ["V", 2]]]], 4], [["A", [["V", 2], ["N", ["V", 2]]]], 4]], 2]], "w": [1, 2, 3], "beta": 4}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["O", [["V", 0], ["V", 2]]], ["M", [[["N", ["V", 3]], 2]], 1], ["A", [["A", [["N", ["V", 1]], ["V", 3]]], ["M", [[["N", ["V", 0]], 2]], 3]]]], "w": [3, 3, 2], "beta": 1}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["O", [["V", 0], ["V", 2]]], ["M", [[["N", ["V", 3]], 2]], 1], ["A", [["A", [["N", ["V", 1]], ["V", 3]]], ["M", [[["N", ["V", 0]], 2]], 3]]]], "w": [3, 3, 2], "beta": 2}
+CERT knap p=5 n=5 r=3 beta=4 ok=True terms=1413
+CERT knap p=5 n=3 r=2 beta=2 ok=True terms=162
+SURVIVOR {"p": 5, "n": 3, "nodes": [["O", [["V", 2], ["A", [["N", ["V", 0]], ["V", 1]]]]], ["A", [["N", ["V", 2]], ["V", 2]]]], "w": [1, 3], "beta": 3}
+SURVIVOR {"p": 5, "n": 3, "nodes": [["O", [["V", 2], ["A", [["N", ["V", 0]], ["V", 1]]]]], ["A", [["N", ["V", 2]], ["V", 2]]]], "w": [1, 3], "beta": 4}
+CERT knap p=5 n=4 r=1 beta=1 ok=True terms=54
+CERT knap p=5 n=4 r=1 beta=2 ok=True terms=68
+CERT knap p=5 n=4 r=1 beta=3 ok=True terms=68
+CERT knap p=5 n=5 r=1 beta=1 ok=True terms=14
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=11
+SURVIVOR {"p": 5, "n": 5, "nodes": [["A", [["V", 4], ["N", ["V", 4]]]]], "w": [3], "beta": 3}
+CERT knap p=5 n=5 r=1 beta=4 ok=True terms=12
+SURVIVOR {"p": 7, "n": 4, "nodes": [["O", [["N", ["V", 0]], ["V", 2]]], ["O", [["N", ["V", 0]], ["V", 0]]], ["N", ["V", 2]], ["V", 1]], "w": [3, 2, 2, 6], "beta": 1}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["O", [["N", ["V", 0]], ["V", 2]]], ["O", [["N", ["V", 0]], ["V", 0]]], ["N", ["V", 2]], ["V", 1]], "w": [3, 2, 2, 6], "beta": 2}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["O", [["M", [[["N", ["V", 2]], 2], [["N", ["V", 4]], 1]], 2], ["M", [[["V", 2], 2], [["V", 3], 1]], 5]]], ["M", [[["V", 3], 1], [["M", [[["N", ["V", 2]], 3]], 1], 4]], 4]], "w": [4, 3], "beta": 3}
+CERT knap p=5 n=6 r=1 beta=1 ok=True terms=28
+CERT knap p=5 n=6 r=1 beta=2 ok=True terms=22
+CERT knap p=5 n=6 r=1 beta=4 ok=True terms=28
+CERT knap p=3 n=4 r=1 beta=2 ok=True terms=14
+SURVIVOR {"p": 5, "n": 4, "nodes": [["V", 1], ["O", [["V", 0], ["V", 1]]], ["A", [["N", ["V", 2]], ["V", 2]]]], "w": [3, 2, 4], "beta": 1}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["V", 1], ["O", [["V", 0], ["V", 1]]], ["A", [["N", ["V", 2]], ["V", 2]]]], "w": [3, 2, 4], "beta": 3}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["V", 1], ["O", [["V", 0], ["V", 1]]], ["A", [["N", ["V", 2]], ["V", 2]]]], "w": [3, 2, 4], "beta": 4}
+CERT knap p=3 n=6 r=1 beta=1 ok=True terms=8
+CERT knap p=3 n=4 r=1 beta=1 ok=True terms=14
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=108
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=144
+CERT knap p=5 n=3 r=1 beta=3 ok=True terms=144
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["A", [["V", 3], ["V", 4]]], 3], [["M", [[["V", 0], 1], [["V", 1], 2]], 3], 1]], 4], ["M", [[["A", [["N", ["V", 4]], ["V", 4]]], 1], [["A", [["N", ["V", 3]], ["N", ["V", 3]]]], 1]], 2]], "w": [1, 2], "beta": 2}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["A", [["V", 3], ["V", 4]]], 3], [["M", [[["V", 0], 1], [["V", 1], 2]], 3], 1]], 4], ["M", [[["A", [["N", ["V", 4]], ["V", 4]]], 1], [["A", [["N", ["V", 3]], ["N", ["V", 3]]]], 1]], 2]], "w": [1, 2], "beta": 3}
+CERT knap p=5 n=5 r=2 beta=4 ok=True terms=203432
+SURVIVOR {"p": 7, "n": 6, "nodes": [["O", [["A", [["V", 0], ["N", ["V", 4]]]], ["N", ["V", 2]]]], ["M", [[["V", 5], 6], [["N", ["V", 1]], 2]], 5]], "w": [3, 1], "beta": 1}
+CERT knap p=7 n=6 r=2 beta=2 ok=True terms=16161
+SURVIVOR {"p": 7, "n": 6, "nodes": [["O", [["A", [["V", 0], ["N", ["V", 4]]]], ["N", ["V", 2]]]], ["M", [[["V", 5], 6], [["N", ["V", 1]], 2]], 5]], "w": [3, 1], "beta": 4}
+CERT knap p=7 n=6 r=2 beta=5 ok=True terms=16289
+CERT knap p=7 n=6 r=2 beta=6 ok=True terms=16131
+CERT knap p=3 n=4 r=1 beta=1 ok=True terms=3
+CERT knap p=3 n=3 r=1 beta=1 ok=True terms=25
+SURVIVOR {"p": 7, "n": 4, "nodes": [["M", [[["V", 0], 4], [["V", 3], 1]], 0], ["O", [["V", 0], ["N", ["V", 0]]]], ["O", [["N", ["V", 3]], ["V", 0]]], ["N", ["V", 3]], ["A", [["V", 2], ["N", ["V", 1]]]]], "w": [5, 5, 3, 1, 1], "beta": 4}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["A", [["O", [["V", 2], ["V", 0]]], ["O", [["N", ["V", 2]], ["V", 1]]]]], ["M", [[["M", [[["V", 0], 4]], 5], 1], [["O", [["V", 0], ["N", ["V", 2]]]], 6]], 2], ["A", [["A", [["V", 2], ["V", 2]]], ["V", 0]]]], "w": [3, 6, 2], "beta": 1}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["A", [["O", [["V", 2], ["V", 0]]], ["O", [["N", ["V", 2]], ["V", 1]]]]], ["M", [[["M", [[["V", 0], 4]], 5], 1], [["O", [["V", 0], ["N", ["V", 2]]]], 6]], 2], ["A", [["A", [["V", 2], ["V", 2]]], ["V", 0]]]], "w": [3, 6, 2], "beta": 4}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["A", [["O", [["V", 2], ["V", 0]]], ["O", [["N", ["V", 2]], ["V", 1]]]]], ["M", [[["M", [[["V", 0], 4]], 5], 1], [["O", [["V", 0], ["N", ["V", 2]]]], 6]], 2], ["A", [["A", [["V", 2], ["V", 2]]], ["V", 0]]]], "w": [3, 6, 2], "beta": 6}
+CERT knap p=3 n=4 r=1 beta=2 ok=True terms=3
+SURVIVOR {"p": 5, "n": 6, "nodes": [["A", [["N", ["V", 3]], ["V", 4]]], ["M", [[["A", [["N", ["V", 0]], ["V", 0]]], 1]], 2], ["M", [[["V", 1], 1], [["N", ["V", 1]], 2]], 0]], "w": [1, 3, 3], "beta": 2}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["A", [["N", ["V", 3]], ["V", 4]]], ["M", [[["A", [["N", ["V", 0]], ["V", 0]]], 1]], 2], ["M", [[["V", 1], 1], [["N", ["V", 1]], 2]], 0]], "w": [1, 3, 3], "beta": 3}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["A", [["N", ["V", 3]], ["V", 4]]], ["M", [[["A", [["N", ["V", 0]], ["V", 0]]], 1]], 2], ["M", [[["V", 1], 1], [["N", ["V", 1]], 2]], 0]], "w": [1, 3, 3], "beta": 4}
+CERT knap p=3 n=3 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=4 r=2 beta=1 ok=True terms=50
+CERT knap p=5 n=4 r=2 beta=4 ok=True terms=56
+CERT knap p=5 n=5 r=3 beta=4 ok=True terms=204
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=7
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=6
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=7
+CERT knap p=5 n=4 r=2 beta=3 ok=True terms=113
+CERT knap p=5 n=4 r=1 beta=1 ok=True terms=168
+CERT knap p=5 n=4 r=1 beta=2 ok=True terms=182
+SURVIVOR {"p": 5, "n": 4, "nodes": [["M", [[["N", ["V", 1]], 2], [["N", ["V", 3]], 4]], 3]], "w": [3], "beta": 3}
+CERT knap p=5 n=4 r=1 beta=4 ok=True terms=184
+SURVIVOR {"p": 7, "n": 4, "nodes": [["O", [["V", 0], ["N", ["V", 2]]]], ["M", [[["V", 0], 4], [["V", 2], 1]], 4], ["V", 2]], "w": [4, 2, 6], "beta": 0}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["O", [["V", 0], ["N", ["V", 2]]]], ["M", [[["V", 0], 4], [["V", 2], 1]], 4], ["V", 2]], "w": [4, 2, 6], "beta": 1}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["O", [["V", 0], ["N", ["V", 2]]]], ["M", [[["V", 0], 4], [["V", 2], 1]], 4], ["V", 2]], "w": [4, 2, 6], "beta": 2}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["O", [["V", 0], ["N", ["V", 2]]]], ["M", [[["V", 0], 4], [["V", 2], 1]], 4], ["V", 2]], "w": [4, 2, 6], "beta": 5}
+CERT knap p=3 n=4 r=1 beta=1 ok=True terms=3
+CERT knap p=5 n=4 r=2 beta=1 ok=True terms=7
+SURVIVOR {"p": 5, "n": 4, "nodes": [["V", 3], ["M", [[["V", 3], 1], [["V", 3], 4]], 1]], "w": [3, 4], "beta": 2}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["V", 3], ["M", [[["V", 3], 1], [["V", 3], 4]], 1]], "w": [3, 4], "beta": 4}
+CERT knap p=7 n=5 r=1 beta=1 ok=True terms=11
+CERT knap p=7 n=5 r=1 beta=2 ok=True terms=10
+CERT knap p=7 n=5 r=1 beta=3 ok=True terms=9
+CERT knap p=7 n=5 r=1 beta=4 ok=True terms=11
+CERT knap p=7 n=5 r=1 beta=6 ok=True terms=10
+CERT knap p=5 n=3 r=2 beta=2 ok=True terms=71
+CERT knap p=5 n=3 r=2 beta=3 ok=True terms=67
+SURVIVOR {"p": 5, "n": 3, "nodes": [["M", [[["V", 2], 1]], 4], ["A", [["M", [[["N", ["V", 0]], 1], [["V", 0], 1]], 1], ["A", [["V", 2], ["N", ["V", 1]]]]]]], "w": [4, 1], "beta": 4}
+CERT knap p=5 n=5 r=2 beta=1 ok=True terms=155
+SURVIVOR {"p": 5, "n": 5, "nodes": [["A", [["A", [["V", 1], ["N", ["V", 2]]]], ["O", [["V", 4], ["V", 4]]]]], ["V", 4]], "w": [3, 2], "beta": 3}
+CERT knap p=5 n=5 r=2 beta=4 ok=True terms=159
+SURVIVOR {"p": 7, "n": 4, "nodes": [["O", [["V", 3], ["N", ["V", 1]]]], ["A", [["V", 1], ["V", 0]]], ["A", [["N", ["V", 2]], ["V", 3]]], ["A", [["V", 2], ["V", 3]]], ["O", [["V", 2], ["V", 3]]]], "w": [6, 3, 1, 4, 2], "beta": 4}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["M", [[["V", 3], 3]], 2], 4]], 2]], "w": [1], "beta": 1}
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=83
+CERT knap p=5 n=5 r=1 beta=3 ok=True terms=78
+CERT knap p=5 n=5 r=1 beta=4 ok=True terms=89
+CERT knap p=7 n=5 r=1 beta=1 ok=True terms=11
+CERT knap p=7 n=5 r=1 beta=2 ok=True terms=11
+CERT knap p=7 n=5 r=1 beta=4 ok=True terms=9
+CERT knap p=7 n=5 r=1 beta=5 ok=True terms=10
+CERT knap p=7 n=5 r=1 beta=6 ok=True terms=10
+SURVIVOR {"p": 5, "n": 6, "nodes": [["O", [["M", [[["N", ["V", 2]], 4], [["N", ["V", 5]], 2]], 3], ["M", [[["N", ["V", 1]], 4], [["V", 2], 1]], 2]]], ["M", [[["V", 1], 4]], 1]], "w": [2, 4], "beta": 1}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["O", [["M", [[["N", ["V", 2]], 4], [["N", ["V", 5]], 2]], 3], ["M", [[["N", ["V", 1]], 4], [["V", 2], 1]], 2]]], ["M", [[["V", 1], 4]], 1]], "w": [2, 4], "beta": 2}
+CERT knap p=5 n=6 r=2 beta=3 ok=True terms=6281
+SURVIVOR {"p": 5, "n": 6, "nodes": [["O", [["M", [[["N", ["V", 2]], 4], [["N", ["V", 5]], 2]], 3], ["M", [[["N", ["V", 1]], 4], [["V", 2], 1]], 2]]], ["M", [[["V", 1], 4]], 1]], "w": [2, 4], "beta": 4}
+CERT knap p=5 n=5 r=3 beta=1 ok=True terms=605
+CERT knap p=7 n=4 r=3 beta=1 ok=True terms=1992
+CERT knap p=7 n=4 r=3 beta=2 ok=True terms=1985
+SURVIVOR {"p": 7, "n": 4, "nodes": [["V", 0], ["A", [["N", ["V", 2]], ["N", ["V", 3]]]], ["A", [["V", 1], ["M", [[["N", ["V", 3]], 5]], 1]]]], "w": [5, 6, 6], "beta": 3}
+CERT knap p=7 n=4 r=1 beta=1 ok=True terms=10
+CERT knap p=7 n=4 r=1 beta=3 ok=True terms=11
+CERT knap p=7 n=4 r=1 beta=4 ok=True terms=10
+CERT knap p=7 n=4 r=1 beta=5 ok=True terms=9
+CERT knap p=7 n=4 r=1 beta=6 ok=True terms=11
+CERT knap p=7 n=5 r=1 beta=1 ok=True terms=54
+CERT knap p=7 n=5 r=1 beta=2 ok=True terms=53
+SURVIVOR {"p": 7, "n": 5, "nodes": [["M", [[["N", ["V", 0]], 3]], 6]], "w": [3], "beta": 3}
+CERT knap p=7 n=5 r=1 beta=4 ok=True terms=55
+CERT knap p=7 n=5 r=1 beta=5 ok=True terms=52
+CERT knap p=7 n=5 r=1 beta=6 ok=True terms=55
+SURVIVOR {"p": 5, "n": 6, "nodes": [["N", ["V", 2]], ["A", [["V", 4], ["N", ["V", 0]]]], ["O", [["N", ["V", 4]], ["O", [["V", 1], ["N", ["V", 2]]]]]]], "w": [1, 3, 4], "beta": 1}
+CERT knap p=3 n=5 r=1 beta=1 ok=True terms=61
+SURVIVOR {"p": 5, "n": 6, "nodes": [["M", [[["V", 4], 1]], 2], ["O", [["V", 2], ["V", 2]]], ["M", [[["M", [[["N", ["V", 1]], 2], [["V", 3], 2]], 0], 2]], 2]], "w": [4, 2, 3], "beta": 1}
+SURVIVOR {"p": 5, "n": 6, "nodes": [["M", [[["V", 4], 1]], 2], ["O", [["V", 2], ["V", 2]]], ["M", [[["M", [[["N", ["V", 1]], 2], [["V", 3], 2]], 0], 2]], 2]], "w": [4, 2, 3], "beta": 4}
+CERT knap p=5 n=5 r=1 beta=1 ok=True terms=6
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=5 r=1 beta=4 ok=True terms=7
+CERT knap p=3 n=4 r=1 beta=1 ok=True terms=28
+CERT knap p=5 n=4 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=4 r=1 beta=3 ok=True terms=7
+CERT knap p=5 n=4 r=1 beta=4 ok=True terms=6
+CERT knap p=3 n=5 r=1 beta=1 ok=True terms=9
+CERT knap p=5 n=4 r=1 beta=1 ok=True terms=28
+CERT knap p=5 n=4 r=1 beta=2 ok=True terms=28
+CERT knap p=5 n=4 r=1 beta=3 ok=True terms=22
+CERT knap p=5 n=6 r=3 beta=3 ok=True terms=420
+CERT knap p=3 n=4 r=1 beta=2 ok=True terms=15
+CERT knap p=5 n=6 r=1 beta=1 ok=True terms=6
+CERT knap p=5 n=6 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=6 r=1 beta=3 ok=True terms=7
+CERT knap p=7 n=4 r=1 beta=1 ok=True terms=61
+CERT knap p=7 n=4 r=1 beta=2 ok=True terms=45
+CERT knap p=7 n=4 r=1 beta=3 ok=True terms=53
+CERT knap p=7 n=4 r=1 beta=4 ok=True terms=61
+CERT knap p=7 n=4 r=1 beta=6 ok=True terms=53
+CERT knap p=5 n=3 r=2 beta=1 ok=True terms=115
+SURVIVOR {"p": 7, "n": 4, "nodes": [["N", ["V", 2]], ["V", 3], ["O", [["V", 3], ["V", 1]]], ["M", [[["V", 0], 2], [["N", ["V", 2]], 4]], 4], ["O", [["N", ["V", 0]], ["V", 1]]]], "w": [5, 4, 4, 2, 4], "beta": 2}
+CERT knap p=3 n=4 r=1 beta=2 ok=True terms=3
+SURVIVOR {"p": 7, "n": 3, "nodes": [["A", [["A", [["V", 1], ["V", 2]]], ["M", [[["V", 0], 4], [["V", 1], 6]], 5]]], ["O", [["V", 0], ["A", [["N", ["V", 1]], ["N", ["V", 0]]]]]], ["O", [["V", 0], ["N", ["V", 2]]]]], "w": [5, 1, 3], "beta": 2}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["A", [["A", [["V", 1], ["V", 2]]], ["M", [[["V", 0], 4], [["V", 1], 6]], 5]]], ["O", [["V", 0], ["A", [["N", ["V", 1]], ["N", ["V", 0]]]]]], ["O", [["V", 0], ["N", ["V", 2]]]]], "w": [5, 1, 3], "beta": 5}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["A", [["A", [["V", 1], ["V", 2]]], ["M", [[["V", 0], 4], [["V", 1], 6]], 5]]], ["O", [["V", 0], ["A", [["N", ["V", 1]], ["N", ["V", 0]]]]]], ["O", [["V", 0], ["N", ["V", 2]]]]], "w": [5, 1, 3], "beta": 6}
+CERT knap p=7 n=4 r=2 beta=1 ok=True terms=16
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["V", 1], ["V", 3]]], ["M", [[["V", 1], 5], [["N", ["V", 1]], 5]], 5]], "w": [2, 5], "beta": 2}
+CERT knap p=7 n=4 r=2 beta=3 ok=True terms=12
+CERT knap p=7 n=4 r=2 beta=4 ok=True terms=16
+CERT knap p=7 n=4 r=2 beta=6 ok=True terms=14
+CERT knap p=7 n=6 r=1 beta=1 ok=True terms=49
+CERT knap p=7 n=6 r=1 beta=3 ok=True terms=56
+CERT knap p=7 n=6 r=1 beta=4 ok=True terms=42
+CERT knap p=7 n=6 r=1 beta=5 ok=True terms=49
+CERT knap p=7 n=6 r=1 beta=6 ok=True terms=56
+CERT knap p=5 n=6 r=2 beta=2 ok=True terms=83
+CERT knap p=5 n=6 r=2 beta=3 ok=True terms=82
+SURVIVOR {"p": 5, "n": 6, "nodes": [["O", [["V", 3], ["V", 2]]], ["M", [[["V", 3], 1]], 2]], "w": [1, 4], "beta": 4}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["O", [["M", [[["V", 0], 2]], 2], ["O", [["V", 4], ["N", ["V", 4]]]]]], ["V", 1], ["O", [["M", [[["N", ["V", 0]], 6]], 3], ["M", [[["N", ["V", 3]], 5]], 3]]], ["O", [["M", [[["V", 0], 2], [["N", ["V", 3]], 4]], 6], ["O", [["V", 1], ["N", ["V", 0]]]]]]], "w": [2, 1, 4, 6], "beta": 0}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["O", [["M", [[["V", 0], 2]], 2], ["O", [["V", 4], ["N", ["V", 4]]]]]], ["V", 1], ["O", [["M", [[["N", ["V", 0]], 6]], 3], ["M", [[["N", ["V", 3]], 5]], 3]]], ["O", [["M", [[["V", 0], 2], [["N", ["V", 3]], 4]], 6], ["O", [["V", 1], ["N", ["V", 0]]]]]]], "w": [2, 1, 4, 6], "beta": 3}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["O", [["M", [[["V", 0], 2]], 2], ["O", [["V", 4], ["N", ["V", 4]]]]]], ["V", 1], ["O", [["M", [[["N", ["V", 0]], 6]], 3], ["M", [[["N", ["V", 3]], 5]], 3]]], ["O", [["M", [[["V", 0], 2], [["N", ["V", 3]], 4]], 6], ["O", [["V", 1], ["N", ["V", 0]]]]]]], "w": [2, 1, 4, 6], "beta": 4}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["O", [["M", [[["V", 0], 2]], 2], ["O", [["V", 4], ["N", ["V", 4]]]]]], ["V", 1], ["O", [["M", [[["N", ["V", 0]], 6]], 3], ["M", [[["N", ["V", 3]], 5]], 3]]], ["O", [["M", [[["V", 0], 2], [["N", ["V", 3]], 4]], 6], ["O", [["V", 1], ["N", ["V", 0]]]]]]], "w": [2, 1, 4, 6], "beta": 5}
+SURVIVOR {"p": 7, "n": 5, "nodes": [["O", [["M", [[["V", 0], 2]], 2], ["O", [["V", 4], ["N", ["V", 4]]]]]], ["V", 1], ["O", [["M", [[["N", ["V", 0]], 6]], 3], ["M", [[["N", ["V", 3]], 5]], 3]]], ["O", [["M", [[["V", 0], 2], [["N", ["V", 3]], 4]], 6], ["O", [["V", 1], ["N", ["V", 0]]]]]]], "w": [2, 1, 4, 6], "beta": 6}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["V", 1], ["A", [["V", 0], ["N", ["V", 2]]]], ["O", [["V", 1], ["N", ["V", 1]]]]], "w": [3, 1, 3], "beta": 0}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["O", [["V", 3], ["V", 0]]], ["N", ["V", 3]], ["A", [["V", 2], ["N", ["V", 0]]]]], "w": [1, 4, 3], "beta": 3}
+CERT knap p=3 n=5 r=1 beta=1 ok=True terms=3
+CERT knap p=3 n=4 r=1 beta=2 ok=True terms=3
+CERT knap p=3 n=6 r=1 beta=1 ok=True terms=6
+SURVIVOR {"p": 3, "n": 6, "nodes": [["A", [["V", 0], ["N", ["V", 0]]]]], "w": [2], "beta": 2}
+CERT knap p=5 n=4 r=1 beta=1 ok=True terms=7
+CERT knap p=5 n=4 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=4 r=1 beta=3 ok=True terms=6
+CERT knap p=5 n=5 r=2 beta=2 ok=True terms=20
+CERT knap p=5 n=5 r=2 beta=3 ok=True terms=22
+SURVIVOR {"p": 7, "n": 6, "nodes": [["M", [[["A", [["V", 2], ["N", ["V", 4]]]], 5], [["A", [["N", ["V", 3]], ["V", 1]]], 4]], 2], ["V", 4], ["O", [["A", [["N", ["V", 1]], ["N", ["V", 2]]]], ["V", 5]]]], "w": [5, 4, 1], "beta": 2}
+SURVIVOR {"p": 7, "n": 6, "nodes": [["M", [[["A", [["V", 2], ["N", ["V", 4]]]], 5], [["A", [["N", ["V", 3]], ["V", 1]]], 4]], 2], ["V", 4], ["O", [["A", [["N", ["V", 1]], ["N", ["V", 2]]]], ["V", 5]]]], "w": [5, 4, 1], "beta": 3}
+CERT knap p=5 n=4 r=1 beta=1 ok=True terms=225
+CERT knap p=5 n=4 r=1 beta=2 ok=True terms=226
+CERT knap p=5 n=4 r=1 beta=3 ok=True terms=208
+CERT knap p=5 n=6 r=2 beta=2 ok=True terms=59
+CERT knap p=5 n=5 r=1 beta=1 ok=True terms=151
+CERT knap p=5 n=5 r=1 beta=3 ok=True terms=151
+CERT knap p=5 n=5 r=1 beta=4 ok=True terms=103
+SURVIVOR {"p": 5, "n": 6, "nodes": [["V", 5], ["M", [[["V", 2], 3]], 0], ["O", [["V", 5], ["N", ["V", 1]]]]], "w": [2, 1, 3], "beta": 2}
+CERT knap p=5 n=6 r=1 beta=1 ok=True terms=24
+CERT knap p=5 n=6 r=1 beta=2 ok=True terms=22
+SURVIVOR {"p": 5, "n": 6, "nodes": [["M", [[["N", ["V", 3]], 2]], 1]], "w": [3], "beta": 3}
+CERT knap p=5 n=6 r=1 beta=4 ok=True terms=25
+SURVIVOR {"p": 7, "n": 3, "nodes": [["V", 1], ["V", 2], ["M", [[["V", 0], 4], [["V", 0], 6]], 5], ["A", [["N", ["V", 0]], ["N", ["V", 2]]]]], "w": [6, 4, 3, 2], "beta": 5}
+SURVIVOR {"p": 7, "n": 3, "nodes": [["V", 2], ["N", ["V", 0]], ["M", [[["A", [["V", 1], ["V", 1]]], 4], [["M", [[["V", 0], 1]], 1], 6]], 0]], "w": [5, 1, 6], "beta": 4}
+CERT knap p=5 n=5 r=2 beta=1 ok=True terms=76
+SURVIVOR {"p": 5, "n": 5, "nodes": [["A", [["V", 2], ["V", 0]]], ["O", [["O", [["V", 2], ["N", ["V", 3]]]], ["N", ["V", 0]]]]], "w": [4, 3], "beta": 4}
+CERT knap p=7 n=5 r=1 beta=1 ok=True terms=10
+CERT knap p=7 n=5 r=1 beta=3 ok=True terms=11
+CERT knap p=7 n=5 r=1 beta=4 ok=True terms=9
+CERT knap p=7 n=5 r=1 beta=5 ok=True terms=10
+CERT knap p=7 n=5 r=1 beta=6 ok=True terms=11
+CERT knap p=5 n=6 r=1 beta=1 ok=True terms=25
+CERT knap p=5 n=6 r=1 beta=3 ok=True terms=25
+CERT knap p=5 n=6 r=1 beta=4 ok=True terms=20
+CERT knap p=5 n=6 r=3 beta=4 ok=True terms=19
+CERT knap p=5 n=6 r=2 beta=1 ok=True terms=1051
+CERT knap p=5 n=6 r=2 beta=3 ok=True terms=1075
+SURVIVOR {"p": 5, "n": 6, "nodes": [["M", [[["V", 4], 3], [["N", ["V", 3]], 4]], 1], ["O", [["O", [["N", ["V", 2]], ["V", 1]]], ["V", 3]]]], "w": [2, 2], "beta": 4}
+CERT knap p=5 n=6 r=2 beta=1 ok=True terms=229
+CERT knap p=5 n=4 r=2 beta=1 ok=True terms=14147
+SURVIVOR {"p": 5, "n": 4, "nodes": [["N", ["V", 1]], ["M", [[["N", ["V", 1]], 2], [["M", [[["V", 2], 3], [["V", 0], 4]], 2], 2]], 0]], "w": [4, 3], "beta": 2}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["M", [[["A", [["N", ["V", 2]], ["V", 0]]], 1], [["O", [["N", ["V", 2]], ["N", ["V", 3]]]], 3]], 2], ["M", [[["O", [["V", 3], ["V", 2]]], 3]], 2]], "w": [2, 1], "beta": 1}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["M", [[["A", [["N", ["V", 2]], ["V", 0]]], 1], [["O", [["N", ["V", 2]], ["N", ["V", 3]]]], 3]], 2], ["M", [[["O", [["V", 3], ["V", 2]]], 3]], 2]], "w": [2, 1], "beta": 2}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["M", [[["A", [["N", ["V", 2]], ["V", 0]]], 1], [["O", [["N", ["V", 2]], ["N", ["V", 3]]]], 3]], 2], ["M", [[["O", [["V", 3], ["V", 2]]], 3]], 2]], "w": [2, 1], "beta": 3}
+CERT knap p=5 n=4 r=2 beta=4 ok=True terms=4895
+SURVIVOR {"p": 5, "n": 4, "nodes": [["A", [["A", [["V", 0], ["N", ["V", 1]]]], ["M", [[["V", 3], 2]], 0]]], ["M", [[["V", 1], 1], [["V", 3], 4]], 4], ["A", [["O", [["N", ["V", 0]], ["N", ["V", 0]]]], ["M", [[["V", 3], 4], [["V", 3], 1]], 2]]]], "w": [1, 2, 4], "beta": 3}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["A", [["A", [["V", 0], ["N", ["V", 1]]]], ["M", [[["V", 3], 2]], 0]]], ["M", [[["V", 1], 1], [["V", 3], 4]], 4], ["A", [["O", [["N", ["V", 0]], ["N", ["V", 0]]]], ["M", [[["V", 3], 4], [["V", 3], 1]], 2]]]], "w": [1, 2, 4], "beta": 4}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["O", [["O", [["N", ["V", 3]], ["V", 3]]], ["N", ["V", 0]]]], ["N", ["V", 3]]], "w": [4, 2], "beta": 0}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["O", [["O", [["N", ["V", 3]], ["V", 3]]], ["N", ["V", 0]]]], ["N", ["V", 3]]], "w": [4, 2], "beta": 2}
+CERT knap p=5 n=5 r=2 beta=3 ok=True terms=43
+SURVIVOR {"p": 5, "n": 4, "nodes": [["M", [[["N", ["V", 0]], 3]], 4], ["M", [[["V", 1], 1]], 3], ["V", 3]], "w": [4, 1, 3], "beta": 1}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["M", [[["N", ["V", 0]], 3]], 4], ["M", [[["V", 1], 1]], 3], ["V", 3]], "w": [4, 1, 3], "beta": 2}
+SURVIVOR {"p": 5, "n": 4, "nodes": [["M", [[["N", ["V", 0]], 3]], 4], ["M", [[["V", 1], 1]], 3], ["V", 3]], "w": [4, 1, 3], "beta": 4}
+CERT knap p=5 n=5 r=1 beta=1 ok=True terms=6
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=7
+CERT knap p=5 n=5 r=1 beta=3 ok=True terms=7
+CERT knap p=5 n=6 r=1 beta=1 ok=True terms=25
+CERT knap p=5 n=6 r=1 beta=2 ok=True terms=20
+CERT knap p=5 n=6 r=1 beta=4 ok=True terms=25
+CERT knap p=3 n=4 r=1 beta=2 ok=True terms=5
+CERT knap p=5 n=6 r=1 beta=1 ok=True terms=22
+CERT knap p=5 n=6 r=1 beta=2 ok=True terms=28
+CERT knap p=5 n=6 r=1 beta=4 ok=True terms=28
+CERT knap p=3 n=5 r=1 beta=1 ok=True terms=9
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=12
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=16
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=16
+CERT knap p=5 n=5 r=1 beta=2 ok=True terms=153
+CERT knap p=5 n=5 r=1 beta=3 ok=True terms=175
+CERT knap p=5 n=5 r=1 beta=4 ok=True terms=171
+CERT knap p=5 n=5 r=2 beta=1 ok=True terms=953
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["N", ["V", 4]], 2]], 1], ["M", [[["O", [["V", 3], ["N", ["V", 4]]]], 2], [["M", [[["V", 4], 2]], 4], 2]], 4]], "w": [2, 3], "beta": 2}
+SURVIVOR {"p": 5, "n": 5, "nodes": [["M", [[["N", ["V", 4]], 2]], 1], ["M", [[["O", [["V", 3], ["N", ["V", 4]]]], 2], [["M", [[["V", 4], 2]], 4], 2]], 4]], "w": [2, 3], "beta": 3}
+CERT knap p=5 n=5 r=2 beta=4 ok=True terms=947
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["V", 3], ["N", ["V", 2]]]], ["O", [["A", [["V", 3], ["N", ["V", 2]]]], ["M", [[["V", 1], 3], [["N", ["V", 0]], 1]], 1]]], ["N", ["V", 0]], ["V", 2]], "w": [3, 2, 6, 6], "beta": 2}
+SURVIVOR {"p": 7, "n": 4, "nodes": [["A", [["V", 3], ["N", ["V", 2]]]], ["O", [["A", [["V", 3], ["N", ["V", 2]]]], ["M", [[["V", 1], 3], [["N", ["V", 0]], 1]], 1]]], ["N", ["V", 0]], ["V", 2]], "w": [3, 2, 6, 6], "beta": 3}
+CERT knap p=3 n=5 r=1 beta=2 ok=True terms=3
+SURVIVOR {"p": 5, "n": 3, "nodes": [["O", [["O", [["N", ["V", 1]], ["N", ["V", 1]]]], ["V", 1]]]], "w": [3], "beta": 0}
+CERT knap p=5 n=3 r=1 beta=1 ok=True terms=17
+CERT knap p=5 n=3 r=1 beta=2 ok=True terms=17
+CERT knap p=5 n=3 r=1 beta=4 ok=True terms=18
+CERT knap p=3 n=3 r=1 beta=1 ok=True terms=5
+SURVIVOR {"p": 5, "n": 4, "nodes": [["A", [["A", [["V", 1], ["V", 3]]], ["V", 0]]], ["O", [["V", 2], ["V", 0]]]], "w": [1, 2], "beta": 1}
+CERT knap p=5 n=4 r=2 beta=4 ok=True terms=96
+CERT knap p=7 n=6 r=2 beta=3 ok=True terms=166
+CERT knap p=7 n=6 r=2 beta=4 ok=True terms=174
+CERT knap p=7 n=6 r=2 beta=5 ok=True terms=174
+CERT knap p=7 n=5 r=2 beta=1 ok=True terms=15410
+SURVIVOR {"p": 7, "n": 5, "nodes": [["M", [[["O", [["V", 0], ["V", 2]]], 3], [["V", 3], 3]], 0], ["N", ["V", 3]]], "w": [2, 4], "beta": 2}
+CERT knap p=7 n=5 r=2 beta=3 ok=True terms=16554
+CERT knap p=7 n=5 r=2 beta=5 ok=True terms=15830
+PART1 generated=1091 survivors=384 certs_ok=687 certs_bad=0 toobig=20 stored=80
+P3 CERT p=5 n=3 blocks=1 beta=3 ok=True terms=64
+P3 CERT p=7 n=4 blocks=2 beta=3 ok=True terms=38
+P3 CERT p=7 n=4 blocks=2 beta=4 ok=True terms=39
+P3 CERT p=7 n=4 blocks=2 beta=5 ok=True terms=38
+P3 CERT p=5 n=4 blocks=2 beta=4 ok=True terms=173
+P3 CERT p=5 n=5 blocks=1 beta=4 ok=True terms=337
+P3 CERT p=7 n=3 blocks=2 beta=5 ok=True terms=9858
+P3 CERT p=7 n=5 blocks=1 beta=0 ok=True terms=76119
+P3 CERT p=7 n=5 blocks=1 beta=3 ok=True terms=75915
+P3 CERT p=7 n=5 blocks=1 beta=6 ok=True terms=75960
+P3 CERT p=7 n=4 blocks=1 beta=1 ok=True terms=10332
+P3 CERT p=7 n=4 blocks=1 beta=3 ok=True terms=10358
+P3 CERT p=7 n=4 blocks=1 beta=4 ok=True terms=10317
+P3 CERT p=7 n=4 blocks=1 beta=5 ok=True terms=10210
+P3 CERT p=7 n=4 blocks=1 beta=6 ok=True terms=10325
+P3 CERT p=5 n=6 blocks=2 beta=1 ok=True terms=668
+P3 CERT p=5 n=6 blocks=1 beta=4 ok=True terms=5391
+P3 CERT p=5 n=3 blocks=1 beta=3 ok=True terms=213
+P3 CERT p=5 n=3 blocks=1 beta=4 ok=True terms=222
+P3 CERT p=5 n=3 blocks=1 beta=0 ok=True terms=968
+P3 CERT p=5 n=3 blocks=1 beta=2 ok=True terms=953
+P3 CERT p=5 n=3 blocks=1 beta=3 ok=True terms=950
+P3 CERT p=5 n=5 blocks=2 beta=1 ok=True terms=663
+P3 CERT p=5 n=5 blocks=2 beta=0 ok=True terms=2329
+P3 CERT p=5 n=5 blocks=2 beta=1 ok=True terms=2307
+P3 CERT p=5 n=5 blocks=1 beta=1 ok=True terms=14
+P3 CERT p=5 n=3 blocks=1 beta=2 ok=True terms=58
+P3 CERT p=5 n=3 blocks=1 beta=2 ok=True terms=93
+P3 CERT p=7 n=5 blocks=1 beta=1 ok=True terms=59771
+P3 CERT p=7 n=5 blocks=1 beta=2 ok=True terms=59728
+P3 CERT p=7 n=5 blocks=1 beta=3 ok=True terms=59760
+P3 CERT p=7 n=5 blocks=1 beta=5 ok=True terms=59601
+P3 CERT p=7 n=4 blocks=1 beta=1 ok=True terms=5485
+P3 CERT p=5 n=3 blocks=2 beta=1 ok=True terms=3
+P3 CERT p=5 n=3 blocks=2 beta=4 ok=True terms=2
+P3 CERT p=7 n=4 blocks=1 beta=5 ok=True terms=632
+P3 CERT p=7 n=4 blocks=1 beta=6 ok=True terms=622
+P3 CERT p=7 n=6 blocks=1 beta=0 ok=True terms=340
+P3 CERT p=7 n=5 blocks=2 beta=2 ok=True terms=329004
+P3 CERT p=7 n=5 blocks=2 beta=3 ok=True terms=328524
+P3 CERT p=5 n=3 blocks=2 beta=4 ok=True terms=53
+P3 CERT p=7 n=5 blocks=2 beta=3 ok=True terms=2112
+P3 CERT p=7 n=5 blocks=2 beta=4 ok=True terms=2108
+P3 CERT p=5 n=5 blocks=2 beta=1 ok=True terms=191
+P3 CERT p=5 n=5 blocks=2 beta=3 ok=True terms=173
+P3 CERT p=5 n=5 blocks=2 beta=4 ok=True terms=194
+P3 CERT p=7 n=5 blocks=1 beta=0 ok=True terms=52325
+P3 CERT p=7 n=5 blocks=1 beta=1 ok=True terms=52281
+P3 CERT p=7 n=5 blocks=1 beta=4 ok=True terms=52481
+P3 CERT p=5 n=6 blocks=2 beta=2 ok=True terms=104
+P3 CERT p=5 n=6 blocks=2 beta=3 ok=True terms=110
+P3 CERT p=7 n=4 blocks=3 beta=3 ok=True terms=560
+P3 CERT p=7 n=4 blocks=3 beta=4 ok=True terms=550
+P3 CERT p=7 n=4 blocks=3 beta=5 ok=True terms=548
+P3 CERT p=5 n=3 blocks=1 beta=1 ok=True terms=14
+P3 CERT p=7 n=3 blocks=1 beta=1 ok=True terms=17936
+P3 CERT p=7 n=3 blocks=1 beta=5 ok=True terms=17989
+P3 CERT p=7 n=3 blocks=1 beta=6 ok=True terms=17894
+P3 CERT p=7 n=4 blocks=1 beta=1 ok=True terms=551
+P3 CERT p=7 n=4 blocks=1 beta=3 ok=True terms=525
+P3 CERT p=7 n=4 blocks=1 beta=5 ok=True terms=566
+P3 CERT p=7 n=4 blocks=1 beta=6 ok=True terms=552
+P3 CERT p=5 n=6 blocks=2 beta=2 ok=True terms=1351
+P3 CERT p=5 n=6 blocks=2 beta=3 ok=True terms=1342
+P3 CERT p=7 n=6 blocks=2 beta=2 ok=True terms=74
+P3 CERT p=7 n=6 blocks=2 beta=3 ok=True terms=84
+P3 CERT p=5 n=4 blocks=2 beta=3 ok=True terms=83
+P3 CERT p=7 n=4 blocks=1 beta=3 ok=True terms=54
+P3 CERT p=7 n=4 blocks=1 beta=4 ok=True terms=69718
+P3 CERT p=7 n=4 blocks=1 beta=5 ok=True terms=69751
+P3 CERT p=7 n=4 blocks=2 beta=4 ok=True terms=411
+P3 CERT p=7 n=4 blocks=2 beta=6 ok=True terms=413
+P3 CERT p=5 n=3 blocks=2 beta=1 ok=True terms=9
+P3 CERT p=7 n=3 blocks=2 beta=5 ok=True terms=938
+P3 CERT p=7 n=3 blocks=2 beta=6 ok=True terms=957
+P3 CERT p=7 n=6 blocks=2 beta=2 ok=True terms=247316
+P3 CERT p=7 n=6 blocks=2 beta=3 ok=True terms=245321
+P3 CERT p=7 n=6 blocks=2 beta=4 ok=True terms=247636
+P3 CERT p=7 n=6 blocks=2 beta=5 ok=True terms=245725
+P3 CERT p=7 n=6 blocks=2 beta=6 ok=True terms=247287
+P3 CERT p=3 n=3 blocks=1 beta=2 ok=True terms=6
+P3 CERT p=5 n=5 blocks=2 beta=0 ok=True terms=59
+P3 CERT p=5 n=5 blocks=2 beta=3 ok=True terms=57
+P3 CERT p=5 n=3 blocks=1 beta=0 ok=True terms=1073
+P3 CERT p=5 n=3 blocks=1 beta=4 ok=True terms=1051
+P3 CERT p=5 n=5 blocks=2 beta=2 ok=True terms=42
+P3 CERT p=5 n=5 blocks=2 beta=4 ok=True terms=41
+P3 CERT p=5 n=3 blocks=2 beta=0 ok=True terms=2
+P3 CERT p=5 n=3 blocks=2 beta=3 ok=True terms=3
+P3 CERT p=5 n=6 blocks=1 beta=1 ok=True terms=4651
+P3 CERT p=5 n=6 blocks=1 beta=3 ok=True terms=4633
+P3 CERT p=5 n=6 blocks=1 beta=4 ok=True terms=4678
+P3 CERT p=5 n=3 blocks=1 beta=1 ok=True terms=7
+P3 CERT p=5 n=3 blocks=1 beta=4 ok=True terms=6
+P3 CERT p=3 n=5 blocks=1 beta=2 ok=True terms=3
+P3 CERT p=7 n=4 blocks=1 beta=1 ok=True terms=45969
+P3 CERT p=7 n=4 blocks=1 beta=2 ok=True terms=45917
+P3 CERT p=7 n=4 blocks=1 beta=3 ok=True terms=45934
+P3 CERT p=7 n=4 blocks=1 beta=4 ok=True terms=45821
+P3 CERT p=7 n=4 blocks=1 beta=6 ok=True terms=46059
+P3 CERT p=7 n=4 blocks=1 beta=4 ok=True terms=1161
+P3 CERT p=7 n=4 blocks=1 beta=6 ok=True terms=1162
+P3 CERT p=3 n=6 blocks=1 beta=2 ok=True terms=8
+P3 CERT p=5 n=4 blocks=1 beta=0 ok=True terms=48
+P3 CERT p=5 n=4 blocks=1 beta=4 ok=True terms=60
+P3 CERT p=5 n=3 blocks=2 beta=2 ok=True terms=367
+P3 CERT p=5 n=3 blocks=2 beta=3 ok=True terms=412
+P3 CERT p=7 n=3 blocks=1 beta=1 ok=True terms=6012
+P3 CERT p=7 n=3 blocks=1 beta=2 ok=True terms=6023
+P3 CERT p=7 n=3 blocks=1 beta=4 ok=True terms=6023
+P3 CERT p=7 n=3 blocks=1 beta=5 ok=True terms=6069
+P3 CERT p=7 n=3 blocks=1 beta=1 ok=True terms=33520
+P3 CERT p=7 n=3 blocks=1 beta=2 ok=True terms=33504
+P3 CERT p=7 n=3 blocks=1 beta=3 ok=True terms=33584
+P3 CERT p=7 n=3 blocks=1 beta=5 ok=True terms=33529
+P3 CERT p=3 n=3 blocks=1 beta=2 ok=True terms=3
+P3 CERT p=7 n=5 blocks=1 beta=1 ok=True terms=308074
+P3 CERT p=7 n=5 blocks=1 beta=3 ok=True terms=308865
+P3 CERT p=7 n=5 blocks=1 beta=6 ok=True terms=309087
+P3 CERT p=5 n=3 blocks=3 beta=4 ok=True terms=63
+P3 CERT p=5 n=3 blocks=1 beta=1 ok=True terms=441
+P3 CERT p=3 n=4 blocks=1 beta=2 ok=True terms=13
+P3 CERT p=5 n=3 blocks=1 beta=1 ok=True terms=2581
+P3 CERT p=5 n=3 blocks=1 beta=4 ok=True terms=2648
+P3 CERT p=5 n=5 blocks=2 beta=1 ok=True terms=4279
+P3 CERT p=5 n=5 blocks=2 beta=2 ok=True terms=4273
+P3 CERT p=5 n=5 blocks=2 beta=3 ok=True terms=4260
+P3 CERT p=5 n=5 blocks=2 beta=4 ok=True terms=4252
+P3 CERT p=5 n=6 blocks=2 beta=3 ok=True terms=816
+P3 CERT p=7 n=3 blocks=1 beta=4 ok=True terms=973
+P3 CERT p=7 n=3 blocks=1 beta=5 ok=True terms=976
+P3 CERT p=3 n=3 blocks=1 beta=1 ok=True terms=0
+P3 CERT p=3 n=6 blocks=1 beta=2 ok=True terms=3
+P3 CERT p=5 n=6 blocks=3 beta=1 ok=True terms=1074
+P3 CERT p=5 n=6 blocks=3 beta=2 ok=True terms=1047
+P3 CERT p=5 n=6 blocks=3 beta=4 ok=True terms=1064
+P3 CERT p=3 n=3 blocks=1 beta=1 ok=True terms=3
+P3 CERT p=7 n=4 blocks=1 beta=2 ok=True terms=297
+P3 CERT p=7 n=4 blocks=1 beta=5 ok=True terms=298
+P3 CERT p=7 n=3 blocks=1 beta=5 ok=True terms=3133
+P3 CERT p=5 n=4 blocks=1 beta=4 ok=True terms=462
+P3 CERT p=7 n=6 blocks=2 beta=0 ok=True terms=55847
+P3 CERT p=7 n=6 blocks=2 beta=4 ok=True terms=55913
+P3 CERT p=7 n=6 blocks=2 beta=5 ok=True terms=55890
+P3 CERT p=5 n=4 blocks=1 beta=2 ok=True terms=336
+P3 CERT p=5 n=4 blocks=1 beta=4 ok=True terms=347
+P3 CERT p=7 n=3 blocks=1 beta=3 ok=True terms=5
+P3 CERT p=7 n=3 blocks=1 beta=6 ok=True terms=5
+P3 CERT p=5 n=6 blocks=1 beta=4 ok=True terms=1104
+P3 CERT p=5 n=4 blocks=1 beta=1 ok=True terms=52
+P3 CERT p=5 n=4 blocks=2 beta=3 ok=True terms=21
+P3 CERT p=5 n=4 blocks=2 beta=4 ok=True terms=19
+P3 CERT p=5 n=4 blocks=2 beta=3 ok=True terms=39
+P3 CERT p=5 n=3 blocks=1 beta=2 ok=True terms=2534
+P3 CERT p=7 n=5 blocks=2 beta=2 ok=True terms=1499
+P3 CERT p=7 n=5 blocks=2 beta=6 ok=True terms=1497
+P3 CERT p=5 n=3 blocks=1 beta=0 ok=True terms=102
+P3 CERT p=5 n=6 blocks=3 beta=2 ok=True terms=50
+P3 CERT p=7 n=3 blocks=2 beta=0 ok=True terms=5774
+P3 CERT p=7 n=3 blocks=2 beta=4 ok=True terms=5776
+P3 CERT p=7 n=6 blocks=3 beta=4 ok=True terms=683
+P3 CERT p=7 n=6 blocks=3 beta=5 ok=True terms=741
+P3 CERT p=5 n=5 blocks=2 beta=2 ok=True terms=922
+P3 CERT p=5 n=5 blocks=2 beta=4 ok=True terms=934
+P3 CERT p=5 n=4 blocks=1 beta=2 ok=True terms=607
+P3 CERT p=5 n=6 blocks=2 beta=1 ok=True terms=655
+P3 CERT p=5 n=6 blocks=2 beta=2 ok=True terms=604
+P3 CERT p=7 n=6 blocks=2 beta=4 ok=True terms=35002
+P3 CERT p=7 n=6 blocks=2 beta=5 ok=True terms=35437
+P3 CERT p=7 n=6 blocks=2 beta=6 ok=True terms=35088
+P3 CERT p=5 n=6 blocks=1 beta=2 ok=True terms=132
+P3 CERT p=7 n=3 blocks=2 beta=2 ok=True terms=620
+P3 CERT p=7 n=6 blocks=3 beta=1 ok=True terms=78
+P3 CERT p=7 n=5 blocks=3 beta=6 ok=True terms=38835
+P3 CERT p=5 n=4 blocks=1 beta=4 ok=True terms=37
+P3 CERT p=5 n=5 blocks=2 beta=2 ok=True terms=170
+P3 CERT p=5 n=5 blocks=2 beta=4 ok=True terms=157
+P3 CERT p=7 n=5 blocks=1 beta=5 ok=True terms=8553
+P3 CERT p=7 n=5 blocks=1 beta=6 ok=True terms=8528
+P3 CERT p=7 n=4 blocks=1 beta=1 ok=True terms=30088
+P3 CERT p=7 n=4 blocks=1 beta=2 ok=True terms=29993
+P3 CERT p=7 n=4 blocks=1 beta=4 ok=True terms=30019
+P3 CERT p=7 n=4 blocks=1 beta=5 ok=True terms=30181
+P3 CERT p=7 n=4 blocks=1 beta=6 ok=True terms=30094
+P3 CERT p=5 n=3 blocks=1 beta=2 ok=True terms=611
+P3 CERT p=5 n=3 blocks=1 beta=3 ok=True terms=606
+P3 CERT p=5 n=3 blocks=1 beta=4 ok=True terms=584
+P3 CERT p=5 n=4 blocks=1 beta=2 ok=True terms=392
+P3 CERT p=5 n=4 blocks=1 beta=3 ok=True terms=393
+P3 CERT p=5 n=3 blocks=1 beta=2 ok=True terms=522
+P3 CERT p=5 n=3 blocks=1 beta=3 ok=True terms=517
+P3 CERT p=5 n=6 blocks=1 beta=1 ok=True terms=114
+P3 CERT p=5 n=4 blocks=1 beta=0 ok=True terms=142
+P3 CERT p=5 n=4 blocks=1 beta=4 ok=True terms=142
+P3 CERT p=5 n=5 blocks=1 beta=1 ok=True terms=26
+P3 CERT p=5 n=4 blocks=1 beta=1 ok=True terms=25
+P3 CERT p=5 n=4 blocks=1 beta=3 ok=True terms=27
+P3 CERT p=5 n=5 blocks=1 beta=2 ok=True terms=1898
+P3 CERT p=5 n=3 blocks=1 beta=2 ok=True terms=259
+P3 CERT p=5 n=4 blocks=1 beta=2 ok=True terms=342
+P3 CERT p=5 n=5 blocks=1 beta=3 ok=True terms=11
+P3 CERT p=5 n=6 blocks=2 beta=1 ok=True terms=2478
+P3 CERT p=5 n=6 blocks=2 beta=2 ok=True terms=2629
+P3 CERT p=5 n=6 blocks=2 beta=3 ok=True terms=2607
+P3 CERT p=7 n=5 blocks=1 beta=2 ok=True terms=2698
+P3 CERT p=7 n=5 blocks=1 beta=3 ok=True terms=2700
+P3 CERT p=7 n=5 blocks=1 beta=6 ok=True terms=2662
+P3 CERT p=3 n=4 blocks=1 beta=0 ok=True terms=3
+P3 CERT p=7 n=3 blocks=1 beta=2 ok=True terms=26051
+P3 CERT p=7 n=3 blocks=1 beta=5 ok=True terms=26008
+P3 CERT p=5 n=6 blocks=2 beta=2 ok=True terms=42
+P3 CERT p=7 n=4 blocks=1 beta=3 ok=True terms=80
+P3 CERT p=7 n=5 blocks=1 beta=1 ok=True terms=16074
+P3 CERT p=7 n=5 blocks=1 beta=4 ok=True terms=16138
+P3 CERT p=5 n=6 blocks=1 beta=2 ok=True terms=5261
+P3 CERT p=5 n=6 blocks=1 beta=3 ok=True terms=5252
+P3 CERT p=5 n=3 blocks=2 beta=1 ok=True terms=71
+P3 CERT p=7 n=6 blocks=2 beta=1 ok=True terms=55858
+P3 CERT p=7 n=6 blocks=2 beta=2 ok=True terms=56036
+P3 CERT p=7 n=6 blocks=2 beta=3 ok=True terms=55863
+P3 CERT p=5 n=6 blocks=1 beta=4 ok=True terms=177
+P3 CERT p=5 n=6 blocks=1 beta=1 ok=True terms=26131
+P3 CERT p=5 n=6 blocks=1 beta=2 ok=True terms=26108
+P3 CERT p=5 n=5 blocks=1 beta=4 ok=True terms=14
+P3 CERT p=5 n=3 blocks=1 beta=4 ok=True terms=379
+P3 CERT p=7 n=6 blocks=1 beta=5 ok=True terms=192
+P3 CERT p=7 n=6 blocks=1 beta=6 ok=True terms=191
+P3 CERT p=5 n=4 blocks=1 beta=1 ok=True terms=2479
+P3 CERT p=5 n=4 blocks=1 beta=3 ok=True terms=2531
+P3 CERT p=5 n=4 blocks=1 beta=4 ok=True terms=2552
+P3 CERT p=7 n=5 blocks=2 beta=1 ok=True terms=57374
+P3 CERT p=7 n=5 blocks=2 beta=5 ok=True terms=57150
+P3 CERT p=7 n=4 blocks=2 beta=4 ok=True terms=667
+P3 CERT p=7 n=4 blocks=2 beta=5 ok=True terms=668
+P3 CERT p=7 n=4 blocks=2 beta=6 ok=True terms=669
+P3 CERT p=7 n=3 blocks=1 beta=0 ok=True terms=29
+P3 CERT p=7 n=3 blocks=1 beta=5 ok=True terms=33
+P3 CERT p=5 n=4 blocks=1 beta=1 ok=True terms=50
+P3 CERT p=5 n=3 blocks=1 beta=1 ok=True terms=28
+P3 CERT p=5 n=3 blocks=1 beta=4 ok=True terms=28
+P3 CERT p=5 n=4 blocks=1 beta=3 ok=True terms=64
+P3 CERT p=5 n=3 blocks=1 beta=2 ok=True terms=183
+P3 CERT p=5 n=3 blocks=1 beta=3 ok=True terms=351
+P3 CERT p=5 n=3 blocks=1 beta=4 ok=True terms=357
+P3 CERT p=5 n=3 blocks=1 beta=0 ok=True terms=166
+P3 CERT p=5 n=3 blocks=1 beta=2 ok=True terms=168
+P3 CERT p=5 n=4 blocks=1 beta=2 ok=True terms=17
+P3 CERT p=5 n=3 blocks=1 beta=1 ok=True terms=2
+P3 CERT p=5 n=3 blocks=1 beta=3 ok=True terms=3
+P3 CERT p=7 n=3 blocks=2 beta=2 ok=True terms=461
+P3 CERT p=5 n=5 blocks=2 beta=1 ok=True terms=29
+P3 CERT p=5 n=6 blocks=1 beta=4 ok=True terms=2703
+P3 CERT p=5 n=6 blocks=2 beta=3 ok=True terms=3061
+P3 CERT p=5 n=6 blocks=2 beta=4 ok=True terms=3088
+P3 CERT p=5 n=5 blocks=1 beta=2 ok=True terms=179
+P3 CERT p=5 n=5 blocks=1 beta=4 ok=True terms=180
+P3 CERT p=5 n=3 blocks=2 beta=3 ok=True terms=144
+P3 CERT p=5 n=5 blocks=1 beta=0 ok=True terms=2848
+P3 CERT p=7 n=5 blocks=1 beta=3 ok=True terms=23786
+P3 CERT p=7 n=5 blocks=2 beta=4 ok=True terms=106937
+P3 CERT p=7 n=5 blocks=2 beta=6 ok=True terms=105449
+P3 CERT p=5 n=6 blocks=1 beta=0 ok=True terms=0
+P3 CERT p=5 n=6 blocks=1 beta=2 ok=True terms=0
+P3 CERT p=5 n=5 blocks=2 beta=2 ok=True terms=41
+P3 CERT p=5 n=5 blocks=2 beta=3 ok=True terms=42
+P3 CERT p=7 n=4 blocks=2 beta=3 ok=True terms=762
+P3 CERT p=7 n=4 blocks=2 beta=4 ok=True terms=759
+P3 CERT p=5 n=3 blocks=1 beta=0 ok=True terms=2066
+P3 CERT p=5 n=3 blocks=1 beta=1 ok=True terms=2088
+P3 CERT p=5 n=3 blocks=1 beta=2 ok=True terms=2084
+P3 CERT p=5 n=4 blocks=1 beta=4 ok=True terms=258
+P3 CERT p=7 n=5 blocks=3 beta=3 ok=True terms=387
+P3 CERT p=7 n=5 blocks=3 beta=6 ok=True terms=376
+P3 CERT p=5 n=5 blocks=1 beta=2 ok=True terms=35013
+P3 CERT p=5 n=5 blocks=1 beta=4 ok=True terms=34913
+P3 CERT p=5 n=5 blocks=2 beta=2 ok=True terms=262
+P3 CERT p=7 n=6 blocks=3 beta=2 ok=True terms=1506
+P3 CERT p=7 n=6 blocks=3 beta=4 ok=True terms=1497
+P3 CERT p=7 n=6 blocks=3 beta=6 ok=True terms=1513
+P3 CERT p=5 n=6 blocks=2 beta=4 ok=True terms=496
+P3 CERT p=5 n=5 blocks=2 beta=1 ok=True terms=344
+P3 CERT p=5 n=5 blocks=1 beta=1 ok=True terms=18098
+P3 CERT p=5 n=5 blocks=1 beta=4 ok=True terms=18103
+P3 CERT p=5 n=6 blocks=1 beta=0 ok=True terms=613
+P3 CERT p=5 n=6 blocks=1 beta=1 ok=True terms=608
+P3 CERT p=5 n=6 blocks=1 beta=2 ok=True terms=608
+P3 CERT p=7 n=5 blocks=1 beta=1 ok=True terms=192
+P3 CERT p=7 n=4 blocks=1 beta=0 ok=True terms=1623
+P3 CERT p=7 n=4 blocks=1 beta=2 ok=True terms=1609
+P3 CERT p=7 n=6 blocks=2 beta=2 ok=True terms=879
+P3 CERT p=7 n=6 blocks=2 beta=3 ok=True terms=931
+P3 CERT p=7 n=6 blocks=2 beta=4 ok=True terms=849
+P3 CERT p=7 n=6 blocks=2 beta=5 ok=True terms=919
+P3 CERT p=3 n=4 blocks=1 beta=2 ok=True terms=3
+P3 CERT p=5 n=3 blocks=1 beta=1 ok=True terms=178
+P3 CERT p=5 n=3 blocks=2 beta=1 ok=True terms=42
+P3 CERT p=7 n=5 blocks=1 beta=2 ok=True terms=134859
+P3 CERT p=7 n=5 blocks=1 beta=3 ok=True terms=134985
+P3 CERT p=7 n=5 blocks=1 beta=6 ok=True terms=134459
+P3 CERT p=5 n=4 blocks=2 beta=1 ok=True terms=220
+P3 CERT p=5 n=4 blocks=2 beta=3 ok=True terms=215
+P3 CERT p=5 n=4 blocks=2 beta=4 ok=True terms=219
+P3 CERT p=5 n=5 blocks=1 beta=1 ok=True terms=912
+P3 CERT p=5 n=5 blocks=1 beta=2 ok=True terms=931
+P3 CERT p=5 n=3 blocks=1 beta=3 ok=True terms=118
+P3 CERT p=5 n=3 blocks=1 beta=4 ok=True terms=115
+P3 CERT p=5 n=5 blocks=1 beta=3 ok=True terms=6
+P3 CERT p=7 n=4 blocks=2 beta=1 ok=True terms=229
+P3 CERT p=7 n=4 blocks=2 beta=2 ok=True terms=234
+P3 CERT p=5 n=4 blocks=2 beta=1 ok=True terms=68
+P3 CERT p=5 n=4 blocks=2 beta=3 ok=True terms=58
+P3 CERT p=5 n=4 blocks=2 beta=4 ok=True terms=66
+P3 CERT p=5 n=5 blocks=1 beta=2 ok=True terms=290725
+P3 CERT p=5 n=5 blocks=1 beta=3 ok=True terms=290602
+P3 CERT p=7 n=6 blocks=2 beta=1 ok=True terms=14759
+P3 CERT p=7 n=6 blocks=2 beta=4 ok=True terms=13816
+P3 CERT p=7 n=4 blocks=2 beta=4 ok=True terms=3220
+P3 CERT p=7 n=3 blocks=1 beta=1 ok=True terms=17981
+P3 CERT p=7 n=3 blocks=1 beta=4 ok=True terms=17918
+P3 CERT p=7 n=3 blocks=1 beta=6 ok=True terms=17920
+P3 CERT p=5 n=6 blocks=3 beta=2 ok=True terms=1004
+P3 CERT p=5 n=6 blocks=3 beta=3 ok=True terms=1040
+P3 CERT p=5 n=6 blocks=3 beta=4 ok=True terms=1045
+P3 CERT p=5 n=4 blocks=1 beta=3 ok=True terms=178
+P3 CERT p=7 n=4 blocks=1 beta=0 ok=True terms=878
+P3 CERT p=7 n=4 blocks=1 beta=1 ok=True terms=887
+P3 CERT p=7 n=4 blocks=1 beta=2 ok=True terms=899
+P3 CERT p=7 n=4 blocks=1 beta=5 ok=True terms=899
+P3 CERT p=5 n=4 blocks=1 beta=2 ok=True terms=2
+P3 CERT p=5 n=4 blocks=1 beta=4 ok=True terms=3
+P3 CERT p=5 n=3 blocks=1 beta=4 ok=True terms=36
+P3 CERT p=5 n=5 blocks=1 beta=3 ok=True terms=115
+P3 CERT p=7 n=4 blocks=1 beta=4 ok=True terms=390
+P3 CERT p=5 n=5 blocks=1 beta=1 ok=True terms=42
+P3 CERT p=5 n=6 blocks=1 beta=1 ok=True terms=6388
+P3 CERT p=5 n=6 blocks=1 beta=2 ok=True terms=6340
+P3 CERT p=5 n=6 blocks=1 beta=4 ok=True terms=6368
+P3 CERT p=7 n=4 blocks=2 beta=3 ok=True terms=1803
+P3 CERT p=7 n=5 blocks=1 beta=3 ok=True terms=33
+P3 CERT p=5 n=6 blocks=1 beta=1 ok=True terms=92
+P3 CERT p=5 n=6 blocks=3 beta=1 ok=True terms=10321
+P3 CERT p=5 n=6 blocks=3 beta=4 ok=True terms=10540
+P3 CERT p=7 n=4 blocks=1 beta=2 ok=True terms=4993
+P3 CERT p=7 n=3 blocks=1 beta=2 ok=True terms=3987
+P3 CERT p=7 n=3 blocks=1 beta=5 ok=True terms=4016
+P3 CERT p=7 n=3 blocks=1 beta=6 ok=True terms=4017
+P3 CERT p=7 n=4 blocks=1 beta=2 ok=True terms=8
+P3 CERT p=5 n=6 blocks=1 beta=4 ok=True terms=51
+P3 CERT p=7 n=5 blocks=1 beta=0 ok=True terms=73867
+P3 CERT p=7 n=5 blocks=1 beta=3 ok=True terms=73864
+P3 CERT p=7 n=5 blocks=1 beta=4 ok=True terms=73878
+P3 CERT p=7 n=5 blocks=1 beta=5 ok=True terms=73818
+P3 CERT p=7 n=5 blocks=1 beta=6 ok=True terms=73883
+P3 CERT p=5 n=5 blocks=2 beta=0 ok=True terms=40
+P3 CERT p=5 n=4 blocks=1 beta=3 ok=True terms=61
+P3 CERT p=3 n=6 blocks=1 beta=2 ok=True terms=3
+P3 CERT p=5 n=6 blocks=2 beta=2 ok=True terms=86
+P3 CERT p=5 n=6 blocks=1 beta=3 ok=True terms=15
+P3 CERT p=7 n=3 blocks=2 beta=5 ok=True terms=488
+P3 CERT p=7 n=3 blocks=2 beta=4 ok=True terms=20285
+P3 CERT p=5 n=5 blocks=1 beta=4 ok=True terms=78
+P3 CERT p=5 n=6 blocks=1 beta=4 ok=True terms=950
+P3 CERT p=5 n=4 blocks=1 beta=2 ok=True terms=13067
+P3 CERT p=5 n=4 blocks=1 beta=1 ok=True terms=4434
+P3 CERT p=5 n=4 blocks=1 beta=2 ok=True terms=4449
+P3 CERT p=5 n=4 blocks=1 beta=3 ok=True terms=4463
+P3 CERT p=5 n=4 blocks=1 beta=3 ok=True terms=651
+P3 CERT p=5 n=4 blocks=1 beta=4 ok=True terms=652
+P3 CERT p=5 n=5 blocks=1 beta=0 ok=True terms=31
+P3 CERT p=5 n=5 blocks=1 beta=2 ok=True terms=32
+P3 CERT p=5 n=4 blocks=3 beta=1 ok=True terms=307
+P3 CERT p=5 n=4 blocks=3 beta=2 ok=True terms=316
+P3 CERT p=5 n=4 blocks=3 beta=4 ok=True terms=312
+P3 CERT p=5 n=5 blocks=1 beta=2 ok=True terms=742
+P3 CERT p=5 n=5 blocks=1 beta=3 ok=True terms=750
+P3 CERT p=7 n=4 blocks=1 beta=2 ok=True terms=22486
+P3 CERT p=7 n=4 blocks=1 beta=3 ok=True terms=22512
+P3 CERT p=5 n=3 blocks=1 beta=0 ok=True terms=9
+P3 CERT p=5 n=4 blocks=1 beta=1 ok=True terms=76
+P3 CERT p=7 n=5 blocks=1 beta=2 ok=True terms=22138
+PART3 INVENT36I survivors_in=384 killed=380 still=0 bad=0 toobig=4 max_block_vars=5
+MEASURE p=2 n=2 fibres=2048 space=4096 P_terms invariant=True(fails=0) spearman=0.578 c=0.500 maxtight=1.000 killed
+MEASURE p=2 n=2 fibres=2048 space=4096 P_pd1 invariant=True(fails=0) spearman=0.215 c=0.500 maxtight=1.000 killed
+MEASURE p=2 n=2 fibres=2048 space=4096 P_pd2 invariant=True(fails=0) spearman=0.291 c=1.000 maxtight=1.000 killed
+MEASURE p=2 n=2 fibres=2048 space=4096 P_nisan_max invariant=True(fails=0) spearman=0.661 c=1.000 maxtight=1.000 SURVIVOR
+MEASURE p=2 n=2 fibres=2048 space=4096 cubeval_support invariant=True(fails=0) spearman=0.207 c=0.250 maxtight=1.000 killed
+MEASURE p=2 n=2 fibres=2048 space=4096 can_terms_min invariant=True(fails=0) spearman=1.000 c=1.000 maxtight=1.000 SURVIVOR
+MEASURE p=2 n=2 fibres=2048 space=4096 can_terms_lex invariant=True(fails=0) spearman=0.913 c=0.333 maxtight=1.000 SURVIVOR
+MEASURE p=2 n=2 fibres=2048 space=4096 can_nisan_lex invariant=True(fails=0) spearman=0.628 c=0.500 maxtight=1.000 SURVIVOR
+MEASURE p=2 n=2 fibres=2048 space=4096 raw_terms invariant=False(fails=1280) spearman=1.000 c=1.000 maxtight=1.000 killed
+MEASURE p=2 n=2 fibres=2048 space=4096 raw_pd1 invariant=False(fails=832) spearman=0.413 c=0.500 maxtight=1.000 killed
+MEASURE p=2 n=2 fibres=2048 space=4096 raw_coefrank invariant=False(fails=184) spearman=0.263 c=1.000 maxtight=1.000 killed
+MEASURE p=3 n=2 fibres=1045 space=koszul-sample1500 P_terms invariant=True(fails=0) spearman=0.818 c=0.500 maxtight=1.000 SURVIVOR
+MEASURE p=3 n=2 fibres=1045 space=koszul-sample1500 P_pd1 invariant=True(fails=0) spearman=0.255 c=0.500 maxtight=1.000 killed
+MEASURE p=3 n=2 fibres=1045 space=koszul-sample1500 P_pd2 invariant=True(fails=0) spearman=0.341 c=0.333 maxtight=1.000 killed
+MEASURE p=3 n=2 fibres=1045 space=koszul-sample1500 P_nisan_max invariant=True(fails=0) spearman=0.787 c=1.000 maxtight=1.000 SURVIVOR
+MEASURE p=3 n=2 fibres=1045 space=koszul-sample1500 cubeval_support invariant=True(fails=0) spearman=0.475 c=0.250 maxtight=1.000 killed
+MEASURE p=3 n=2 fibres=1045 space=koszul-sample1500 can_terms_min invariant=True(fails=0) spearman=0.981 c=0.667 maxtight=1.000 SURVIVOR
+MEASURE p=3 n=2 fibres=1045 space=koszul-sample1500 can_terms_lex invariant=True(fails=0) spearman=0.856 c=0.333 maxtight=1.000 SURVIVOR
+MEASURE p=3 n=2 fibres=1045 space=koszul-sample1500 can_nisan_lex invariant=True(fails=0) spearman=0.739 c=0.500 maxtight=1.000 SURVIVOR
+MEASURE p=3 n=2 fibres=1045 space=koszul-sample1500 raw_terms invariant=False(fails=997) spearman=1.000 c=1.000 maxtight=1.000 killed
+MEASURE p=3 n=2 fibres=1045 space=koszul-sample1500 raw_pd1 invariant=False(fails=937) spearman=0.601 c=0.500 maxtight=1.000 killed
+MEASURE p=3 n=2 fibres=1045 space=koszul-sample1500 raw_coefrank invariant=False(fails=223) spearman=0.575 c=1.000 maxtight=1.000 killed
+MEASURE p=5 n=2 fibres=1216 space=koszul-sample1500 P_terms invariant=True(fails=0) spearman=0.896 c=0.500 maxtight=1.000 SURVIVOR
+MEASURE p=5 n=2 fibres=1216 space=koszul-sample1500 P_pd1 invariant=True(fails=0) spearman=0.300 c=0.500 maxtight=1.000 killed
+MEASURE p=5 n=2 fibres=1216 space=koszul-sample1500 P_pd2 invariant=True(fails=0) spearman=0.513 c=0.333 maxtight=1.000 killed
+MEASURE p=5 n=2 fibres=1216 space=koszul-sample1500 P_nisan_max invariant=True(fails=0) spearman=0.823 c=1.000 maxtight=1.000 SURVIVOR
+MEASURE p=5 n=2 fibres=1216 space=koszul-sample1500 cubeval_support invariant=True(fails=0) spearman=0.624 c=0.250 maxtight=1.000 SURVIVOR
+MEASURE p=5 n=2 fibres=1216 space=koszul-sample1500 can_terms_min invariant=True(fails=0) spearman=0.982 c=0.667 maxtight=1.000 SURVIVOR
+MEASURE p=5 n=2 fibres=1216 space=koszul-sample1500 can_terms_lex invariant=True(fails=0) spearman=0.877 c=0.333 maxtight=1.000 SURVIVOR
+MEASURE p=5 n=2 fibres=1216 space=koszul-sample1500 can_nisan_lex invariant=True(fails=0) spearman=0.790 c=0.500 maxtight=1.000 SURVIVOR
+MEASURE p=5 n=2 fibres=1216 space=koszul-sample1500 raw_terms invariant=False(fails=1186) spearman=1.000 c=1.000 maxtight=1.000 killed
+MEASURE p=5 n=2 fibres=1216 space=koszul-sample1500 raw_pd1 invariant=False(fails=1149) spearman=0.645 c=0.500 maxtight=1.000 killed
+MEASURE p=5 n=2 fibres=1216 space=koszul-sample1500 raw_coefrank invariant=False(fails=388) spearman=0.651 c=1.000 maxtight=1.000 killed
+MEASURE p=2 n=3 fibres=1392 space=koszul-sample1500 P_terms invariant=True(fails=0) spearman=0.886 c=0.500 maxtight=1.000 SURVIVOR
+MEASURE p=2 n=3 fibres=1392 space=koszul-sample1500 P_pd1 invariant=True(fails=0) spearman=0.462 c=0.333 maxtight=1.000 killed
+MEASURE p=2 n=3 fibres=1392 space=koszul-sample1500 P_pd2 invariant=True(fails=0) spearman=0.411 c=0.333 maxtight=1.000 killed
+MEASURE p=2 n=3 fibres=1392 space=koszul-sample1500 P_nisan_max invariant=True(fails=0) spearman=0.812 c=1.000 maxtight=1.000 SURVIVOR
+MEASURE p=2 n=3 fibres=1392 space=koszul-sample1500 cubeval_support invariant=True(fails=0) spearman=0.597 c=0.125 maxtight=1.000 killed
+MEASURE p=2 n=3 fibres=1392 space=koszul-sample1500 can_terms_min invariant=True(fails=0) spearman=0.981 c=0.778 maxtight=1.000 SURVIVOR
+MEASURE p=2 n=3 fibres=1392 space=koszul-sample1500 can_terms_lex invariant=True(fails=0) spearman=0.864 c=0.333 maxtight=1.000 SURVIVOR
+MEASURE p=2 n=3 fibres=1392 space=koszul-sample1500 can_nisan_lex invariant=True(fails=0) spearman=0.788 c=0.500 maxtight=1.000 SURVIVOR
+MEASURE p=2 n=3 fibres=1392 space=koszul-sample1500 raw_terms invariant=False(fails=1382) spearman=1.000 c=1.000 maxtight=1.000 killed
+MEASURE p=2 n=3 fibres=1392 space=koszul-sample1500 raw_pd1 invariant=False(fails=1355) spearman=0.573 c=0.500 maxtight=1.000 killed
+MEASURE p=2 n=3 fibres=1392 space=koszul-sample1500 raw_coefrank invariant=False(fails=778) spearman=0.717 c=1.000 maxtight=1.000 killed
+MEASURE p=3 n=3 fibres=777 space=koszul-sample800 P_terms invariant=True(fails=0) spearman=0.942 c=0.500 maxtight=1.000 SURVIVOR
+MEASURE p=3 n=3 fibres=777 space=koszul-sample800 P_pd1 invariant=True(fails=0) spearman=0.493 c=0.333 maxtight=1.000 killed
+MEASURE p=3 n=3 fibres=777 space=koszul-sample800 P_pd2 invariant=True(fails=0) spearman=0.666 c=0.250 maxtight=1.000 SURVIVOR
+MEASURE p=3 n=3 fibres=777 space=koszul-sample800 P_nisan_max invariant=True(fails=0) spearman=0.829 c=1.000 maxtight=1.000 SURVIVOR
+MEASURE p=3 n=3 fibres=777 space=koszul-sample800 cubeval_support invariant=True(fails=0) spearman=0.709 c=0.125 maxtight=1.000 SURVIVOR
+MEASURE p=3 n=3 fibres=777 space=koszul-sample800 can_terms_min invariant=True(fails=0) spearman=0.993 c=0.778 maxtight=1.000 SURVIVOR
+MEASURE p=3 n=3 fibres=777 space=koszul-sample800 can_terms_lex invariant=True(fails=0) spearman=0.892 c=0.333 maxtight=1.000 SURVIVOR
+MEASURE p=3 n=3 fibres=777 space=koszul-sample800 can_nisan_lex invariant=True(fails=0) spearman=0.828 c=0.500 maxtight=1.000 SURVIVOR
+MEASURE p=3 n=3 fibres=777 space=koszul-sample800 raw_terms invariant=False(fails=776) spearman=1.000 c=1.000 maxtight=1.000 killed
+MEASURE p=3 n=3 fibres=777 space=koszul-sample800 raw_pd1 invariant=False(fails=772) spearman=0.695 c=0.500 maxtight=1.000 killed
+MEASURE p=3 n=3 fibres=777 space=koszul-sample800 raw_coefrank invariant=False(fails=428) spearman=0.768 c=1.000 maxtight=1.000 killed
+PART2 measures generated=55 survivors=27
+RESULT factory D2-IPS36 generated=1146 survivors=27 certs_ok=687 certs_bad=0 invent_killed=380 invent_still=0 invent_bad=0 2026-12-18 21:35:33
+RESULT checker_b certs=80 ok=80 bad=0 unsat_ok=80 reds_caught=80/80 fields={7: 117649, 11: 161051, 5: 78125, 3: 177147}
+RESULT checker_b certs=30 ok=30 bad=0 unsat_ok=30 reds_caught=30/30 fields={5: 78125, 7: 117649}
+DONE Fri Dec 18 21:35:40 +04 2026
