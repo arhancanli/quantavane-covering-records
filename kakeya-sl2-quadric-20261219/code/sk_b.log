@@ -1,0 +1,7 @@
+RESULT B1 criterion pairs=2809 meeting=1426 fails=0 red_ratio_fails=1162
+RESULT B2 recount N=8:952=A N=12:3298=A N=16:7918=A N=24:27064=A N=32:64878=A
+q=2 points=6 directions=9 lines_per_dir=1..1 exhaustive_min=6 A_set_union=6 A_set_valid=ok red_missing_dir=bad-directions
+q=3 points=24 directions=16 lines_per_dir=2..2 exhaustive_min=19 A_set_union=19 A_set_valid=ok red_missing_dir=bad-directions
+q=5 points=120 directions=36 lines_per_dir=4..4 localsearch_best=72
+q=7 points=336 directions=64 lines_per_dir=6..6 localsearch_best=183
+RESULT B done
