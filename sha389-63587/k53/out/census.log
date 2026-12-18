@@ -1,0 +1,517 @@
+START 2026-12-18 21:35:00 +0400 pid=24950 PMAX=1000000000 TLIM_min=50 P0=5
+PHASEA 21:35:01 grammar candidates generated=269865 survivors=0 primes_used=2243 (ordinary 5<p<20000)
+CKPT 21:35:02 reached=220000 primes=19615 ord=19561 ss=42 anom=12 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=1.9184
+CKPT 21:35:02 reached=420000 primes=35387 ord=35320 ss=51 anom=16 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=1.9695
+CKPT 21:35:03 reached=620000 primes=50609 ord=50528 ss=60 anom=21 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=1.9991
+CKPT 21:35:04 reached=820000 primes=65413 ord=65321 ss=69 anom=23 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.0198
+CKPT 21:35:05 reached=1020000 primes=79967 ord=79868 ss=72 anom=27 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.0357
+CKPT 21:35:05 reached=1220000 primes=94355 ord=94243 ss=83 anom=29 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.0485
+CKPT 21:35:06 reached=1420000 primes=108484 ord=108360 ss=94 anom=30 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.0593
+CKPT 21:35:07 reached=1620000 primes=122537 ord=122404 ss=101 anom=32 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.0685
+CKPT 21:35:07 reached=1820000 primes=136445 ord=136307 ss=106 anom=32 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.0766
+CKPT 21:35:08 reached=2020000 primes=150325 ord=150183 ss=106 anom=36 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.0838
+CKPT 21:35:09 reached=2220000 primes=164020 ord=163872 ss=110 anom=38 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.0903
+CKPT 21:35:10 reached=2420000 primes=177651 ord=177495 ss=117 anom=39 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.0962
+CKPT 21:35:10 reached=2620000 primes=191211 ord=191052 ss=119 anom=40 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1016
+CKPT 21:35:11 reached=2820000 primes=204744 ord=204582 ss=122 anom=40 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1065
+CKPT 21:35:12 reached=3020000 primes=218142 ord=217978 ss=123 anom=41 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1111
+CKPT 21:35:12 reached=3220000 primes=231566 ord=231399 ss=125 anom=42 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1154
+CKPT 21:35:13 reached=3420000 primes=244879 ord=244705 ss=132 anom=42 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1194
+CKPT 21:35:14 reached=3620000 primes=258085 ord=257908 ss=135 anom=42 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1232
+CKPT 21:35:15 reached=3820000 primes=271322 ord=271139 ss=140 anom=43 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1267
+CKPT 21:35:16 reached=4020000 primes=284461 ord=284272 ss=142 anom=47 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1301
+CKPT 21:35:16 reached=4220000 primes=297625 ord=297434 ss=144 anom=47 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1333
+CKPT 21:35:17 reached=4420000 primes=310652 ord=310454 ss=149 anom=49 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1363
+CKPT 21:35:18 reached=4620000 primes=323756 ord=323555 ss=152 anom=49 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1392
+CKPT 21:35:18 reached=4820000 primes=336748 ord=336544 ss=155 anom=49 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1420
+CKPT 21:35:19 reached=5020000 primes=349788 ord=349579 ss=158 anom=51 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1446
+CKPT 21:35:20 reached=5220000 primes=362712 ord=362497 ss=161 anom=54 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1471
+CKPT 21:35:20 reached=5420000 primes=375629 ord=375409 ss=166 anom=54 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1496
+CKPT 21:35:21 reached=5620000 primes=388470 ord=388246 ss=169 anom=55 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1519
+CKPT 21:35:22 reached=5820000 primes=401276 ord=401048 ss=172 anom=56 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1541
+CKPT 21:35:22 reached=6020000 primes=414145 ord=413912 ss=177 anom=56 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1563
+CKPT 21:35:23 reached=6220000 primes=426891 ord=426657 ss=178 anom=56 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1584
+CKPT 21:35:24 reached=6420000 primes=439680 ord=439441 ss=181 anom=58 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1604
+CKPT 21:35:25 reached=6620000 primes=452459 ord=452218 ss=183 anom=58 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1624
+CKPT 21:35:25 reached=6820000 primes=465154 ord=464911 ss=185 anom=58 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1642
+CKPT 21:35:26 reached=7020000 primes=477904 ord=477653 ss=192 anom=59 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1661
+CKPT 21:35:27 reached=7220000 primes=490578 ord=490325 ss=194 anom=59 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1679
+CKPT 21:35:28 reached=7420000 primes=503220 ord=502962 ss=198 anom=60 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1696
+CKPT 21:35:28 reached=7620000 primes=515835 ord=515571 ss=202 anom=62 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1713
+CKPT 21:35:29 reached=7820000 primes=528420 ord=528153 ss=203 anom=64 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1729
+CKPT 21:35:30 reached=8020000 primes=541020 ord=540749 ss=205 anom=66 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1745
+CKPT 21:35:31 reached=8220000 primes=553584 ord=553309 ss=209 anom=66 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1760
+CKPT 21:35:31 reached=8420000 primes=566133 ord=565855 ss=211 anom=67 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1775
+CKPT 21:35:32 reached=8620000 primes=578704 ord=578423 ss=212 anom=69 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1790
+CKPT 21:35:33 reached=8820000 primes=591233 ord=590946 ss=217 anom=70 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1805
+CKPT 21:35:33 reached=9020000 primes=603685 ord=603395 ss=219 anom=71 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1819
+CKPT 21:35:34 reached=9220000 primes=616159 ord=615864 ss=224 anom=71 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1832
+CKPT 21:35:35 reached=9420000 primes=628640 ord=628343 ss=226 anom=71 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1846
+CKPT 21:35:36 reached=9620000 primes=641082 ord=640780 ss=230 anom=72 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1859
+CKPT 21:35:36 reached=9820000 primes=653516 ord=653208 ss=235 anom=73 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1871
+CKPT 21:35:37 reached=10020000 primes=665818 ord=665504 ss=241 anom=73 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1884
+CKPT 21:35:38 reached=10220000 primes=678185 ord=677869 ss=243 anom=73 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1896
+CKPT 21:35:39 reached=10420000 primes=690629 ord=690311 ss=245 anom=73 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1908
+CKPT 21:35:39 reached=10620000 primes=702999 ord=702680 ss=245 anom=74 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1920
+CKPT 21:35:40 reached=10820000 primes=715384 ord=715063 ss=247 anom=74 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1931
+CKPT 21:35:41 reached=11020000 primes=727715 ord=727393 ss=248 anom=74 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1943
+CKPT 21:35:41 reached=11220000 primes=740093 ord=739770 ss=249 anom=74 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1954
+CKPT 21:35:42 reached=11420000 primes=752361 ord=752035 ss=252 anom=74 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1965
+CKPT 21:35:43 reached=11620000 primes=764741 ord=764415 ss=252 anom=74 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1975
+CKPT 21:35:44 reached=11820000 primes=777006 ord=776677 ss=253 anom=76 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1986
+CKPT 21:35:44 reached=12020000 primes=789294 ord=788964 ss=254 anom=76 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.1996
+CKPT 21:35:45 reached=12220000 primes=801518 ord=801185 ss=256 anom=77 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2006
+CKPT 21:35:46 reached=12420000 primes=813843 ord=813507 ss=259 anom=77 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2016
+CKPT 21:35:47 reached=12620000 primes=826043 ord=825706 ss=259 anom=78 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2026
+CKPT 21:35:48 reached=12820000 primes=838300 ord=837956 ss=264 anom=80 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2036
+CKPT 21:35:48 reached=13020000 primes=850486 ord=850138 ss=267 anom=81 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2045
+CKPT 21:35:49 reached=13220000 primes=862609 ord=862259 ss=269 anom=81 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2054
+CKPT 21:35:50 reached=13420000 primes=874792 ord=874436 ss=272 anom=84 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2064
+CKPT 21:35:51 reached=13620000 primes=886952 ord=886594 ss=274 anom=84 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2072
+CKPT 21:35:51 reached=13820000 primes=899155 ord=898794 ss=275 anom=86 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2081
+CKPT 21:35:52 reached=14020000 primes=911279 ord=910915 ss=278 anom=86 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2090
+CKPT 21:35:53 reached=14220000 primes=923413 ord=923049 ss=278 anom=86 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2099
+CKPT 21:35:54 reached=14420000 primes=935640 ord=935272 ss=281 anom=87 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2107
+CKPT 21:35:54 reached=14620000 primes=947733 ord=947361 ss=283 anom=89 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2116
+CKPT 21:35:55 reached=14820000 primes=959862 ord=959486 ss=287 anom=89 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2124
+CKPT 21:35:56 reached=15020000 primes=971905 ord=971526 ss=288 anom=91 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2132
+CKPT 21:35:57 reached=15220000 primes=983977 ord=983596 ss=289 anom=92 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2140
+CKPT 21:35:57 reached=15420000 primes=996039 ord=995656 ss=290 anom=93 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2148
+CKPT 21:35:58 reached=15620000 primes=1008177 ord=1007792 ss=292 anom=93 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2156
+CKPT 21:35:59 reached=15820000 primes=1020205 ord=1019818 ss=293 anom=94 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2163
+CKPT 21:36:00 reached=16020000 primes=1032314 ord=1031925 ss=295 anom=94 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2171
+CKPT 21:36:00 reached=16220000 primes=1044350 ord=1043960 ss=295 anom=95 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2178
+CKPT 21:36:01 reached=16420000 primes=1056336 ord=1055944 ss=297 anom=95 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2186
+CKPT 21:36:02 reached=16620000 primes=1068405 ord=1068011 ss=299 anom=95 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2193
+CKPT 21:36:02 reached=16820000 primes=1080477 ord=1080079 ss=302 anom=96 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2200
+CKPT 21:36:03 reached=17020000 primes=1092532 ord=1092133 ss=303 anom=96 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2207
+CKPT 21:36:04 reached=17220000 primes=1104448 ord=1104049 ss=303 anom=96 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2214
+CKPT 21:36:05 reached=17420000 primes=1116553 ord=1116151 ss=306 anom=96 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2221
+CKPT 21:36:05 reached=17620000 primes=1128576 ord=1128173 ss=307 anom=96 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2228
+CKPT 21:36:06 reached=17820000 primes=1140531 ord=1140125 ss=308 anom=98 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2235
+CKPT 21:36:07 reached=18020000 primes=1152543 ord=1152136 ss=309 anom=98 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2242
+CKPT 21:36:08 reached=18220000 primes=1164409 ord=1164001 ss=310 anom=98 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2248
+CKPT 21:36:08 reached=18420000 primes=1176442 ord=1176031 ss=311 anom=100 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2255
+CKPT 21:36:09 reached=18620000 primes=1188336 ord=1187922 ss=313 anom=101 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2261
+CKPT 21:36:10 reached=18820000 primes=1200284 ord=1199865 ss=317 anom=102 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2267
+CKPT 21:36:11 reached=19020000 primes=1212234 ord=1211810 ss=322 anom=102 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2274
+CKPT 21:36:12 reached=19220000 primes=1224115 ord=1223689 ss=323 anom=103 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2280
+CKPT 21:36:12 reached=19420000 primes=1236094 ord=1235667 ss=324 anom=103 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2286
+CKPT 21:36:13 reached=19620000 primes=1247934 ord=1247505 ss=325 anom=104 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2292
+CKPT 21:36:14 reached=19820000 primes=1259869 ord=1259438 ss=327 anom=104 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2298
+CKPT 21:36:15 reached=20020000 primes=1271802 ord=1271369 ss=329 anom=104 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2304
+CKPT 21:36:16 reached=20220000 primes=1283662 ord=1283228 ss=330 anom=104 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2310
+CKPT 21:36:16 reached=20420000 primes=1295514 ord=1295072 ss=338 anom=104 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2316
+CKPT 21:36:17 reached=20620000 primes=1307368 ord=1306923 ss=341 anom=104 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2322
+CKPT 21:36:18 reached=20820000 primes=1319276 ord=1318831 ss=341 anom=104 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2327
+CKPT 21:36:19 reached=21020000 primes=1331166 ord=1330720 ss=341 anom=105 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2333
+CKPT 21:36:19 reached=21220000 primes=1342959 ord=1342512 ss=341 anom=106 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2339
+CKPT 21:36:20 reached=21420000 primes=1354830 ord=1354382 ss=342 anom=106 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2344
+CKPT 21:36:21 reached=21620000 primes=1366691 ord=1366242 ss=342 anom=107 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2350
+CKPT 21:36:22 reached=21820000 primes=1378543 ord=1378091 ss=345 anom=107 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2355
+CKPT 21:36:22 reached=22020000 primes=1390431 ord=1389975 ss=348 anom=108 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2361
+CKPT 21:36:23 reached=22220000 primes=1402167 ord=1401710 ss=348 anom=109 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2366
+CKPT 21:36:24 reached=22420000 primes=1413940 ord=1413481 ss=349 anom=110 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2371
+CKPT 21:36:25 reached=22620000 primes=1425777 ord=1425317 ss=350 anom=110 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2377
+CKPT 21:36:26 reached=22820000 primes=1437563 ord=1437102 ss=351 anom=110 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2382
+CKPT 21:36:26 reached=23020000 primes=1449441 ord=1448978 ss=353 anom=110 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2387
+CKPT 21:36:27 reached=23220000 primes=1461191 ord=1460728 ss=353 anom=110 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2392
+CKPT 21:36:28 reached=23420000 primes=1472984 ord=1472517 ss=356 anom=111 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2397
+CKPT 21:36:28 reached=23620000 primes=1484776 ord=1484307 ss=358 anom=111 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2402
+CKPT 21:36:29 reached=23820000 primes=1496525 ord=1496054 ss=359 anom=112 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2407
+CKPT 21:36:30 reached=24020000 primes=1508298 ord=1507825 ss=361 anom=112 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2412
+CKPT 21:36:30 reached=24220000 primes=1520082 ord=1519607 ss=363 anom=112 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2417
+CKPT 21:36:31 reached=24420000 primes=1531916 ord=1531439 ss=364 anom=113 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2422
+CKPT 21:36:32 reached=24620000 primes=1543614 ord=1543135 ss=366 anom=113 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2426
+CKPT 21:36:33 reached=24820000 primes=1555416 ord=1554936 ss=367 anom=113 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2431
+CKPT 21:36:33 reached=25020000 primes=1567134 ord=1566653 ss=367 anom=114 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2436
+CKPT 21:36:34 reached=25220000 primes=1578794 ord=1578312 ss=367 anom=115 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2441
+CKPT 21:36:35 reached=25420000 primes=1590477 ord=1589995 ss=367 anom=115 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2445
+CKPT 21:36:36 reached=25620000 primes=1602196 ord=1601713 ss=368 anom=115 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2450
+CKPT 21:36:36 reached=25820000 primes=1613979 ord=1613495 ss=369 anom=115 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2454
+CKPT 21:36:37 reached=26020000 primes=1625679 ord=1625194 ss=369 anom=116 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2459
+CKPT 21:36:38 reached=26220000 primes=1637394 ord=1636909 ss=369 anom=116 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2463
+CKPT 21:36:39 reached=26420000 primes=1649132 ord=1648645 ss=371 anom=116 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2468
+CKPT 21:36:39 reached=26620000 primes=1660831 ord=1660339 ss=374 anom=118 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2472
+CKPT 21:36:40 reached=26820000 primes=1672507 ord=1672014 ss=375 anom=118 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2477
+CKPT 21:36:41 reached=27020000 primes=1684227 ord=1683728 ss=378 anom=121 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2481
+CKPT 21:36:42 reached=27220000 primes=1695923 ord=1695424 ss=378 anom=121 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2485
+CKPT 21:36:42 reached=27420000 primes=1707560 ord=1707060 ss=378 anom=122 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2490
+CKPT 21:36:43 reached=27620000 primes=1719282 ord=1718780 ss=380 anom=122 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2494
+CKPT 21:36:44 reached=27820000 primes=1730943 ord=1730440 ss=381 anom=122 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2498
+CKPT 21:36:45 reached=28020000 primes=1742608 ord=1742103 ss=383 anom=122 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2502
+CKPT 21:36:45 reached=28220000 primes=1754230 ord=1753724 ss=384 anom=122 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2506
+CKPT 21:36:46 reached=28420000 primes=1765894 ord=1765388 ss=384 anom=122 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2510
+CKPT 21:36:47 reached=28620000 primes=1777585 ord=1777075 ss=387 anom=123 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2515
+CKPT 21:36:48 reached=28820000 primes=1789170 ord=1788659 ss=388 anom=123 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2519
+CKPT 21:36:49 reached=29020000 primes=1800831 ord=1800316 ss=392 anom=123 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2523
+CKPT 21:36:50 reached=29220000 primes=1812425 ord=1811910 ss=392 anom=123 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2527
+CKPT 21:36:51 reached=29420000 primes=1824072 ord=1823556 ss=393 anom=123 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2531
+CKPT 21:36:51 reached=29620000 primes=1835682 ord=1835163 ss=393 anom=126 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2534
+CKPT 21:36:52 reached=29820000 primes=1847265 ord=1846745 ss=394 anom=126 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2538
+CKPT 21:36:53 reached=30020000 primes=1859044 ord=1858523 ss=394 anom=127 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2542
+CKPT 21:36:54 reached=30220000 primes=1870707 ord=1870184 ss=394 anom=129 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2546
+CKPT 21:36:55 reached=30420000 primes=1882349 ord=1881824 ss=396 anom=129 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2550
+CKPT 21:36:56 reached=30620000 primes=1893935 ord=1893409 ss=397 anom=129 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2554
+CKPT 21:36:56 reached=30820000 primes=1905562 ord=1905034 ss=398 anom=130 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2558
+CKPT 21:36:57 reached=31020000 primes=1917156 ord=1916626 ss=400 anom=130 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2561
+CKPT 21:36:58 reached=31220000 primes=1928642 ord=1928110 ss=402 anom=130 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2565
+CKPT 21:36:59 reached=31420000 primes=1940256 ord=1939723 ss=403 anom=130 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2569
+CKPT 21:36:59 reached=31620000 primes=1951791 ord=1951256 ss=404 anom=131 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2572
+CKPT 21:37:00 reached=31820000 primes=1963359 ord=1962822 ss=405 anom=132 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2576
+CKPT 21:37:01 reached=32020000 primes=1974948 ord=1974409 ss=407 anom=132 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2580
+CKPT 21:37:02 reached=32220000 primes=1986507 ord=1985966 ss=408 anom=133 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2583
+CKPT 21:37:03 reached=32420000 primes=1998107 ord=1997566 ss=408 anom=133 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2587
+CKPT 21:37:03 reached=32620000 primes=2009711 ord=2009167 ss=411 anom=133 err=0 Dzeros=[16231] qvzeros=2 ew2=[] expD=2.2590
+CKPT 21:37:04 reached=32820000 primes=2021247 ord=2020699 ss=412 anom=136 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2594
+CKPT 21:37:05 reached=33020000 primes=2032814 ord=2032265 ss=413 anom=136 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2597
+CKPT 21:37:05 reached=33220000 primes=2044328 ord=2043778 ss=413 anom=137 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2601
+CKPT 21:37:06 reached=33420000 primes=2055958 ord=2055408 ss=413 anom=137 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2604
+CKPT 21:37:07 reached=33620000 primes=2067457 ord=2066904 ss=415 anom=138 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2608
+CKPT 21:37:08 reached=33820000 primes=2079050 ord=2078496 ss=415 anom=139 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2611
+CKPT 21:37:08 reached=34020000 primes=2090516 ord=2089959 ss=417 anom=140 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2615
+CKPT 21:37:09 reached=34220000 primes=2101952 ord=2101394 ss=418 anom=140 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2618
+CKPT 21:37:10 reached=34420000 primes=2113379 ord=2112818 ss=420 anom=141 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2621
+CKPT 21:37:11 reached=34620000 primes=2124936 ord=2124371 ss=424 anom=141 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2625
+CKPT 21:37:12 reached=34820000 primes=2136376 ord=2135810 ss=424 anom=142 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2628
+CKPT 21:37:13 reached=35020000 primes=2147912 ord=2147343 ss=425 anom=144 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2631
+CKPT 21:37:13 reached=35220000 primes=2159396 ord=2158826 ss=425 anom=145 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2635
+CKPT 21:37:14 reached=35420000 primes=2170962 ord=2170392 ss=425 anom=145 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2638
+CKPT 21:37:15 reached=35620000 primes=2182426 ord=2181854 ss=427 anom=145 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2641
+CKPT 21:37:16 reached=35820000 primes=2193938 ord=2193364 ss=429 anom=145 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2644
+CKPT 21:37:17 reached=36020000 primes=2205424 ord=2204848 ss=431 anom=145 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2647
+CKPT 21:37:17 reached=36220000 primes=2216873 ord=2216296 ss=432 anom=145 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2651
+CKPT 21:37:18 reached=36420000 primes=2228403 ord=2227826 ss=432 anom=145 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2654
+CKPT 21:37:19 reached=36620000 primes=2239915 ord=2239337 ss=433 anom=145 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2657
+CKPT 21:37:20 reached=36820000 primes=2251389 ord=2250810 ss=433 anom=146 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2660
+CKPT 21:37:21 reached=37020000 primes=2262789 ord=2262209 ss=433 anom=147 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2663
+CKPT 21:37:22 reached=37220000 primes=2274340 ord=2273759 ss=434 anom=147 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2666
+CKPT 21:37:22 reached=37420000 primes=2285763 ord=2285182 ss=434 anom=147 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2669
+CKPT 21:37:23 reached=37620000 primes=2297256 ord=2296672 ss=436 anom=148 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2672
+CKPT 21:37:24 reached=37820000 primes=2308673 ord=2308087 ss=437 anom=149 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2675
+CKPT 21:37:25 reached=38020000 primes=2320129 ord=2319542 ss=437 anom=150 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2678
+CKPT 21:37:26 reached=38220000 primes=2331649 ord=2331059 ss=440 anom=150 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2682
+CKPT 21:37:26 reached=38420000 primes=2343154 ord=2342563 ss=441 anom=150 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2685
+CKPT 21:37:27 reached=38620000 primes=2354570 ord=2353976 ss=441 anom=153 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2687
+CKPT 21:37:28 reached=38820000 primes=2366068 ord=2365472 ss=443 anom=153 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2690
+CKPT 21:37:29 reached=39020000 primes=2377541 ord=2376942 ss=445 anom=154 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2693
+CKPT 21:37:30 reached=39220000 primes=2388974 ord=2388373 ss=446 anom=155 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2696
+CKPT 21:37:31 reached=39420000 primes=2400526 ord=2399925 ss=446 anom=155 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2699
+CKPT 21:37:32 reached=39620000 primes=2412021 ord=2411418 ss=447 anom=156 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2702
+CKPT 21:37:33 reached=39820000 primes=2423428 ord=2422823 ss=448 anom=157 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2705
+CKPT 21:37:34 reached=40020000 primes=2434796 ord=2434190 ss=449 anom=157 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2708
+CKPT 21:37:35 reached=40220000 primes=2446198 ord=2445592 ss=449 anom=157 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2711
+CKPT 21:37:36 reached=40420000 primes=2457672 ord=2457065 ss=450 anom=157 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2714
+CKPT 21:37:36 reached=40620000 primes=2469050 ord=2468442 ss=451 anom=157 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2716
+CKPT 21:37:37 reached=40820000 primes=2480529 ord=2479920 ss=452 anom=157 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2719
+CKPT 21:37:38 reached=41020000 primes=2491892 ord=2491283 ss=452 anom=157 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2722
+CKPT 21:37:39 reached=41220000 primes=2503323 ord=2502707 ss=456 anom=160 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2725
+CKPT 21:37:41 reached=41420000 primes=2514650 ord=2514031 ss=458 anom=161 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2727
+CKPT 21:37:42 reached=41620000 primes=2526004 ord=2525382 ss=459 anom=163 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2730
+CKPT 21:37:43 reached=41820000 primes=2537429 ord=2536803 ss=461 anom=165 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2733
+CKPT 21:37:44 reached=42020000 primes=2548762 ord=2548136 ss=461 anom=165 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2736
+CKPT 21:37:45 reached=42220000 primes=2560179 ord=2559549 ss=464 anom=166 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2738
+CKPT 21:37:46 reached=42420000 primes=2571610 ord=2570978 ss=466 anom=166 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2741
+CKPT 21:37:47 reached=42620000 primes=2582985 ord=2582352 ss=467 anom=166 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2744
+CKPT 21:37:48 reached=42820000 primes=2594394 ord=2593759 ss=468 anom=167 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2746
+CKPT 21:37:48 reached=43020000 primes=2605640 ord=2605005 ss=468 anom=167 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2749
+CKPT 21:37:49 reached=43220000 primes=2617043 ord=2616406 ss=469 anom=168 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2752
+CKPT 21:37:50 reached=43420000 primes=2628419 ord=2627781 ss=470 anom=168 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2754
+CKPT 21:37:51 reached=43620000 primes=2639822 ord=2639184 ss=470 anom=168 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2757
+CKPT 21:37:51 reached=43820000 primes=2651091 ord=2650452 ss=471 anom=168 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2760
+CKPT 21:37:52 reached=44020000 primes=2662510 ord=2661868 ss=473 anom=169 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2762
+CKPT 21:37:53 reached=44220000 primes=2673844 ord=2673201 ss=473 anom=170 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2765
+CKPT 21:37:53 reached=44420000 primes=2685218 ord=2684574 ss=473 anom=171 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2767
+CKPT 21:37:54 reached=44620000 primes=2696629 ord=2695983 ss=475 anom=171 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2770
+CKPT 21:37:55 reached=44820000 primes=2707979 ord=2707330 ss=476 anom=173 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2772
+CKPT 21:37:56 reached=45020000 primes=2719307 ord=2718657 ss=477 anom=173 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2775
+CKPT 21:37:57 reached=45220000 primes=2730647 ord=2729996 ss=477 anom=174 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2777
+CKPT 21:37:57 reached=45420000 primes=2742092 ord=2741441 ss=477 anom=174 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2780
+CKPT 21:37:58 reached=45620000 primes=2753533 ord=2752880 ss=479 anom=174 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2782
+CKPT 21:38:00 reached=45820000 primes=2764835 ord=2764182 ss=479 anom=174 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2785
+CKPT 21:38:01 reached=46020000 primes=2776206 ord=2775553 ss=479 anom=174 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2787
+CKPT 21:38:02 reached=46220000 primes=2787493 ord=2786839 ss=480 anom=174 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2790
+CKPT 21:38:03 reached=46420000 primes=2798802 ord=2798148 ss=480 anom=174 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2792
+CKPT 21:38:03 reached=46620000 primes=2810145 ord=2809491 ss=480 anom=174 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2795
+CKPT 21:38:04 reached=46820000 primes=2821485 ord=2820831 ss=480 anom=174 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2797
+CKPT 21:38:05 reached=47020000 primes=2832808 ord=2832154 ss=480 anom=174 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2800
+CKPT 21:38:05 reached=47220000 primes=2844113 ord=2843458 ss=481 anom=174 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2802
+CKPT 21:38:06 reached=47420000 primes=2855406 ord=2854750 ss=481 anom=175 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2804
+CKPT 21:38:07 reached=47620000 primes=2866719 ord=2866060 ss=483 anom=176 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2807
+CKPT 21:38:07 reached=47820000 primes=2877971 ord=2877311 ss=484 anom=176 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2809
+CKPT 21:38:08 reached=48020000 primes=2889266 ord=2888602 ss=488 anom=176 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2811
+CKPT 21:38:09 reached=48220000 primes=2900530 ord=2899864 ss=490 anom=176 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2814
+CKPT 21:38:10 reached=48420000 primes=2911832 ord=2911164 ss=491 anom=177 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2816
+CKPT 21:38:10 reached=48620000 primes=2923125 ord=2922453 ss=494 anom=178 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2818
+CKPT 21:38:11 reached=48820000 primes=2934387 ord=2933715 ss=494 anom=178 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2821
+CKPT 21:38:12 reached=49020000 primes=2945661 ord=2944988 ss=494 anom=179 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2823
+CKPT 21:38:13 reached=49220000 primes=2956985 ord=2956312 ss=494 anom=179 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2825
+CKPT 21:38:13 reached=49420000 primes=2968304 ord=2967627 ss=497 anom=180 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2828
+CKPT 21:38:15 reached=49620000 primes=2979687 ord=2979009 ss=497 anom=181 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2830
+CKPT 21:38:16 reached=49820000 primes=2990948 ord=2990270 ss=497 anom=181 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2832
+CKPT 21:38:17 reached=50020000 primes=3002228 ord=3001550 ss=497 anom=181 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2834
+CKPT 21:38:18 reached=50220000 primes=3013500 ord=3012822 ss=497 anom=181 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2837
+CKPT 21:38:19 reached=50420000 primes=3024749 ord=3024071 ss=497 anom=181 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2839
+CKPT 21:38:20 reached=50620000 primes=3036094 ord=3035415 ss=498 anom=181 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2841
+CKPT 21:38:21 reached=50820000 primes=3047368 ord=3046689 ss=498 anom=181 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2843
+CKPT 21:38:22 reached=51020000 primes=3058593 ord=3057913 ss=498 anom=182 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2846
+CKPT 21:38:22 reached=51220000 primes=3069829 ord=3069148 ss=499 anom=182 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2848
+CKPT 21:38:23 reached=51420000 primes=3081153 ord=3080471 ss=500 anom=182 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2850
+CKPT 21:38:24 reached=51620000 primes=3092437 ord=3091753 ss=502 anom=182 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2852
+CKPT 21:38:26 reached=51820000 primes=3103709 ord=3103025 ss=502 anom=182 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2854
+CKPT 21:38:27 reached=52020000 primes=3114961 ord=3114277 ss=502 anom=182 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2857
+CKPT 21:38:27 reached=52220000 primes=3126198 ord=3125512 ss=503 anom=183 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2859
+CKPT 21:38:28 reached=52420000 primes=3137456 ord=3136767 ss=505 anom=184 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2861
+CKPT 21:38:29 reached=52620000 primes=3148661 ord=3147971 ss=506 anom=184 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2863
+CKPT 21:38:30 reached=52820000 primes=3159930 ord=3159239 ss=507 anom=184 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2865
+CKPT 21:38:31 reached=53020000 primes=3171166 ord=3170475 ss=507 anom=184 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2867
+CKPT 21:38:32 reached=53220000 primes=3182417 ord=3181724 ss=509 anom=184 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2869
+CKPT 21:38:33 reached=53420000 primes=3193675 ord=3192982 ss=509 anom=184 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2871
+CKPT 21:38:34 reached=53620000 primes=3204802 ord=3204109 ss=509 anom=184 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2874
+CKPT 21:38:34 reached=53820000 primes=3216065 ord=3215370 ss=511 anom=184 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2876
+CKPT 21:38:35 reached=54020000 primes=3227312 ord=3226615 ss=512 anom=185 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2878
+CKPT 21:38:36 reached=54220000 primes=3238484 ord=3237787 ss=512 anom=185 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2880
+CKPT 21:38:37 reached=54420000 primes=3249659 ord=3248959 ss=515 anom=185 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2882
+CKPT 21:38:38 reached=54620000 primes=3260929 ord=3260228 ss=516 anom=185 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2884
+CKPT 21:38:39 reached=54820000 primes=3272132 ord=3271429 ss=517 anom=186 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2886
+CKPT 21:38:40 reached=55020000 primes=3283322 ord=3282619 ss=517 anom=186 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2888
+CKPT 21:38:41 reached=55220000 primes=3294568 ord=3293863 ss=518 anom=187 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2890
+CKPT 21:38:42 reached=55420000 primes=3305783 ord=3305076 ss=518 anom=189 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2892
+CKPT 21:38:44 reached=55620000 primes=3316957 ord=3316249 ss=518 anom=190 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2894
+CKPT 21:38:45 reached=55820000 primes=3328246 ord=3327537 ss=519 anom=190 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2896
+CKPT 21:38:46 reached=56020000 primes=3339446 ord=3338735 ss=520 anom=191 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2898
+CKPT 21:38:47 reached=56220000 primes=3350744 ord=3350033 ss=520 anom=191 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2900
+CKPT 21:38:48 reached=56420000 primes=3361873 ord=3361160 ss=522 anom=191 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2902
+CKPT 21:38:49 reached=56620000 primes=3373073 ord=3372358 ss=524 anom=191 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2904
+CKPT 21:38:50 reached=56820000 primes=3384404 ord=3383686 ss=527 anom=191 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2906
+CKPT 21:38:51 reached=57020000 primes=3395553 ord=3394834 ss=528 anom=191 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2908
+CKPT 21:38:52 reached=57220000 primes=3406757 ord=3406038 ss=528 anom=191 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2910
+CKPT 21:38:53 reached=57420000 primes=3418019 ord=3417299 ss=529 anom=191 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2912
+CKPT 21:38:53 reached=57620000 primes=3429167 ord=3428447 ss=529 anom=191 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2914
+CKPT 21:38:54 reached=57820000 primes=3440311 ord=3439589 ss=531 anom=191 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2916
+CKPT 21:38:55 reached=58020000 primes=3451451 ord=3450727 ss=533 anom=191 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2918
+CKPT 21:38:56 reached=58220000 primes=3462657 ord=3461932 ss=534 anom=191 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2920
+CKPT 21:38:56 reached=58420000 primes=3473859 ord=3473134 ss=534 anom=191 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2922
+CKPT 21:38:57 reached=58620000 primes=3485071 ord=3484345 ss=534 anom=192 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2924
+CKPT 21:38:58 reached=58820000 primes=3496323 ord=3495597 ss=534 anom=192 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2925
+CKPT 21:38:59 reached=59020000 primes=3507429 ord=3506703 ss=534 anom=192 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2927
+CKPT 21:39:00 reached=59220000 primes=3518577 ord=3517850 ss=535 anom=192 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2929
+CKPT 21:39:02 reached=59420000 primes=3529700 ord=3528973 ss=535 anom=192 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2931
+CKPT 21:39:03 reached=59620000 primes=3540901 ord=3540174 ss=535 anom=192 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2933
+CKPT 21:39:04 reached=59820000 primes=3552063 ord=3551334 ss=537 anom=192 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2935
+CKPT 21:39:05 reached=60020000 primes=3563235 ord=3562505 ss=537 anom=193 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2937
+CKPT 21:39:05 reached=60220000 primes=3574363 ord=3573631 ss=538 anom=194 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2939
+CKPT 21:39:06 reached=60420000 primes=3585580 ord=3584846 ss=540 anom=194 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2940
+CKPT 21:39:07 reached=60620000 primes=3596717 ord=3595982 ss=541 anom=194 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2942
+CKPT 21:39:08 reached=60820000 primes=3607940 ord=3607205 ss=541 anom=194 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2944
+CKPT 21:39:09 reached=61020000 primes=3619150 ord=3618414 ss=542 anom=194 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2946
+CKPT 21:39:10 reached=61220000 primes=3630226 ord=3629490 ss=542 anom=194 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2948
+CKPT 21:39:11 reached=61420000 primes=3641283 ord=3640547 ss=542 anom=194 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2950
+CKPT 21:39:11 reached=61620000 primes=3652429 ord=3651691 ss=544 anom=194 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2951
+CKPT 21:39:13 reached=61820000 primes=3663551 ord=3662810 ss=546 anom=195 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2953
+CKPT 21:39:13 reached=62020000 primes=3674712 ord=3673970 ss=547 anom=195 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2955
+CKPT 21:39:14 reached=62220000 primes=3685876 ord=3685131 ss=549 anom=196 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2957
+CKPT 21:39:15 reached=62420000 primes=3697056 ord=3696308 ss=550 anom=198 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2959
+CKPT 21:39:16 reached=62620000 primes=3708125 ord=3707376 ss=551 anom=198 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2960
+CKPT 21:39:16 reached=62820000 primes=3719312 ord=3718562 ss=552 anom=198 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2962
+CKPT 21:39:17 reached=63020000 primes=3730422 ord=3729671 ss=553 anom=198 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2964
+CKPT 21:39:18 reached=63220000 primes=3741556 ord=3740803 ss=554 anom=199 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2966
+CKPT 21:39:18 reached=63420000 primes=3752686 ord=3751932 ss=555 anom=199 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2967
+CKPT 21:39:19 reached=63620000 primes=3763850 ord=3763095 ss=555 anom=200 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2969
+CKPT 21:39:20 reached=63820000 primes=3775033 ord=3774278 ss=555 anom=200 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2971
+CKPT 21:39:21 reached=64020000 primes=3786169 ord=3785414 ss=555 anom=200 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2973
+CKPT 21:39:22 reached=64220000 primes=3797319 ord=3796563 ss=556 anom=200 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2974
+CKPT 21:39:28 reached=64420000 primes=3808481 ord=3807725 ss=556 anom=200 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2976
+CKPT 21:39:29 reached=64620000 primes=3819472 ord=3818715 ss=557 anom=200 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2978
+CKPT 21:39:31 reached=64820000 primes=3830541 ord=3829784 ss=557 anom=200 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2980
+CKPT 21:39:31 reached=65020000 primes=3841669 ord=3840911 ss=558 anom=200 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2981
+CKPT 21:39:32 reached=65220000 primes=3852714 ord=3851956 ss=558 anom=200 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2983
+CKPT 21:39:33 reached=65420000 primes=3863852 ord=3863092 ss=560 anom=200 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2985
+CKPT 21:39:34 reached=65620000 primes=3874992 ord=3874231 ss=561 anom=200 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2986
+CKPT 21:39:35 reached=65820000 primes=3886076 ord=3885314 ss=561 anom=201 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2988
+CKPT 21:39:35 reached=66020000 primes=3897231 ord=3896469 ss=561 anom=201 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2990
+CKPT 21:39:36 reached=66220000 primes=3908410 ord=3907644 ss=565 anom=201 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2991
+CKPT 21:39:37 reached=66420000 primes=3919588 ord=3918817 ss=570 anom=201 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2993
+CKPT 21:39:38 reached=66620000 primes=3930707 ord=3929936 ss=570 anom=201 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2995
+CKPT 21:39:39 reached=66820000 primes=3941777 ord=3941005 ss=571 anom=201 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2996
+CKPT 21:39:39 reached=67020000 primes=3952866 ord=3952093 ss=572 anom=201 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.2998
+CKPT 21:39:40 reached=67220000 primes=3963945 ord=3963171 ss=573 anom=201 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3000
+CKPT 21:39:41 reached=67420000 primes=3975109 ord=3974333 ss=575 anom=201 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3001
+CKPT 21:39:42 reached=67620000 primes=3986255 ord=3985476 ss=577 anom=202 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3003
+CKPT 21:39:43 reached=67820000 primes=3997324 ord=3996545 ss=577 anom=202 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3005
+CKPT 21:39:44 reached=68020000 primes=4008438 ord=4007658 ss=577 anom=203 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3006
+CKPT 21:39:45 reached=68220000 primes=4019525 ord=4018743 ss=578 anom=204 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3008
+CKPT 21:39:45 reached=68420000 primes=4030575 ord=4029790 ss=580 anom=205 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3010
+CKPT 21:39:46 reached=68620000 primes=4041649 ord=4040864 ss=580 anom=205 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3011
+CKPT 21:39:47 reached=68820000 primes=4052668 ord=4051882 ss=581 anom=205 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3013
+CKPT 21:39:48 reached=69020000 primes=4063805 ord=4063017 ss=583 anom=205 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3014
+CKPT 21:39:49 reached=69220000 primes=4074814 ord=4074024 ss=585 anom=205 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3016
+CKPT 21:39:50 reached=69420000 primes=4085940 ord=4085149 ss=586 anom=205 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3018
+CKPT 21:39:51 reached=69620000 primes=4097052 ord=4096259 ss=588 anom=205 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3019
+CKPT 21:39:51 reached=69820000 primes=4108139 ord=4107346 ss=588 anom=205 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3021
+CKPT 21:39:52 reached=70020000 primes=4119163 ord=4118369 ss=588 anom=206 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3022
+CKPT 21:39:53 reached=70220000 primes=4130195 ord=4129401 ss=588 anom=206 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3024
+CKPT 21:39:54 reached=70420000 primes=4141347 ord=4140552 ss=589 anom=206 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3026
+CKPT 21:39:55 reached=70620000 primes=4152474 ord=4151679 ss=589 anom=206 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3027
+CKPT 21:39:56 reached=70820000 primes=4163407 ord=4162611 ss=589 anom=207 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3029
+CKPT 21:39:56 reached=71020000 primes=4174497 ord=4173700 ss=589 anom=208 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3030
+CKPT 21:39:57 reached=71220000 primes=4185526 ord=4184727 ss=589 anom=210 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3032
+CKPT 21:39:58 reached=71420000 primes=4196620 ord=4195821 ss=589 anom=210 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3033
+CKPT 21:39:59 reached=71620000 primes=4207768 ord=4206969 ss=589 anom=210 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3035
+CKPT 21:40:00 reached=71820000 primes=4218719 ord=4217920 ss=589 anom=210 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3036
+CKPT 21:40:00 reached=72020000 primes=4229762 ord=4228963 ss=589 anom=210 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3038
+CKPT 21:40:01 reached=72220000 primes=4240954 ord=4240155 ss=589 anom=210 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3039
+CKPT 21:40:02 reached=72420000 primes=4252044 ord=4251244 ss=590 anom=210 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3041
+CKPT 21:40:03 reached=72620000 primes=4263037 ord=4262236 ss=590 anom=211 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3043
+CKPT 21:40:04 reached=72820000 primes=4274080 ord=4273277 ss=592 anom=211 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3044
+CKPT 21:40:04 reached=73020000 primes=4285175 ord=4284371 ss=592 anom=212 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3046
+CKPT 21:40:05 reached=73220000 primes=4296155 ord=4295349 ss=594 anom=212 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3047
+CKPT 21:40:06 reached=73420000 primes=4307181 ord=4306375 ss=594 anom=212 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3049
+CKPT 21:40:07 reached=73620000 primes=4318238 ord=4317431 ss=595 anom=212 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3050
+CKPT 21:40:08 reached=73820000 primes=4329296 ord=4328487 ss=597 anom=212 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3052
+CKPT 21:40:09 reached=74020000 primes=4340344 ord=4339534 ss=598 anom=212 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3053
+CKPT 21:40:10 reached=74220000 primes=4351314 ord=4350501 ss=600 anom=213 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3055
+CKPT 21:40:11 reached=74420000 primes=4362319 ord=4361506 ss=600 anom=213 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3056
+CKPT 21:40:11 reached=74620000 primes=4373361 ord=4372548 ss=600 anom=213 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3058
+CKPT 21:40:12 reached=74820000 primes=4384385 ord=4383571 ss=601 anom=213 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3059
+CKPT 21:40:13 reached=75020000 primes=4395379 ord=4394564 ss=602 anom=213 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3060
+CKPT 21:40:14 reached=75220000 primes=4406485 ord=4405670 ss=602 anom=213 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3062
+CKPT 21:40:15 reached=75420000 primes=4417524 ord=4416707 ss=603 anom=214 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3063
+CKPT 21:40:16 reached=75620000 primes=4428545 ord=4427727 ss=603 anom=215 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3065
+CKPT 21:40:17 reached=75820000 primes=4439612 ord=4438791 ss=605 anom=216 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3066
+CKPT 21:40:17 reached=76020000 primes=4450726 ord=4449903 ss=606 anom=217 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3068
+CKPT 21:40:18 reached=76220000 primes=4461714 ord=4460891 ss=606 anom=217 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3069
+CKPT 21:40:19 reached=76420000 primes=4472670 ord=4471847 ss=606 anom=217 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3071
+CKPT 21:40:20 reached=76620000 primes=4483611 ord=4482788 ss=606 anom=217 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3072
+CKPT 21:40:21 reached=76820000 primes=4494579 ord=4493754 ss=607 anom=218 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3074
+CKPT 21:40:21 reached=77020000 primes=4505665 ord=4504840 ss=607 anom=218 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3075
+CKPT 21:40:22 reached=77220000 primes=4516682 ord=4515857 ss=607 anom=218 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3076
+CKPT 21:40:23 reached=77420000 primes=4527647 ord=4526822 ss=607 anom=218 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3078
+CKPT 21:40:24 reached=77620000 primes=4538650 ord=4537822 ss=609 anom=219 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3079
+CKPT 21:40:25 reached=77820000 primes=4549617 ord=4548788 ss=610 anom=219 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3081
+CKPT 21:40:26 reached=78020000 primes=4560659 ord=4559828 ss=612 anom=219 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3082
+CKPT 21:40:27 reached=78220000 primes=4571671 ord=4570838 ss=614 anom=219 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3083
+CKPT 21:40:27 reached=78420000 primes=4582567 ord=4581734 ss=614 anom=219 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3085
+CKPT 21:40:28 reached=78620000 primes=4593590 ord=4592757 ss=614 anom=219 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3086
+CKPT 21:40:29 reached=78820000 primes=4604591 ord=4603757 ss=615 anom=219 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3088
+CKPT 21:40:30 reached=79020000 primes=4615536 ord=4614700 ss=617 anom=219 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3089
+CKPT 21:40:31 reached=79220000 primes=4626583 ord=4625747 ss=617 anom=219 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3090
+CKPT 21:40:31 reached=79420000 primes=4637548 ord=4636712 ss=617 anom=219 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3092
+CKPT 21:40:32 reached=79620000 primes=4648529 ord=4647693 ss=617 anom=219 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3093
+CKPT 21:40:33 reached=79820000 primes=4659519 ord=4658682 ss=618 anom=219 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3095
+CKPT 21:40:34 reached=80020000 primes=4670434 ord=4669597 ss=618 anom=219 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3096
+CKPT 21:40:35 reached=80220000 primes=4681409 ord=4680571 ss=619 anom=219 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3097
+CKPT 21:40:35 reached=80420000 primes=4692507 ord=4691669 ss=619 anom=219 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3099
+CKPT 21:40:36 reached=80620000 primes=4703437 ord=4702598 ss=619 anom=220 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3100
+CKPT 21:40:37 reached=80820000 primes=4714460 ord=4713620 ss=619 anom=221 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3101
+CKPT 21:40:38 reached=81020000 primes=4725563 ord=4724723 ss=619 anom=221 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3103
+CKPT 21:40:39 reached=81220000 primes=4736594 ord=4735752 ss=621 anom=221 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3104
+CKPT 21:40:40 reached=81420000 primes=4747590 ord=4746748 ss=621 anom=221 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3106
+CKPT 21:40:41 reached=81620000 primes=4758551 ord=4757708 ss=621 anom=222 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3107
+CKPT 21:40:42 reached=81820000 primes=4769494 ord=4768651 ss=621 anom=222 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3108
+CKPT 21:40:42 reached=82020000 primes=4780540 ord=4779697 ss=621 anom=222 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3110
+CKPT 21:40:43 reached=82220000 primes=4791464 ord=4790621 ss=621 anom=222 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3111
+CKPT 21:40:44 reached=82420000 primes=4802402 ord=4801558 ss=621 anom=223 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3112
+CKPT 21:40:45 reached=82620000 primes=4813345 ord=4812501 ss=621 anom=223 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3114
+CKPT 21:40:46 reached=82820000 primes=4824396 ord=4823552 ss=621 anom=223 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3115
+CKPT 21:40:47 reached=83020000 primes=4835399 ord=4834554 ss=622 anom=223 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3116
+CKPT 21:40:48 reached=83220000 primes=4846273 ord=4845427 ss=622 anom=224 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3118
+CKPT 21:40:49 reached=83420000 primes=4857224 ord=4856377 ss=622 anom=225 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3119
+CKPT 21:40:50 reached=83620000 primes=4868197 ord=4867349 ss=622 anom=226 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3120
+CKPT 21:40:51 reached=83820000 primes=4879139 ord=4878290 ss=623 anom=226 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3121
+CKPT 21:40:52 reached=84020000 primes=4890217 ord=4889368 ss=623 anom=226 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3123
+CKPT 21:40:53 reached=84220000 primes=4901053 ord=4900204 ss=623 anom=226 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3124
+CKPT 21:40:54 reached=84420000 primes=4912000 ord=4911151 ss=623 anom=226 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3125
+CKPT 21:40:55 reached=84620000 primes=4922951 ord=4922102 ss=623 anom=226 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3127
+CKPT 21:40:56 reached=84820000 primes=4933890 ord=4933040 ss=624 anom=226 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3128
+CKPT 21:40:58 reached=85020000 primes=4944796 ord=4943946 ss=624 anom=226 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3129
+CKPT 21:40:59 reached=85220000 primes=4955725 ord=4954873 ss=625 anom=227 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3131
+CKPT 21:41:00 reached=85420000 primes=4966709 ord=4965857 ss=625 anom=227 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3132
+CKPT 21:41:01 reached=85620000 primes=4977663 ord=4976809 ss=627 anom=227 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3133
+CKPT 21:41:02 reached=85820000 primes=4988603 ord=4987748 ss=628 anom=227 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3134
+CKPT 21:41:03 reached=86020000 primes=4999551 ord=4998696 ss=628 anom=227 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3136
+CKPT 21:41:04 reached=86220000 primes=5010496 ord=5009641 ss=628 anom=227 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3137
+CKPT 21:41:04 reached=86420000 primes=5021403 ord=5020548 ss=628 anom=227 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3138
+CKPT 21:41:05 reached=86620000 primes=5032407 ord=5031551 ss=628 anom=228 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3139
+CKPT 21:41:06 reached=86820000 primes=5043366 ord=5042510 ss=628 anom=228 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3141
+CKPT 21:41:07 reached=87020000 primes=5054300 ord=5053442 ss=630 anom=228 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3142
+CKPT 21:41:08 reached=87220000 primes=5065237 ord=5064378 ss=631 anom=228 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3143
+CKPT 21:41:09 reached=87420000 primes=5076079 ord=5075218 ss=632 anom=229 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3144
+CKPT 21:41:10 reached=87620000 primes=5087073 ord=5086212 ss=632 anom=229 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3146
+CKPT 21:41:11 reached=87820000 primes=5097944 ord=5097081 ss=634 anom=229 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3147
+CKPT 21:41:12 reached=88020000 primes=5108908 ord=5108045 ss=634 anom=229 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3148
+CKPT 21:41:13 reached=88220000 primes=5119898 ord=5119033 ss=635 anom=230 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3149
+CKPT 21:41:14 reached=88420000 primes=5130903 ord=5130038 ss=635 anom=230 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3151
+CKPT 21:41:15 reached=88620000 primes=5141706 ord=5140841 ss=635 anom=230 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3152
+CKPT 21:41:16 reached=88820000 primes=5152661 ord=5151796 ss=635 anom=230 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3153
+CKPT 21:41:17 reached=89020000 primes=5163609 ord=5162743 ss=636 anom=230 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3154
+CKPT 21:41:18 reached=89220000 primes=5174588 ord=5173722 ss=636 anom=230 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3156
+CKPT 21:41:18 reached=89420000 primes=5185485 ord=5184619 ss=636 anom=230 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3157
+CKPT 21:41:19 reached=89620000 primes=5196366 ord=5195500 ss=636 anom=230 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3158
+CKPT 21:41:21 reached=89820000 primes=5207096 ord=5206230 ss=636 anom=230 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3159
+CKPT 21:41:21 reached=90020000 primes=5218060 ord=5217193 ss=637 anom=230 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3160
+CKPT 21:41:22 reached=90220000 primes=5229038 ord=5228169 ss=639 anom=230 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3162
+CKPT 21:41:23 reached=90420000 primes=5240019 ord=5239149 ss=640 anom=230 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3163
+CKPT 21:41:24 reached=90620000 primes=5250918 ord=5250047 ss=640 anom=231 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3164
+CKPT 21:41:25 reached=90820000 primes=5261823 ord=5260951 ss=641 anom=231 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3165
+CKPT 21:41:26 reached=91020000 primes=5272747 ord=5271875 ss=641 anom=231 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3166
+CKPT 21:41:27 reached=91220000 primes=5283680 ord=5282808 ss=641 anom=231 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3168
+CKPT 21:41:28 reached=91420000 primes=5294622 ord=5293749 ss=642 anom=231 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3169
+CKPT 21:41:28 reached=91620000 primes=5305523 ord=5304650 ss=642 anom=231 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3170
+CKPT 21:41:29 reached=91820000 primes=5316426 ord=5315553 ss=642 anom=231 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3171
+CKPT 21:41:30 reached=92020000 primes=5327304 ord=5326431 ss=642 anom=231 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3172
+CKPT 21:41:31 reached=92220000 primes=5338233 ord=5337359 ss=643 anom=231 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3174
+CKPT 21:41:31 reached=92420000 primes=5349060 ord=5348184 ss=645 anom=231 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3175
+CKPT 21:41:32 reached=92620000 primes=5359981 ord=5359105 ss=645 anom=231 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3176
+CKPT 21:41:33 reached=92820000 primes=5370946 ord=5370070 ss=645 anom=231 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3177
+CKPT 21:41:34 reached=93020000 primes=5381754 ord=5380877 ss=646 anom=231 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3178
+CKPT 21:41:35 reached=93220000 primes=5392636 ord=5391757 ss=647 anom=232 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3180
+CKPT 21:41:36 reached=93420000 primes=5403563 ord=5402684 ss=647 anom=232 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3181
+CKPT 21:41:36 reached=93620000 primes=5414447 ord=5413568 ss=647 anom=232 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3182
+CKPT 21:41:37 reached=93820000 primes=5425297 ord=5424418 ss=647 anom=232 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3183
+CKPT 21:41:38 reached=94020000 primes=5436201 ord=5435322 ss=647 anom=232 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3184
+CKPT 21:41:39 reached=94220000 primes=5447137 ord=5446257 ss=648 anom=232 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3185
+CKPT 21:41:39 reached=94420000 primes=5458003 ord=5457122 ss=649 anom=232 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3186
+CKPT 21:41:40 reached=94620000 primes=5468908 ord=5468027 ss=649 anom=232 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3188
+CKPT 21:41:41 reached=94820000 primes=5479818 ord=5478936 ss=650 anom=232 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3189
+CKPT 21:41:42 reached=95020000 primes=5490850 ord=5489967 ss=651 anom=232 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3190
+CKPT 21:41:43 reached=95220000 primes=5501698 ord=5500814 ss=652 anom=232 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3191
+CKPT 21:41:44 reached=95420000 primes=5512573 ord=5511687 ss=653 anom=233 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3192
+CKPT 21:41:44 reached=95620000 primes=5523481 ord=5522594 ss=654 anom=233 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3193
+CKPT 21:41:45 reached=95820000 primes=5534327 ord=5533440 ss=654 anom=233 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3195
+CKPT 21:41:46 reached=96020000 primes=5545260 ord=5544371 ss=655 anom=234 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3196
+CKPT 21:41:47 reached=96220000 primes=5556048 ord=5555158 ss=656 anom=234 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3197
+CKPT 21:41:48 reached=96420000 primes=5566989 ord=5566098 ss=656 anom=235 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3198
+CKPT 21:41:49 reached=96620000 primes=5577848 ord=5576957 ss=656 anom=235 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3199
+CKPT 21:41:50 reached=96820000 primes=5588778 ord=5587887 ss=656 anom=235 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3200
+CKPT 21:41:51 reached=97020000 primes=5599658 ord=5598767 ss=656 anom=235 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3201
+CKPT 21:41:52 reached=97220000 primes=5610406 ord=5609514 ss=656 anom=236 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3202
+CKPT 21:41:53 reached=97420000 primes=5621318 ord=5620424 ss=658 anom=236 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3204
+CKPT 21:41:54 reached=97620000 primes=5632330 ord=5631436 ss=658 anom=236 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3205
+CKPT 21:41:55 reached=97820000 primes=5643210 ord=5642316 ss=658 anom=236 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3206
+CKPT 21:41:56 reached=98020000 primes=5654039 ord=5653144 ss=659 anom=236 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3207
+CKPT 21:41:57 reached=98220000 primes=5664866 ord=5663971 ss=659 anom=236 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3208
+CKPT 21:41:57 reached=98420000 primes=5675735 ord=5674840 ss=659 anom=236 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3209
+CKPT 21:41:58 reached=98620000 primes=5686670 ord=5685775 ss=659 anom=236 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3210
+CKPT 21:41:59 reached=98820000 primes=5697426 ord=5696531 ss=659 anom=236 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3211
+CKPT 21:42:00 reached=99020000 primes=5708248 ord=5707350 ss=660 anom=238 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3212
+CKPT 21:42:01 reached=99220000 primes=5719060 ord=5718161 ss=661 anom=238 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3213
+CKPT 21:42:02 reached=99420000 primes=5729895 ord=5728995 ss=662 anom=238 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3215
+CKPT 21:42:03 reached=99620000 primes=5740867 ord=5739967 ss=662 anom=238 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3216
+CKPT 21:42:04 reached=99820000 primes=5751636 ord=5750735 ss=663 anom=238 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3217
+CKPT 21:42:05 reached=100020000 primes=5762533 ord=5761632 ss=663 anom=238 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3218
+CKPT 21:42:06 reached=100220000 primes=5773441 ord=5772540 ss=663 anom=238 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3219
+CKPT 21:42:08 reached=100420000 primes=5784231 ord=5783329 ss=664 anom=238 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3220
+CKPT 21:42:09 reached=100620000 primes=5795055 ord=5794152 ss=665 anom=238 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3221
+CKPT 21:42:10 reached=100820000 primes=5805837 ord=5804934 ss=665 anom=238 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3222
+CKPT 21:42:11 reached=101020000 primes=5816751 ord=5815848 ss=665 anom=238 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3223
+CKPT 21:42:12 reached=101220000 primes=5827635 ord=5826732 ss=665 anom=238 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3224
+CKPT 21:42:13 reached=101420000 primes=5838505 ord=5837602 ss=665 anom=238 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3225
+CKPT 21:42:14 reached=101620000 primes=5849343 ord=5848440 ss=665 anom=238 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3226
+CKPT 21:42:15 reached=101820000 primes=5860172 ord=5859266 ss=666 anom=240 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3227
+CKPT 21:42:15 reached=102020000 primes=5871067 ord=5870160 ss=666 anom=241 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3229
+CKPT 21:42:16 reached=102220000 primes=5881963 ord=5881055 ss=667 anom=241 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3230
+CKPT 21:42:17 reached=102420000 primes=5892877 ord=5891968 ss=667 anom=242 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3231
+CKPT 21:42:18 reached=102620000 primes=5903735 ord=5902826 ss=667 anom=242 err=0 Dzeros=[16231, 32667367] qvzeros=2 ew2=[] expD=2.3232
+SUMMARY 21:42:30 stopped by agent (kill after CKPT reached=102620000) ordinary=5902826 supersingular=667 anomalous=242 err=0 D_zeros=[16231,32667367] expected_D_zeros_total=2.3232 qv_zeros=[41,167]/5902826 EW1=[223 419 324209 ] EW2pt=[499 604001 ] EW3=[17 227 86629 853429 ] doubleEW=[] U_D=False(32667367) U_EW2=True INV_A=False
+RESULT factory D1-K53 generated=269868 survivors=1 largest_p=102620000 stop=AGENT 2026-12-18 21:42:30 +0400

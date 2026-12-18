@@ -1,0 +1,2 @@
+PS1 16231 128 0 0 46047347 m0mismatch 0
+ACCEPT: v_p(c2) = 1 (c2 = 16231 * 2837 mod p^2), PS1 and HC agree on c0, c1, c2 mod p^2  =>  Sha(389a1)[16231^oo] = 0 by Thm K35-A(iii)

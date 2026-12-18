@@ -248,6 +248,8 @@ Each of these is below the value the Covering Repository listed for it on 8 Nove
 |---|---|---|
 | C(80,14,2,3) | 22 | 23 |
 
+Other results: [sha389-63587/](sha389-63587/README.md) holds the evidence that Sha(389a1)[p] = 0 for every prime p <= 63,587 and every supersingular prime p < 100,000 (released 18 December 2026, supersedes sha389-54581; computer-assisted, internal referee, not peer reviewed).
+
 Other results: [sha389-54581/](sha389-54581/README.md) holds the evidence that Sha(389a1)[p] = 0 for every prime p <= 54,581 and every supersingular prime p < 100,000 (released 18 December 2026, computer-assisted, internal referees, not peer reviewed).
 
 [pnp-ma-bpts-golden/](pnp-ma-bpts-golden/README.md) holds the note, certificates and programs for: for every c below the golden ratio (1+sqrt5)/2, linear-time Merlin-Arthur (E.BPTIME[n], hence MATIME[n] and QCMATIME[n]) is not contained in BPTS[n^c], randomized time n^c with space n^{o(1)}; this improves 1.4656 (MA) and 1.5 (QCMA) of Mudigonda and Williams (ITCS 2021), whose framework it uses (released 18 December 2026, computer-assisted, internal referees, not peer reviewed; a restricted-model time-space lower bound, not a statement about P vs NP).

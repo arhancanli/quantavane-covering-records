@@ -1,0 +1,5 @@
+START refD-scan 2026-12-18 21:58:55
+PARI stack size set to 1000000000 bytes, maximum size set to 1000013824
+selftest psi_n n<=40 exact (x(nP) and denominator = psi_n^2) OK
+RESULT refD-scan [7,1500000] ordinary_nonanomalous=114023 D_zeros=[16231]
+END 2026-12-18 21:59:57

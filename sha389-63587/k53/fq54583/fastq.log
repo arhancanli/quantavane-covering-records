@@ -1,0 +1,5 @@
+START 2026-12-18 21:31:40 +0400 queue=$BSD/k53/q54583.txt pid=21133 tmo=3600 mem_mb=800 shard=0/1 sha256=a2475bceaeedb0c5 13862a420a15bf15 24456581e1b48b3c 
+TASK 54583 start 21:31:40 attempt 1
+RESULT p=54583 H=[0 0 45859 42104] G=[0 0 45859 42104] exactsum=0/0 secs=35.30/65.73 peak_kb=2544 PRE-PASS 21:34:03
+CHECK RESULT B210-FASTQ records=1 primes=1 certified=1 range=[54583, 54583] not_certified=[] unpinned=[] reds=['T2=0(exception)', 'H!=G', 'BAD-P', 'NO-OUTPUT', 'EXACTSUM!=0', 'EXACTSUM!=0'] written=$BSD/k53/fq54583/certified_primes.txt
+RESULT FASTQ 2026-12-18 21:34:04 +0400 primes_this_run=1 done_total=1 certified_list=$BSD/k53/fq54583/certified_primes.txt

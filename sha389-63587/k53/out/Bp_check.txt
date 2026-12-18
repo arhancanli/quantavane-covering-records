@@ -1,0 +1,10 @@
+Bp p=16231 a_p=128 D_Bp=0 D_A=0
+Bp p=16223 a_p=-54 D_Bp=7156 D_A=7156
+Bp p=32667367 a_p=6260 D_Bp=0 D_A=0
+Traceback (most recent call last):
+  File "$BSD/k53/k53_Bp.py", line 32, in <module>
+    ap = int(pari.ellap(E, p))
+             ^^^^^^^^^^^^^^^^
+  File "cypari2/auto_instance.pxi", line 8229, in cypari2.pari_instance.Pari_auto.ellap
+  File "cypari2/handle_error.pyx", line 211, in cypari2.handle_error._pari_err_handle
+cypari2.handle_error.PariError: impossible inverse in Fl_inv: Mod(27405256, 32667343)

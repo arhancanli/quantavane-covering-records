@@ -1,0 +1,5 @@
+Fri Dec 18 22:28:53 +04 2026
+BASE 6305 NEW 1346 new-not-own-ok [] own_bad(first) []
+supersingular in (48859, X]: [58631, 61751, 62801] in base: [True, True, True]
+new primes <= X not in base: 74 min/max 48869 63599
+RESULT REF-GAP X=63587 primes=6372 missing=[] count_missing=0

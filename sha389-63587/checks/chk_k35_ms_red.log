@@ -1,0 +1,15 @@
+classes 97 dead 2 relations 1548 nullity 1
+integral symbol: max|.| 2 nonzero 58
+hecke check l 7 bad 80
+hecke check l 11 bad 142
+hecke check l 13 bad 158
+phi{oo->0} = 0  phi{oo->1/2} = 1
+p 5 a_p -3 c0,c1,c2 mod p^3 = [31, 55, 38]  c2 mod p^2 = 13  theirs 23  lambda []  levelp2 c2 mod p 3
+p 7 a_p -5 c0,c1,c2 mod p^3 = [328, 96, 334]  c2 mod p^2 = 40  theirs 17  lambda []  levelp2 c2 mod p 3
+p 11 a_p -4 c0,c1,c2 mod p^3 = [605, 594, 916]  c2 mod p^2 = 69  theirs 84  lambda []  levelp2 c2 mod p 9
+p 13 a_p -3 c0,c1,c2 mod p^3 = [112, 1008, 2115]  c2 mod p^2 = 87  theirs 162  lambda []  levelp2 c2 mod p 1
+p 17 a_p -6 c0,c1,c2 mod p^3 = [2829, 1741, 2336]  c2 mod p^2 = 24  theirs 111  lambda []  levelp2 c2 mod p 9
+p 19 a_p 5 c0,c1,c2 mod p^3 = [2059, 3279, 1749]  c2 mod p^2 = 305  theirs 149  lambda []  levelp2 c2 mod p 14
+p 23 a_p -4 c0,c1,c2 mod p^3 = [9902, 10671, 2370]  c2 mod p^2 = 254  theirs 493  lambda []  levelp2 c2 mod p 5
+a_p(16231) = 128  #E(F_p) = 16104  a_p mod p = 128  p | #E? False
+RESULT secs 41.6

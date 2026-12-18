@@ -1,0 +1,5 @@
+START shard 6 22:05:44
+PARI stack size set to 1000000000 bytes, maximum size set to 1000013824
+selftest psi_n n<=40 exact (x(nP) and denominator = psi_n^2) OK
+RESULT refD-scan [86000000,102620000] ordinary_nonanomalous=905214 D_zeros=[]
+END 22:22:11

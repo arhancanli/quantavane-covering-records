@@ -1,0 +1,5 @@
+a_2 a_3 a_5 a_389 a_16231? -2 -2 -3 1 terms 56026 max c 7002 distinct cusps 128
+Omega+ (AGM) 2.490212560855  Omega_E = 2 Omega+ = 4.980425121710
+lambda (comp/table) 1.000000000  max|comp - lambda*table| 5.67e-14  max dist of comp to Z 5.67e-14  classes off 0 / 390
+gcd of table 1 range -2 2
+RESULT TABLE-OK lambda 1.0

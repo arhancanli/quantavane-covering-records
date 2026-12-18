@@ -1,0 +1,2 @@
+Fri Dec 18 22:28:44 +04 2026
+RESULT B210-FASTQ records=1349 primes=1346 certified=1346 range=[48869, 63599] not_certified=[] unpinned=[] reds=['T2=0(exception)', 'H!=G', 'BAD-P', 'NO-OUTPUT', 'EXACTSUM!=0', 'EXACTSUM!=0'] written=checks/certified_union_63599.txt

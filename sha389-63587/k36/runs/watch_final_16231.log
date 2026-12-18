@@ -1,0 +1,9 @@
+Fri Dec 18 13:23:14 +04 2026
+RESULT part 0/4 done secs 2493.8
+RESULT part 1/4 done secs 2493.8
+RESULT part 2/4 done secs 2493.5
+RESULT part 3/4 done secs 2525.2
+PS1 16231 128 0 0 46047347 m0mismatch 0
+ACCEPT: v_p(c2) = 1 (c2 = 16231 * 2837 mod p^2), PS1 and HC agree on c0, c1, c2 mod p^2  =>  Sha(389a1)[16231^oo] = 0 by Thm K35-A(iii)
+EXIT 0
+Fri Dec 18 13:32:41 +04 2026
