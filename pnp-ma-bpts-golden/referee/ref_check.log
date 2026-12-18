@@ -1,0 +1,22 @@
+RESULT HAND c=8/5 j=10 m=20 ratio=0.973668934 CONTRA len=424 minx=3459 cert_identical=True
+RESULT HAND c=3/2 j=6 m=6 ratio=0.393169539 CONTRA len=82 minx=1534 cert_identical=True
+RHO c=1.5000000 inf_j rho_j=0.75000000 c(c-1)=0.75000000
+RHO c=1.6000000 inf_j rho_j=0.96000000 c(c-1)=0.96000000
+RHO c=1.6100000 inf_j rho_j=0.98210000 c(c-1)=0.98210000
+RHO c=1.6180000 inf_j rho_j=0.99992400 c(c-1)=0.99992400
+RHO c=1.6180339 inf_j rho_j=0.99999980 c(c-1)=0.99999980
+RHO c=1.6181000 inf_j rho_j=1.00014761 c(c-1)=1.00014761
+RHO c=1.6190000 inf_j rho_j=1.00216100 c(c-1)=1.00216100
+RESULT HAND c=161/100 j=14 m=60 ratio=0.727308596 CONTRA len=1744 minx=3.569e+06 cert_identical=True
+RESULT replay cert_c161_100.json CONTRA ratio=0.727308596 min_x=3.569e+06
+RESULT replay cert_c3_2.json CONTRA ratio=0.393169539 min_x=1534
+RESULT replay cert_c8_5.json CONTRA ratio=0.973668934 min_x=3459
+RESULT replay lp_len21_c149.json CONTRA ratio=0.952018003 min_x=71.7
+RESULT replay lp_len34_c3_2.json CONTRA ratio=0.776276249 min_x=45.43
+RESULT replay red_c162_100.json NOCONTRA ratio=2.840978245 min_x=9.492e+06
+RESULT replay red_c8_5_m3.json NOCONTRA ratio=1.831859481 min_x=6508
+RESULT replay red_detrules_c8_5.json CONTRA ratio=0.973668934 min_x=3459
+RESULT replay red_tamper_c8_5.json FAIL R2 range x=39321600000000/178305929 t=34119200000000/178305929
+DONE-REPLAY
+RESULT MWtemplate c=1.465 k=40 ratio=0.997995
+RESULT MWtemplate c=1.466 k=40 ratio=1.001507

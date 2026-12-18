@@ -1,0 +1,9 @@
+RESULT check cert_c161_100.json bpts c=161/100 OK final=7273085959.706739 d=10000000000.0 ratio=0.727308596 steps=1743
+RESULT check cert_c3_2.json bpts c=3/2 OK final=39316.95388953732 d=100000.0 ratio=0.393169539 steps=81
+RESULT check cert_c8_5.json bpts c=8/5 OK final=973668.934281722 d=1000000.0 ratio=0.973668934 steps=423
+RESULT check lp_len21_c149.json bpts c=149/100 OK final=952.0180025558501 d=1000.0 ratio=0.952018003 steps=20
+RESULT check lp_len34_c3_2.json bpts c=3/2 OK final=776.2762486199124 d=1000.0 ratio=0.776276249 steps=33
+RESULT check red_c162_100.json bpts c=81/50 NOCONTRA final=28409782445.24914 d=10000000000.0 ratio=2.840978245 steps=1743
+RESULT check red_c8_5_m3.json bpts c=8/5 NOCONTRA final=1831859.4807311613 d=1000000.0 ratio=1.831859481 steps=66
+RESULT check red_detrules_c8_5.json det c=8/5 FAIL slowdown with no quantifier at step 424
+RESULT check red_tamper_c8_5.json bpts c=8/5 FAIL speedup range at step 7: x=39321600000000/178305929 t=34119200000000/178305929
