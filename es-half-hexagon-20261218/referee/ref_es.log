@@ -1,0 +1,16 @@
+S16: n=16 collinear_triples=0 distinct_x=True file_sorted_by_x=True largest_convex=5
+S16 PART* x-order cup_sign=1: free 6-sets (no 4-cup,no 4-cap)=31 partitions_found=0
+S16 PART* x-order cup_sign=-1: free 6-sets (no 4-cup,no 4-cap)=31 partitions_found=0
+S16 SPLIT2 1111011110000000 classes 5-gon count=(0, {'0': 8, '1': 8})
+S16 QUAD 3332132221110000 classes convex-quad count=(0, {'0': 4, '2': 4, '3': 4, '1': 4})
+etv_7_7_7: n=32 gp=(0, True, True) has7gon=False
+etv_7_7_7 SPLIT2 classes 6-gon count=(0, {'0': 16, '1': 16})
+sanity 4-gon: N=4 has 4-gon-free:True
+sanity N=4 4-gon-free SAT=True
+sanity N=5 4-gon-free SAT=False
+sanity N=8 5-gon-free SAT=True
+sanity N=9 5-gon-free SAT=False
+HALF cert N=9: |fam|=32 need=5 sizes_ok=True SAT(no hexagon & every T has pentagon)=False [expect False]; red drop4 SAT=False
+HALF cert N=10: |fam|=32 need=5 sizes_ok=True SAT(no hexagon & every T has pentagon)=False [expect False]; red drop4 SAT=False
+HALF cert N=11: |fam|=32 need=6 sizes_ok=True SAT(no hexagon & every T has pentagon)=False [expect False]; red drop4 SAT=False
+HALF cert N=12: |fam|=32 need=6 sizes_ok=True SAT(no hexagon & every T has pentagon)=False [expect False]; red drop4 SAT=True

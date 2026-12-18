@@ -1,0 +1,10 @@
+LP2 symbolic: rules=256 killed=256 survive_without_K1=8 survive_without_K2=16
+LP2 exact products: seeds 6x7,7x6,7x7, rules x seeds=768 violations(omega<Lambda)=0 tight=0
+LPq q=(2, 2): survivors=0
+LPq q=(2, 3): survivors=0
+LPq q=(3, 3): survivors=0
+LPq q=(2, 4): survivors=0
+LPq q=(3, 4): survivors=0
+LPq q=(4, 4): survivors=144
+Abel C witnesses: n=26 PAF0=26 HHt=4pI=26 redflip_fails=26 RS_identity=26 f<=e+1=26
+  primes covered: [5, 7, 11, 13, 17, 19, 23, 31, 37, 41, 43, 61, 73, 157]; extremal f=e+1 (p,e,R,sum s0 r): [(7, 2, 4, -2), (13, 3, 4, -2), (43, 6, 4, -2), (73, 8, 4, -2), (157, 12, 4, -2)]

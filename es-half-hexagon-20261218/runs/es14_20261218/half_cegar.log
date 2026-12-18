@@ -1,0 +1,20 @@
+START half_cegar_run Fri Dec 18 18:09:54 +04 2026
+START half_cegar N=9 n=6 need=5 clauses=2352
+RESULT half_cegar N=9 n=6 OUTER_UNSAT iterations=20 time=0s => HALF(6) holds for every 6-gon-free signotope on 9 elements
+END N=9 rc 0 Fri Dec 18 18:09:54 +04 2026
+START half_cegar N=10 n=6 need=5 clauses=5040
+RESULT half_cegar N=10 n=6 OUTER_UNSAT iterations=36 time=0s => HALF(6) holds for every 6-gon-free signotope on 10 elements
+END N=10 rc 0 Fri Dec 18 18:09:54 +04 2026
+START half_cegar N=11 n=6 need=6 clauses=10032
+RESULT half_cegar N=11 n=6 OUTER_UNSAT iterations=73 time=2s => HALF(6) holds for every 6-gon-free signotope on 11 elements
+END N=11 rc 0 Fri Dec 18 18:09:56 +04 2026
+START half_cegar N=12 n=6 need=6 clauses=18744
+RESULT half_cegar N=12 n=6 OUTER_UNSAT iterations=85 time=5s => HALF(6) holds for every 6-gon-free signotope on 12 elements
+END N=12 rc 0 Fri Dec 18 18:10:01 +04 2026
+START half_cegar N=13 n=6 need=7 clauses=33176
+it 200 |T|=7 time 29s
+RESULT half_cegar N=13 n=6 OUTER_UNSAT iterations=283 time=3775s => HALF(6) holds for every 6-gon-free signotope on 13 elements
+END N=13 rc 0 Fri Dec 18 19:12:56 +04 2026
+START half_cegar N=14 n=6 need=7 clauses=56056
+it 200 |T|=8 time 38s
+it 400 |T|=7 time 3713s

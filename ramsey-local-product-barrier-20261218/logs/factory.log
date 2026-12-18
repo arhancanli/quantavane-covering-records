@@ -1,0 +1,12 @@
+START factory D4 18:26:34
+pair 2 2 rules 256 survivors 0 canonical 0 tested 0 N 169 best [] rand [11, 11, 11] secs 1 maxrss_MB 30
+stage2 2 2 N 377 [] rand [13, 13]
+pair 2 3 rules 2048 survivors 0 canonical 0 tested 0 N 169 best [] rand [11, 11, 11] secs 0 maxrss_MB 30
+stage2 2 3 N 247 [] rand [12, 12]
+pair 3 3 rules 32768 survivors 0 canonical 0 tested 0 N 169 best [] rand [10, 11, 11] secs 0 maxrss_MB 30
+stage2 3 3 N 247 [] rand [12, 12]
+pair 2 4 rules 16384 survivors 0 canonical 0 tested 0 N 221 best [] rand [11, 12, 12] secs 1 maxrss_MB 30
+stage2 2 4 N 533 [] rand [14, 14]
+pair 3 4 rules 524288 survivors 0 canonical 0 tested 0 N 221 best [] rand [11, 11, 11] secs 1 maxrss_MB 30
+stage2 3 4 N 533 [] rand [14, 13]
+pair 4 4 rules 16777216 survivors 144 canonical 7 tested 7 N 289 best [(9, 18, 1807274), (10, 20, 1666284), (10, 20, 1813596)] rand [12, 12, 12] secs 31 maxrss_MB 288

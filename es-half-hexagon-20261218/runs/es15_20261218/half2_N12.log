@@ -1,0 +1,2 @@
+START es15_cegar2 mode=half N=12 n=6 need=6 C=4 K=32 red_nogon=False vars=1507 clauses=12804
+RESULT es15_cegar2 mode=half N=12 n=6 OUTER_UNSAT iterations=2 refinements=32 time=3s

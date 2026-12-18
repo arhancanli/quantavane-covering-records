@@ -1,0 +1,6 @@
+trial 0 6 7 violations 0 red_fired 128 sample_exact_omega 9
+trial 1 9 10 violations 0 red_fired 128 sample_exact_omega 0
+trial 2 10 11 violations 0 red_fired 128 sample_exact_omega 0
+trial 3 11 12 violations 0 red_fired 128 sample_exact_omega 0
+trial 4 12 13 violations 0 red_fired 128 sample_exact_omega 0
+RESULT lp2_p2 trials=5 rules=256 violations=0 red_fired=640

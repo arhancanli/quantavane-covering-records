@@ -252,6 +252,17 @@ Other results: [sha389-54581/](sha389-54581/README.md) holds the evidence that S
 
 [pnp-ma-bpts-golden/](pnp-ma-bpts-golden/README.md) holds the note, certificates and programs for: for every c below the golden ratio (1+sqrt5)/2, linear-time Merlin-Arthur (E.BPTIME[n], hence MATIME[n] and QCMATIME[n]) is not contained in BPTS[n^c], randomized time n^c with space n^{o(1)}; this improves 1.4656 (MA) and 1.5 (QCMA) of Mudigonda and Williams (ITCS 2021), whose framework it uses (released 18 December 2026, computer-assisted, internal referees, not peer reviewed; a restricted-model time-space lower bound, not a statement about P vs NP).
 
+New on 18 December 2026 (each folder: statement, programs, certificates, the internal referee's own checks; checked by two
+independent programs and an internal referee, not peer reviewed):
+[es-half-hexagon-20261218/](es-half-hexagon-20261218/README.md) (Erdos-Szekeres: HALF(6) up to 12 points; a 16-point set
+refutes the fixed-direction cup-cap partition; the 1960 construction splits for every n),
+[uc-split-counterexample-20261218/](uc-split-counterexample-20261218/README.md) (union-closed sets: a 9-point family breaks the
+split induction for an entropy form of Frankl's conjecture),
+[ramsey-local-product-barrier-20261218/](ramsey-local-product-barrier-20261218/README.md) (a barrier lemma for every local
+2-ary product rule of Ramsey colourings),
+[hadamard-cyclotomic-rowsum-20261218/](hadamard-cyclotomic-rowsum-20261218/README.md) (a row-sum bound for cyclotomic
+Goethals-Seidel quadruples and 26 checked matrices).
+
 ## Check them yourself
 
 ```sh
