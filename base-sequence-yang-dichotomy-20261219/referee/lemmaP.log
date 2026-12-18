@@ -1,0 +1,7 @@
+n=3 sols=256 a0b0anbn=[np.int8(-1)] interior_AB=[np.int8(1)] CD_all_i=[np.int8(1)] | P(a)viol=0 P(b) D=phi(C) types=['Alt', 'RAlt'] | P(c) cases=512 not_one_end=0 types=['R', 'id']
+n=4 sols=1792 a0b0anbn=[np.int8(-1)] interior_AB=[np.int8(1)] CD_all_i=[np.int8(1)] | P(a)viol=0 P(b) D=phi(C) types=['R', 'id'] | P(c) cases=3584 not_one_end=0 types=['Alt', 'R', 'RAlt', 'id']
+n=5 sols=3200 a0b0anbn=[np.int8(-1)] interior_AB=[np.int8(1)] CD_all_i=[np.int8(1)] | P(a)viol=0 P(b) D=phi(C) types=['Alt', 'R', 'RAlt', 'id'] | P(c) cases=2048 not_one_end=0 types=['R', 'id']
+n=6 sols=4736 a0b0anbn=[np.int8(-1)] interior_AB=[np.int8(1)] CD_all_i=[np.int8(1)] | P(a)viol=0 P(b) D=phi(C) types=['R', 'id'] | P(c) cases=768 not_one_end=0 types=['Alt', 'RAlt']
+n=7 sols=35584 a0b0anbn=[np.int8(-1)] interior_AB=[np.int8(1)] CD_all_i=[np.int8(1)] | P(a)viol=0 P(b) D=phi(C) types=['Alt', 'RAlt'] | P(c) cases=12288 not_one_end=0 types=['R', 'id']
+n=8 sols=35840 a0b0anbn=[np.int8(-1)] interior_AB=[np.int8(1)] CD_all_i=[np.int8(1)] | P(a)viol=0 P(b) D=phi(C) types=['R', 'id'] | P(c) cases=18432 not_one_end=0 types=['Alt', 'R', 'RAlt', 'id']
+RESULT ref_lemmaP done

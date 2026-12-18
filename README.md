@@ -265,6 +265,14 @@ split induction for an entropy form of Frankl's conjecture),
 [hadamard-cyclotomic-rowsum-20261218/](hadamard-cyclotomic-rowsum-20261218/README.md) (a row-sum bound for cyclotomic
 Goethals-Seidel quadruples and 26 checked matrices).
 
+New on 19 December 2026 (hand proofs plus certificates, internal referee with its own programs, not peer reviewed):
+[ramsey-product-rule-barrier-20261219/](ramsey-product-rule-barrier-20261219/README.md) (the 144 surviving 4-state product
+rules are one rule, PHI; iterating it gives base -> 1 for 49/64 of fine rules under squaring and 3/4 under a fixed seed;
+exactly 16 of the 2^26 3-ary rules on the pentagon avoid a monochromatic K7, all one orbit, by three programs),
+[base-sequence-yang-dichotomy-20261219/](base-sequence-yang-dichotomy-20261219/README.md) (Yang's x3 multiplication needs
+base-sequence input and never gives base-sequence output, so it cannot be iterated; 0 survivors among 9.7 and 42.9 billion
+slot-concatenation rules).
+
 ## Check them yourself
 
 ```sh

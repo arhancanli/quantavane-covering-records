@@ -1,0 +1,3 @@
+LEMMA Y3 random arbitrary sequences: trials=3000 failures=0
+LEMMA YS brute: cases=6700800 TS-outputs=144 all_BS_shaped_input_and_|beta|=t=True
+LEMMA YB brute: BS-outputs=0

@@ -1,0 +1,4 @@
+TURYN-INPUT survivors=128 (o3=split 128, o3 in id/rho 0); Yang control found=1
+GENERIC-TS (Yang-output inputs) survivors=0 of 8388608 templates; BS-input id/rho survivors=0
+RESULT factory D4-C2 TSY3 generated=20971520 survivors_turyn=128 survivors_generic=0
+python3 -I factory_ts.py  130.56s user 1.04s system 35% cpu 6:09.22 total

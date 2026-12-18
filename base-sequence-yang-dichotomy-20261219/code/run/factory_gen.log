@@ -1,0 +1,10 @@
+CONTROL yang3 TS ok 392/392; X/Y support runs: [2]
+SPLIT UU|UVVV survivors=0
+SPLIT UV|UUVV survivors=0
+SPLIT VV|UUUV survivors=0
+SPLIT UUU|VVV survivors=0
+SPLIT UUV|UVV survivors=0
+SPLIT UVV|UUV survivors=0
+SPLIT VVV|UUU survivors=0
+RESULT factory D4-C2 G3* instances=3 ms=[3, 4, 5] generated=42949672960 survivors=0 (hash-matched; exact re-check below)
+python3 -I factory_gen.py 3,4,5 1 0  31.86s user 0.36s system 35% cpu 1:31.67 total

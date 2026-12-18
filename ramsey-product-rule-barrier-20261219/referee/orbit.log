@@ -1,0 +1,3 @@
+ORBIT size 16 contains R0 True
+orbit omega lines 16 not (6,6): 0
+RESULT orbit size=16 all66=True

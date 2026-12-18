@@ -1,0 +1,9 @@
+01:31:32 route M_0 via F2, M_1 via D sigma 15852874 | omega(G_2) >= (24,24) | witness in G_5 (N 2^96) size 576 colour 0 prog1 True prog2(sample) True base <= 1.1222
+01:31:36 route M_0 via F1, M_1 via F1 sigma 3885263 | omega(G_2) >= (24,19) | witness in G_5 (N 2^96) size 456 colour 1 prog1 True prog2(sample) True base <= 1.1567
+01:31:40 route M_0 via F2, M_1 via F1 sigma 9061361 | omega(G_2) >= (26,22) | witness in G_5 (N 2^96) size 572 colour 0 prog1 True prog2(sample) True base <= 1.1231
+01:31:44 route M_0 via F1, M_1 via F2 sigma 4671032 | omega(G_2) >= (24,21) | witness in G_5 (N 2^96) size 504 colour 1 prog1 True prog2(sample) True base <= 1.1408
+01:31:49 route M_0 via F1, M_1 via D sigma 7726951 | omega(G_2) >= (29,20) | witness in G_5 (N 2^96) size 841 colour 1 prog1 True prog2(sample) True base <= 1.0822
+01:31:54 route M_0 via F2, M_1 via F2 sigma 5603077 | omega(G_2) >= (25,24) | witness in G_5 (N 2^96) size 600 colour 1 prog1 True prog2(sample) True base <= 1.1171
+01:31:54 SUMMARY route combinations verified: 6/6 [('F1', 'D'), ('F1', 'F1'), ('F1', 'F2'), ('F2', 'D'), ('F2', 'F1'), ('F2', 'F2')]
+01:31:55 COUNT squaring class D' = 12845056 of 16777216 (= 49/64: True); fixed-seed class FS (f1 forgets on some class) = 12582912 (= 3/4: True)
+01:31:55 RESULT phi2 secs 28

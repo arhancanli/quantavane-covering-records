@@ -1,0 +1,6 @@
+TLEX j 3 mode 0 N 125 omega(R,B) [6, 6] exact base 1.9932 additive 2j = 6 secs 0
+TLEX j 3 mode 1 N 125 omega(R,B) [8, 8] exact base 1.7100 additive 2j = 6 secs 0
+TLEX j 4 mode 0 N 625 omega(R,B) [15, 14] exact base 1.4953 additive 2j = 8 secs 0
+TLEX j 4 mode 1 N 625 omega(R,B) [17, 13] exact base 1.4300 additive 2j = 8 secs 0
+TLEX j 5 mode 0 N 3125 omega(R,B) [24, 26] LOWER base 1.3472 additive 2j = 10 secs 17
+TLEX j 5 mode 1 N 3125 omega(R,B) [34, 21] LOWER base 1.2585 additive 2j = 10 secs 36

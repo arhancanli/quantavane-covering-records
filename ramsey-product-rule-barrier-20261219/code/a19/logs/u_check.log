@@ -1,0 +1,13 @@
+distinct relabellings of PHI 144
+all survive templates True  all anti-corner True
+RED one-bit flips surviving 0 of 3456
+sample 2^18 random rules: survivors outside PHI-orbit 0
+A-18 canonical ids seen in logs 7
+class 1662316 in PHI orbit True relabel ((2, 3, 0, 1), (3, 2, 1, 0))
+class 1666284 in PHI orbit True relabel ((2, 3, 0, 1), (3, 2, 0, 1))
+class 1727914 in PHI orbit True relabel ((2, 3, 0, 1), (3, 1, 2, 0))
+class 1805164 in PHI orbit True relabel ((2, 0, 3, 1), (3, 2, 1, 0))
+class 1807274 in PHI orbit True relabel ((2, 0, 3, 1), (3, 1, 2, 0))
+class 1813596 in PHI orbit True relabel ((0, 2, 3, 1), (3, 2, 1, 0))
+class 2003690 in PHI orbit True relabel ((2, 0, 3, 1), (3, 0, 2, 1))
+RESULT u_check orbit=144 all_survive=True anticorner=True classes_mapped=7/7

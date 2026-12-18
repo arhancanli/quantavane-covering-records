@@ -1,0 +1,1 @@
+nice -n 15 ./uniq > logs/uniq.out  119.12s user 0.67s system 31% cpu 6:22.46 total

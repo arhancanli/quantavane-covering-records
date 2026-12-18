@@ -1,0 +1,5 @@
+BS(3,2) E=(1, 1, 1) F=(1, 1, -1) G=(1, -1) H=(1, -1): Yang x3 output TS(15) ok=True
+BS(4,3) E=(1, 1, 1, -1) F=(1, -1, -1, 1) G=(1, 1, 1) H=(1, -1, 1): Yang x3 output TS(21) ok=True
+BS(5,4) E=(1, 1, 1, 1, -1) F=(1, 1, -1, 1, 1) G=(1, 1, -1, -1) H=(1, -1, 1, -1): Yang x3 output TS(27) ok=True
+BS(6,5) E=(1, 1, 1, 1, 1, -1) F=(1, 1, -1, -1, 1, 1) G=(1, 1, -1, 1, -1) H=(1, 1, -1, 1, -1): Yang x3 output TS(33) ok=True
+RESULT ref_yang Y3_random_fails=0

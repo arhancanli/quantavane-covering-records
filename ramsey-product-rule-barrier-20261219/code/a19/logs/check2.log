@@ -1,0 +1,10 @@
+class 1662316 A18 mcq (10, 17) libmc [10, 17]
+class 1666284 A18 mcq (10, 10) libmc [10, 10]
+class 1727914 A18 mcq (9, 11) libmc [9, 11]
+class 1805164 A18 mcq (9, 11) libmc [9, 11]
+class 1807274 A18 mcq (9, 9) libmc [9, 9]
+class 1813596 A18 mcq (10, 10) libmc [10, 10]
+class 2003690 A18 mcq (17, 17) libmc [17, 17]
+colouring mismatches 0
+orbit size 144 mono corners over all 144 rules 0 RED random non-orbit rules with corners 197 / 200
+RESULT check2 mismatches=0 class_omega_agree=7/7 corners=0 red=197/200 random_omega_agree=30/30
