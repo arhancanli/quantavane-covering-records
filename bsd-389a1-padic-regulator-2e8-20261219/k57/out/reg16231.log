@@ -1,0 +1,4 @@
+  ***   Warning: new maximum stack size = 380010496 (362.406 Mbytes).
+RESULT k57reg p=16231 n=5 Reg_p=1930*16231^3 + 2051*16231^4 + 6298*16231^5 + 11467*16231^6 + O(16231^7) valuation=3 secs=7.3
+CONTROL p=16223 valuation=2
+CONTROL p=3001 valuation=2

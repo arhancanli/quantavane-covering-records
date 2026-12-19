@@ -1,0 +1,3 @@
+DZERO p=16231 a_p=128 h=10627,14153,8241
+FLAG p=16427 a=60 kind=F nc=1 flag=2
+RESULT k57jac lo=16000 hi=16500 primes=50 ordinary_nonanom=49 super=0 anom=0 fail=1 amb=0 flagged=1 chk=8719375697335589251 red=0

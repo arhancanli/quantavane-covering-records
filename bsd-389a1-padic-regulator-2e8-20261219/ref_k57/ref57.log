@@ -1,0 +1,14 @@
+BASIS det(ellheightmatrix[P1,P2]) = 0.152460177943144 (LMFDB 389.a1 regulator 0.152460177943144)
+CANON psi_n(P)^2 == denominator(x(nP)) for n=2..24, P in P1..P4: mismatches=0
+PADICREG p=1009 v_p(Reg)=2 Reg/p^2 mod p=597 4D=597 D_parallelogram_eq=True secs=0.2
+PADICREG p=5003 v_p(Reg)=2 Reg/p^2 mod p=1240 4D=1240 D_parallelogram_eq=True secs=1.7
+PADICREG p=10007 v_p(Reg)=2 Reg/p^2 mod p=3803 4D=3803 D_parallelogram_eq=True secs=3.2
+PADICREG p=16223 v_p(Reg)=2 Reg/p^2 mod p=12401 4D=12401 D_parallelogram_eq=True secs=6.6
+PADICREG p=16231 v_p(Reg)=3 Reg/p^2 mod p=0 4D=0 D_parallelogram_eq=True secs=6.9
+PADICREG p=30011 v_p(Reg)=2 Reg/p^2 mod p=29566 4D=29566 D_parallelogram_eq=True secs=13.7
+  ***   Warning: increasing stack size to 350011392.
+PADICREG p=60013 ERROR the PARI stack overflows (current size: 350011392; maximum size: 350011392)
+You 
+PADICREG basis [P1,P3] p=16231 prec 6: v_p=3 Reg=1930*16231^3 + 2051*16231^4 + 6298*16231^5 + 11467*16231^6 +
+RESULT REF-K57 own-D primes=203 admissible=203 zeros=[16231, 32667367] parallelogram_mismatch=0 multiple3m_mismatch=0
+COUNT primepi(2e8)-primepi(102600000) = 5176287 (claim 5,176,287)

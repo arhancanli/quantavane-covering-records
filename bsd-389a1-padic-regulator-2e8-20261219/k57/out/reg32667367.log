@@ -1,0 +1,9 @@
+  ***   Warning: new maximum stack size = 380010496 (362.406 Mbytes).
+Traceback (most recent call last):
+  File "k57/reg16231.py", line 6, in <module>
+    R = P.ellpadicregulator(E, p, n, [[-1, 1], [0, 0]])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "cypari2/auto_instance.pxi", line 10644, in cypari2.pari_instance.Pari_auto.ellpadicregulator
+  File "cypari2/handle_error.pyx", line 211, in cypari2.handle_error._pari_err_handle
+cypari2.handle_error.PariError: the PARI stack overflows (current size: 380000000; maximum size: 380010496)
+You can use pari.allocatemem() to change the stack size and try again

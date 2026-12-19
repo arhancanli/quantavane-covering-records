@@ -277,6 +277,10 @@ satisfy an L^2 bound with only a log^3 loss; Kakeya sets in SL2(F_q) have at lea
 q = 2 and 19 for q = 3; Kakeya sets of SL2(R) of measure zero exist. That such Kakeya sets have dimension 3 follows from
 Wang-Zahl, arXiv:2502.17655, Theorem 1.2, via the projection (x2, x3, x4), and is credited to them; plus the KK-14 follow-up:
 the thick-grain sharpness bound and the F_3^4 foliated minimum 24).
+[bsd-389a1-padic-regulator-2e8-20261219/](bsd-389a1-padic-regulator-2e8-20261219/README.md) (computer-assisted, two programs plus
+the internal referee's third, not peer reviewed: for every good ordinary non-anomalous prime 5 <= p < 2*10^8, p != 389, the
+normalised p-adic regulator Reg_p/p^2 of the rank-2 curve 389a1 is a p-adic unit, except p = 16,231 (Stein-Wuthrich 2013) and
+p = 32,667,367 (new); for these p, Sha(389a1)[p^oo] is finite iff ord_T L_p = 2).
 
 ## Check them yourself
 

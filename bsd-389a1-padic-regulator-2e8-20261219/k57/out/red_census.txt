@@ -1,0 +1,1 @@
+RESULT k57jac lo=150000000 hi=150200000 primes=10654 ordinary_nonanom=10654 super=0 anom=0 fail=0 amb=0 flagged=0 chk=16215887063164204784 red=1

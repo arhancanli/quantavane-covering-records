@@ -1,0 +1,26 @@
+START k57 census 2026-12-19 04:28:21 +0400
+out/census_0.txt: RESULT k57jac lo=102600000 hi=114775000 primes=657900 ordinary_nonanom=657856 super=30 anom=14 fail=0 amb=0 flagged=0 chk=8359446989860582696 red=0
+out/census_1.txt: FLAG p=115759081 a=-12728 kind=F nc=1 flag=2
+out/census_1.txt: FLAG p=116750587 a=5158 kind=F nc=-1 flag=8
+out/census_1.txt: RESULT k57jac lo=114775000 hi=126950000 primes=654176 ordinary_nonanom=654131 super=36 anom=7 fail=2 amb=0 flagged=2 chk=12182206523823949253 red=0
+out/census_2.txt: FLAG p=128054671 a=13856 kind=F nc=-1 flag=8
+out/census_2.txt: FLAG p=130417003 a=-13925 kind=F nc=1 flag=2
+out/census_2.txt: FLAG p=135243761 a=-8871 kind=F nc=-1 flag=8
+out/census_2.txt: FLAG p=138146231 a=15509 kind=F nc=-1 flag=8
+out/census_2.txt: RESULT k57jac lo=126950000 hi=139125000 primes=650740 ordinary_nonanom=650689 super=35 anom=12 fail=4 amb=0 flagged=4 chk=185343397949846134 red=0
+out/census_3.txt: FLAG p=147905353 a=16249 kind=F nc=-1 flag=8
+out/census_3.txt: RESULT k57jac lo=139125000 hi=151300000 primes=647876 ordinary_nonanom=647841 super=24 anom=10 fail=1 amb=0 flagged=1 chk=6243303349861554522 red=0
+out/census_4.txt: RESULT k57jac lo=151300000 hi=163475000 primes=644981 ordinary_nonanom=644945 super=32 anom=4 fail=0 amb=0 flagged=0 chk=1374928967920661841 red=0
+out/census_5.txt: FLAG p=172406701 a=5331 kind=F nc=-1 flag=8
+out/census_5.txt: RESULT k57jac lo=163475000 hi=175650000 primes=642808 ordinary_nonanom=642772 super=26 anom=9 fail=1 amb=0 flagged=1 chk=4448041560363646862 red=0
+out/census_6.txt: RESULT k57jac lo=175650000 hi=187825000 primes=640225 ordinary_nonanom=640188 super=28 anom=9 fail=0 amb=0 flagged=0 chk=1171204331608747619 red=0
+out/census_7.txt: FLAG p=192190181 a=21446 kind=F nc=-1 flag=8
+out/census_7.txt: FLAG p=196039871 a=8894 kind=F nc=-1 flag=8
+out/census_7.txt: RESULT k57jac lo=187825000 hi=200000000 primes=637581 ordinary_nonanom=637550 super=17 anom=12 fail=2 amb=0 flagged=2 chk=13567631633618863166 red=0
+out/ctrl_16231.txt: DZERO p=16231 a_p=128 h=10627,14153,8241
+out/ctrl_16231.txt: FLAG p=16427 a=60 kind=F nc=1 flag=2
+out/ctrl_16231.txt: RESULT k57jac lo=16000 hi=16500 primes=50 ordinary_nonanom=49 super=0 anom=0 fail=1 amb=0 flagged=1 chk=8719375697335589251 red=0
+out/ctrl_32667367.txt: DZERO p=32667367 a_p=6260 h=201214,10498566,2026338
+out/ctrl_32667367.txt: RESULT k57jac lo=32667000 hi=32668000 primes=73 ordinary_nonanom=73 super=0 anom=0 fail=0 amb=0 flagged=0 chk=16402482362825266776 red=0
+out/red_census.txt: RESULT k57jac lo=150000000 hi=150200000 primes=10654 ordinary_nonanom=10654 super=0 anom=0 fail=0 amb=0 flagged=0 chk=16215887063164204784 red=1
+RESULT k57 census done 2026-12-19 04:31:33 +0400

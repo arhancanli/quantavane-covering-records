@@ -1,0 +1,2 @@
+DZERO p=32667367 a_p=6260 h=201214,10498566,2026338
+RESULT k57jac lo=32667000 hi=32668000 primes=73 ordinary_nonanom=73 super=0 anom=0 fail=0 amb=0 flagged=0 chk=16402482362825266776 red=0
