@@ -1,0 +1,5 @@
+(a) interval re-verification: lines 4085 bad 0
+(b) brute gap levels 32 violations 0
+(c) greedy trials 60 violations 0 max k/bound 0.422
+RESULT c5_check2 OK 
+rc=0

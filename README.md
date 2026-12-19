@@ -281,6 +281,10 @@ the thick-grain sharpness bound and the F_3^4 foliated minimum 24).
 the internal referee's third, not peer reviewed: for every good ordinary non-anomalous prime 5 <= p < 2*10^8, p != 389, the
 normalised p-adic regulator Reg_p/p^2 of the rank-2 curve 389a1 is a p-adic unit, except p = 16,231 (Stein-Wuthrich 2013) and
 p = 32,667,367 (new); for these p, Sha(389a1)[p^oo] is finite iff ord_T L_p = 2).
+[hadamard-2t-p-linear-bound-20261219/](hadamard-2t-p-linear-bound-20261219/README.md) (computer-assisted, two programs plus
+the internal referee's third, not peer reviewed: for every odd p there is a Hadamard matrix of order 2^t p with
+t <= 0.01 log2 p + 4.396e27, and likewise t <= 0.05 log2 p + 81,791 and t <= 0.001 log2 p + 3.159e296; an explicit form of
+Krenn-Suppakitpaisarn-Wagner's O(log p / log log p), from Golay lengths 2^a 10^b 26^c and exact lattice-reduction certificates).
 
 ## Check them yourself
 

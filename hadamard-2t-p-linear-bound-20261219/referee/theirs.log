@@ -1,0 +1,21 @@
+START theirs 06:20:13
+their lines 4085 failing arb re-derivation 0
+theirs segs=3873 Y0=25 log2Ytop=3323.345 dtop=6639.442
+C(w0=16) fine=1.58465 coarse=1.61133
+C(w0=20) fine=1.41002 coarse=1.43431
+C(w0=24) fine=1.31576 coarse=1.33321
+C(w0=32) fine=1.21617 coarse=1.22672
+C(w0=64) fine=1.09257 coarse=1.10076
+C(w0=128) fine=1.04796 coarse=1.05315
+C(w0=256) fine=1.02520 coarse=1.03010
+C(w0=1024) fine=1.00655 coarse=1.00755
+C(w0=2048) fine=1.00477 coarse=1.00498
+C(w0=3000) fine=1.00242 coarse=1.00285
+c=0.15 D=173 tail_ok=True
+c=0.1435 D=189 tail_ok=True
+c=0.10 D=475 tail_ok=True
+c=0.0934 D=610 tail_ok=True
+c=0.05 D=81789 tail_ok=True
+c=0.01 D=4.395625e+27 tail_ok=True
+c=0.001 D=3.158896e+296 tail_ok=True
+RESULT theirs done 06:20:28

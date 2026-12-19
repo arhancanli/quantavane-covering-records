@@ -1,0 +1,21 @@
+START own1 06:20:28
+levels 7911 rejected 0 secs 11.4
+own1 segs=5373 Y0=10 log2Ytop=3320.969 dtop=3318.988
+C(w0=16) fine=2.71372 coarse=2.80577
+C(w0=20) fine=2.56901 coarse=2.62724
+C(w0=24) fine=2.42980 coarse=2.46447
+C(w0=32) fine=2.38275 coarse=2.42541
+C(w0=64) fine=2.13824 coarse=2.15878
+C(w0=128) fine=2.11827 coarse=2.12490
+C(w0=256) fine=2.05074 coarse=2.05543
+C(w0=1024) fine=2.01338 coarse=2.01463
+C(w0=2048) fine=2.00867 coarse=2.01001
+C(w0=3000) fine=2.00733 coarse=2.00787
+c=0.15 D=1286 tail_ok=True
+c=0.1435 D=1747 tail_ok=True
+c=0.10 D=82520 tail_ok=True
+c=0.0934 D=131289 tail_ok=True
+c=0.05 D=1.193522e+10 tail_ok=True
+c=0.01 D=7.385533e+56 tail_ok=True
+c=0.001 D=4.935549e+596 tail_ok=True
+RESULT own1 done 06:20:48

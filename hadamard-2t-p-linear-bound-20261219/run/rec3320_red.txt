@@ -1,0 +1,19 @@
+levels 3901 Y0 25 log2 Ytop 3323.345455525603 last drop 6639.442350387573
+C(w0=16) = 1.5000
+C(w0=20) = 1.4343
+C(w0=24) = 1.3332
+C(w0=32) = 1.2267
+C(w0=64) = 1.1008
+C(w0=128) = 1.0531
+C(w0=256) = 1.0301
+C(w0=1024) = 1.0076
+C(w0=2048) = 1.0050
+C(w0=3000) = 1.0028
+c=0.15 D=175 tail_ok=True
+c=0.1435 D=191 tail_ok=True
+c=0.10 D=477 tail_ok=True
+c=0.0934 D=612 tail_ok=True
+c=0.05 D=81791 tail_ok=True
+c=0.01 D=4.396e+27 tail_ok=True
+c=0.001 D=3.159e+296 tail_ok=True
+RESULT c5_rec done
