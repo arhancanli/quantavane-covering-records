@@ -6,6 +6,8 @@ ES(n) is the least N such that every N points in general position in the plane c
 n-gon). Erdos and Szekeres conjectured ES(n) = 2^(n-2) + 1; it is known for n <= 6 (ES(6) = 17, Szekeres-Peters 2006).
 A k-cup (k-cap) is a k-point chain, in x-order, whose consecutive triples all turn left (right).
 
+**Note of 30 December 2026.** For point sets, Theorem 3 below is contained in a stronger result of Grenfell and coauthors, "Halving fails for convex polygons" (https://hexagonmath.org/pdf/2612.08913v1, December 2026): by their Theorem 4 every hexagon-free set of at most 15 points can be partitioned into two pentagon-free subsets. They also show that the partition SPLIT2(n) fails for every n >= 6, and that a weighted version of HALF(7) fails. We thank Martin Balko for pointing this out. We have not checked their proofs. Theorem 3 here is stated for 3-signotopes, which are more general than point sets.
+
 ## Definitions (for an n-gon-free set S)
 - HALF(n): S has an (n-1)-gon-free subset of size at least |S|/2.
 - SPLIT2(n): S = A u B with A and B both (n-1)-gon-free (so SPLIT2 implies HALF: take the larger class).
